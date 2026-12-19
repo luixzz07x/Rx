@@ -1,0 +1,18 @@
+{
+  "name": "rx-server-v8",
+  "version": "8.1.0",
+  "private": true,
+  "description": "Rx Server v8.1: IDs 26766-S, busqueda instantanea con aprendizaje (SERP viva) y catalogo cosechado",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test-bridge.js",
+    "test:ultra": "node test-ultra.js",
+    "test:bridge": "node test-bridge.js",
+    "test:browser": "node test-browser.js",
+    "test:v7": "node test-v7.js",
+    "seed": "node seed-index.js"
+  }
+}

@@ -1,0 +1,1476 @@
+{
+ "note": "Índice fusionado del ecosistema Kino/ZUPER (github.com/kinotvapp/kino-plugins, origen del directorio addons.zupertv.online) + reproductores que el servidor Rx MEGA v2.0 resuelve por sí mismo (extractores verificados 18-12-2026) + webs latinas verificadas.",
+ "plugins": [
+  {
+   "id": "internet-archive",
+   "name": "Internet Archive",
+   "desc": "Películas de dominio público y televisión clásica de archive.org.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "kinotvapp/kino-plugin-archive",
+   "author": "kinotvapp",
+   "pop": 6
+  },
+  {
+   "id": "xuper",
+   "name": "Xuper",
+   "desc": "Películas, series y TV en vivo para Kino. Entra con un toque.",
+   "cats": [
+    "anime",
+    "live",
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-xuper",
+   "author": "",
+   "pop": 5
+  },
+  {
+   "id": "iptv-org",
+   "name": "TV+",
+   "desc": "Canales en vivo: Latino, España, USA y más",
+   "cats": [
+    "live",
+    "movies"
+   ],
+   "repo": "ice-dev-x/kino-iptv-org-clean",
+   "author": "ice-dev-x",
+   "pop": 4
+  },
+  {
+   "id": "own-server",
+   "name": "Tu servidor",
+   "desc": "Ve el contenido de tu propio servidor de video. Necesita que escribas su dirección.",
+   "cats": [
+    "live",
+    "movies",
+    "series"
+   ],
+   "repo": "kinotvapp/kino-plugin-own-server",
+   "author": "kinotvapp",
+   "pop": 4
+  },
+  {
+   "id": "iflix",
+   "name": "iFlix",
+   "desc": "Películas, series, animes y doramas",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "ice-dev-x/iflix",
+   "author": "sadmachine",
+   "pop": 2
+  },
+  {
+   "id": "rt-addon",
+   "name": "RT Addon",
+   "desc": "Canales de TV en vivo, noticias RSS y coberturas VOD de RT (Russia Today) en Español, Inglés, Árabe, Alemán, Francés, Ruso, Serbio y Chino.",
+   "cats": [
+    "live",
+    "movies"
+   ],
+   "repo": "stanpx/rt-addon",
+   "author": "stanpx",
+   "pop": 2
+  },
+  {
+   "id": "kino-resolver",
+   "name": "Kino Resolver",
+   "desc": "Universal hoster/embed resolver + deobfuscator for Kino plugins (Kodi ports and native). Opens the door \"resolver\".",
+   "cats": [
+    "movies"
+   ],
+   "repo": "xuper-plugin/kino-plugin-kino-resolver",
+   "author": "xuper-plugin",
+   "pop": 2
+  },
+  {
+   "id": "framextv",
+   "name": "Frame",
+   "desc": "Películas, series y anime con subtítulos en español, desde frameXTV. El audio suele venir en inglés.",
+   "cats": [
+    "anime",
+    "movies",
+    "series"
+   ],
+   "repo": "brNXBT/kino-plugin-frame",
+   "author": "brNXBT",
+   "pop": 1
+  },
+  {
+   "id": "nickelodeon-pluto",
+   "name": "Pluto TV: Nick y Reality",
+   "desc": "Series de Nickelodeon y realities gratis, en español",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "cobrolegalgca-droid/nickelodeon-pluto",
+   "author": "cobrolegalgca-droid",
+   "pop": 1
+  },
+  {
+   "id": "mi-xtream",
+   "name": "Mi Xtream",
+   "desc": "Tu TV en vivo, películas y series desde tu propio servidor Xtream, cargados por categorías para no atascar las listas.",
+   "cats": [
+    "live",
+    "movies",
+    "series"
+   ],
+   "repo": "damiandaqsk-netizen/kino-mi-xtream",
+   "author": "",
+   "pop": 1
+  },
+  {
+   "id": "psxtv",
+   "name": "PSXtv",
+   "desc": "Canales chilenos con la lista de m3u.cl activada por defecto. También puedes cargar tus propias listas IPTV M3U desde la configuración.",
+   "cats": [
+    "live",
+    "movies"
+   ],
+   "repo": "efraynns-stack/Kinoiptv",
+   "author": "PSXtv",
+   "pop": 1
+  },
+  {
+   "id": "unlimitedsubs",
+   "name": "Toku Kino",
+   "desc": "Super Sentai, Kamen Rider y Tokusatsu de ShadowRangers, por serie y año, con VOE y ShadowLiv. Requiere Kino 0.9.55 o superior.",
+   "cats": [
+    "series"
+   ],
+   "repo": "efraynns-stack/TokuKino",
+   "author": "",
+   "pop": 1
+  },
+  {
+   "id": "top-streaming-2",
+   "name": "TOP Streaming",
+   "desc": "Estrenos y lo más visto de todos tus streamings favoritos, más los K-dramas, Viki y las series turcas del momento. Solo catálogo.",
+   "cats": [
+    "series"
+   ],
+   "repo": "ghosti-vc/Top-streaming2.0",
+   "author": "",
+   "pop": 1
+  },
+  {
+   "id": "rpdb-catalog",
+   "name": "PosterX",
+   "desc": "Catálogo de TMDB con la nota incrustada en los pósters, los fondos y los fotogramas de capítulo: tendencias, populares, mejor valoradas, anime, documentales, in",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "gregortt1/kino-rpdb-catalog",
+   "author": "gregortt1",
+   "pop": 1
+  },
+  {
+   "id": "cuevana-plus",
+   "name": "Cuevana+",
+   "desc": "Películas y series, versión mejorada del anterior plugin de Cuevana, con reproducción en línea (Latino/Castellano/Subtitulado).",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "ice-dev-x/c_plus",
+   "author": "dev",
+   "pop": 1
+  },
+  {
+   "id": "pelis-juanita",
+   "name": "Premiere",
+   "desc": "Peliculas y series; se puede elegir el idioma y subtitulos desde el botón (cc) en caso de que este disponible",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "ice-dev-x/pelis-juanita",
+   "author": "sadmachine",
+   "pop": 1
+  },
+  {
+   "id": "archive-audio",
+   "name": "Archive Music",
+   "desc": "Música libre, conciertos en vivo, audiolibros y radio antigua de archive.org",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "kinotvapp/kino-plugin-archive-audio",
+   "author": "kinotvapp",
+   "pop": 1
+  },
+  {
+   "id": "animeav1-revamp",
+   "name": "AnimeAV1 Revamp",
+   "desc": "Anime en español latino y subtitulado desde animeav1.com. Catálogo completo, búsqueda, calendario de estrenos vía AniList.",
+   "cats": [
+    "anime"
+   ],
+   "repo": "LifReizei/K-Av1",
+   "author": "LifReizei (Revamp by Mumei)",
+   "pop": 1
+  },
+  {
+   "id": "plataformas-catalogo",
+   "name": "Catálogo Plataformas",
+   "desc": "Películas y series por plataforma y país, con sección LGBT+. Incluye 39 plataformas precargadas y directorio ampliable con una llave TMDB propia. Solo catálogo:",
+   "cats": [
+    "series"
+   ],
+   "repo": "mikiosh/kino-plataformas",
+   "author": "",
+   "pop": 1
+  },
+  {
+   "id": "donghuas-sub-es",
+   "name": "Donghuas Sub ES",
+   "desc": "Donghua subtitulado al español en Kino. Explora series y episodios de SeriesDonghua y MundoDonghua, con búsqueda combinada y múltiples servidores de reproducció",
+   "cats": [
+    "anime"
+   ],
+   "repo": "myne23/donghuas-sub-es",
+   "author": "myne23",
+   "pop": 1
+  },
+  {
+   "id": "megadede",
+   "name": "Megadede",
+   "desc": "Películas y series de Megadede en Kino. Explora el catálogo, consulta episodios y elige entre los servidores disponibles para reproducir.",
+   "cats": [
+    "anime",
+    "movies",
+    "series"
+   ],
+   "repo": "myne23/mgdede",
+   "author": "myne23",
+   "pop": 1
+  },
+  {
+   "id": "lo-mas-visto",
+   "name": "Lo más visto",
+   "desc": "Las series más vistas del momento, actualizadas cada vez que Kino refresca el inicio",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "Rayoapp5/cinema-plus",
+   "author": "Rayoapp5",
+   "pop": 1
+  },
+  {
+   "id": "moviezone",
+   "name": "MovieZone",
+   "desc": "Películas, series, telenovelas, anime, colecciones y actores/actrices en español",
+   "cats": [
+    "anime",
+    "movies",
+    "series"
+   ],
+   "repo": "sebasmc214-ship-it/kino_plugin_moviezone",
+   "author": "Sebasdev",
+   "pop": 1
+  },
+  {
+   "id": "ajplus",
+   "name": "AJ+",
+   "desc": "Canales de noticias, reportajes, documentales y transmisiones en vivo de Al Jazeera y AJ+ en Español, Inglés, Árabe, Portugués, Francés, Urdú y Balcanes con guí",
+   "cats": [
+    "live",
+    "movies",
+    "series"
+   ],
+   "repo": "stanpx/ajplus",
+   "author": "stanpx",
+   "pop": 1
+  },
+  {
+   "id": "archivo-rta",
+   "name": "Archivo RTA",
+   "desc": "Contenido histórico de Radio y Televisión Argentina (Archivo RTA, TV Pública, Encuentro, Pakapaka, DeporTV y Noticias)",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "stanpx/kino-plugin-archivo-rta",
+   "author": "stanpx",
+   "pop": 1
+  },
+  {
+   "id": "frikiseries",
+   "name": "Frikiseries",
+   "desc": "Series retro, anime de los 80s y 90s, dibujos animados y películas clásicas",
+   "cats": [
+    "anime",
+    "movies",
+    "series"
+   ],
+   "repo": "stanpx/kino-plugin-frikiseries",
+   "author": "stanpx",
+   "pop": 1
+  },
+  {
+   "id": "youtube-player",
+   "name": "YouTube Player",
+   "desc": "Busca y reproduce videos públicos de YouTube con respaldo automático mediante Invidious y Piped.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "stanpx/youtube-kino-plugin",
+   "author": "stanpx",
+   "pop": 1
+  },
+  {
+   "id": "monoschinos",
+   "name": "MonosChinos",
+   "desc": "Anime subtitulado de monoschinos.st: En emisión, animes y películas, con carátulas de TMDB y AniList. Servidores: MixDrop, Mp4Upload, LuluStream, Uqload, Ok.ru,",
+   "cats": [
+    "anime"
+   ],
+   "repo": "syberia1/MonosChinos",
+   "author": "Syberia",
+   "pop": 1
+  },
+  {
+   "id": "tioanime",
+   "name": "TioAnime",
+   "desc": "Anime subtitulado en español de TioAnime, con los servidores Voe y YourUpload.",
+   "cats": [
+    "anime"
+   ],
+   "repo": "syberia1/tioanime",
+   "author": "tu-usuario-de-github",
+   "pop": 1
+  },
+  {
+   "id": "addon-latam",
+   "name": "PelicuSeries",
+   "desc": "Películas y series en español latino con estrenos al día y categorías por género. Catálogo y enlaces del addon Addon Latam.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-addon-latam",
+   "author": "xuper-plugin",
+   "pop": 1
+  },
+  {
+   "id": "area-documental",
+   "name": "Area Documental",
+   "desc": "Más de 2.000 documentales en español de area-documental.com: sección propia, 24 temas, series con sus capítulos, búsqueda y subtítulos.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-areadocumental",
+   "author": "xuper-plugin",
+   "pop": 1
+  },
+  {
+   "id": "caracol-tv",
+   "name": "Caracol TV",
+   "desc": "Series, películas y canales en vivo de Caracol Streaming. Solo funciona en Colombia.",
+   "cats": [
+    "live",
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-caracol-tv",
+   "author": "kinotvapp",
+   "pop": 1
+  },
+  {
+   "id": "cinehdplus",
+   "name": "CineHD Plus",
+   "desc": "Películas y series en español latino o castellano de cinehdplus.org: sección propia, géneros, populares, mejor valoradas, búsqueda y varios servidores por títul",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-cinehdplus",
+   "author": "xuper-plugin",
+   "pop": 1
+  },
+  {
+   "id": "embed69",
+   "name": "Embed 69",
+   "desc": "Películas y series en latino, castellano o subtituladas, a través de Embed 69.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-embed69",
+   "author": "xuper-plugin",
+   "pop": 1
+  },
+  {
+   "id": "lacartoons",
+   "name": "LA Cartoons Plus",
+   "desc": "Dibujos animados clásicos doblados al español de lacartoons.com: por cadena (Nickelodeon, Cartoon Network, Disney…), con sección propia, categorías, temporadas ",
+   "cats": [
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-lacartoons",
+   "author": "xuper-plugin",
+   "pop": 1
+  },
+  {
+   "id": "mundodonghua",
+   "name": "MundoDonghua",
+   "desc": "Donghua (animación china) en español de mundodonghua.com: sección propia, 32 géneros, nuevos episodios, series y películas, en latino, castellano o subtitulado.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-mundodonghua",
+   "author": "xuper-plugin",
+   "pop": 1
+  },
+  {
+   "id": "nuvio-sports",
+   "name": "Nuvio Sports",
+   "desc": "Deportes en vivo, próximos eventos y canales deportivos 24/7 del agregador Nuvio Live Sports, en la pestaña En vivo.",
+   "cats": [
+    "live",
+    "movies"
+   ],
+   "repo": "xuper-plugin/kino-plugin-nuvio-sports",
+   "author": "xuper-plugin",
+   "pop": 1
+  },
+  {
+   "id": "pelispedia",
+   "name": "Pelispedia",
+   "desc": "Películas y series en español latino, castellano o subtituladas de pelispedia.is: sección propia, géneros, búsqueda y varias opciones por título.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-pelispedia",
+   "author": "xuper-plugin",
+   "pop": 1
+  },
+  {
+   "id": "plaviohd",
+   "name": "PlavioHD",
+   "desc": "Películas y series en HD (audio en inglés o hindi) y deportes en vivo del addon PlavioHD. Catálogo con TMDB, enlaces del addon.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-plaviohd",
+   "author": "xuper-plugin",
+   "pop": 1
+  },
+  {
+   "id": "serieskao",
+   "name": "SeriesKao",
+   "desc": "Series, anime, doramas y películas en español de serieskao.top: sección propia, géneros, búsqueda, episodios y varios servidores por título.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-serieskao",
+   "author": "xuper-plugin",
+   "pop": 1
+  },
+  {
+   "id": "viki",
+   "name": "Viki Gratis",
+   "desc": "Dramas y películas asiáticas gratuitas de Viki, con subtítulos en español, sin iniciar sesión.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-viki",
+   "author": "xuper-plugin",
+   "pop": 1
+  },
+  {
+   "id": "maraton",
+   "name": "PelisYSeries",
+   "desc": "Series, anime y películas en latino, castellano o subtitulado. El video se busca en tu propio aparato, sin servidores intermedios.",
+   "cats": [
+    "anime",
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/maraton",
+   "author": "Equipo PelisYSeries",
+   "pop": 1
+  },
+  {
+   "id": "animeav1",
+   "name": "AnimeAV1",
+   "desc": "Anime en español latino (y subtitulado si no hay) desde animeav1.com, con catálogo en Inicio y Categorías. Prueba Voe, UPNShare, MP4Upload, YourUpload y StreamT",
+   "cats": [
+    "anime"
+   ],
+   "repo": "cuentademo051092/kino-plugin-animeav1",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "boyfriend-tv",
+   "name": "Boyfriend TV",
+   "desc": "Videos para adultos de Boyfriend TV: lo nuevo, lo más popular y lo mejor valorado. Solo para mayores de 18 años.",
+   "cats": [
+    "movies"
+   ],
+   "repo": "Eliezer516/kino-plugin-boyfriend-tv",
+   "author": "Eliezer516",
+   "pop": 0
+  },
+  {
+   "id": "filmsx",
+   "name": "Films+",
+   "desc": "Películas en español latino, con enlaces de Byse y DoodStream.",
+   "cats": [
+    "movies"
+   ],
+   "repo": "ghosti-vc/FilmsX",
+   "author": "ghosti-vc",
+   "pop": 0
+  },
+  {
+   "id": "anime-catalogs",
+   "name": "Anime Catalogs",
+   "desc": "Listas de anime de MyAnimeList, AniList, Kitsu, AniDB y más. Eliges cuáles en su página.",
+   "cats": [
+    "anime"
+   ],
+   "repo": "",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "rotten-tomatoes",
+   "name": "Rotten Tomatoes",
+   "desc": "Películas «Certified Fresh» y series mejor calificadas de Rotten Tomatoes.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "streaming-catalogs",
+   "name": "Streaming Catalogs",
+   "desc": "Lo que está en tendencia en Netflix, HBO Max, Disney+, Prime Video y más.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "cinema-time-machine",
+   "name": "Cinema Time Machine",
+   "desc": "Elige un año y mira las películas y series que se veían entonces.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "james-bond",
+   "name": "James Bond 007 Collection (Official)",
+   "desc": "Las 25 películas oficiales de James Bond, en orden de estreno.",
+   "cats": [
+    "movies"
+   ],
+   "repo": "",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "star-wars",
+   "name": "Star Wars Universe",
+   "desc": "Star Wars por sagas, eras y series, en orden cronológico o de estreno.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "anime-kitsu",
+   "name": "Anime Kitsu",
+   "desc": "Catálogo de anime de Kitsu: en tendencia, en emisión, más populares y mejor calificados.",
+   "cats": [
+    "anime"
+   ],
+   "repo": "",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "stremboxd",
+   "name": "Stremboxd",
+   "desc": "Letterboxd: las películas populares de la semana y el top 250.",
+   "cats": [
+    "movies"
+   ],
+   "repo": "",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "mubi",
+   "name": "Mubi Catalog",
+   "desc": "Las películas nuevas de MUBI: cine de autor y clásico.",
+   "cats": [
+    "movies"
+   ],
+   "repo": "",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "seenr",
+   "name": "Seenr",
+   "desc": "Las películas y series en tendencia en Seenr. Con una cuenta gratis de Seenr suma tus propias listas.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "film-festivals",
+   "name": "Film Festivals 2 | ElfHosted",
+   "desc": "Las ganadoras de Cannes, Venecia, Berlín, Sundance, San Sebastián y otros festivales de cine.",
+   "cats": [
+    "movies"
+   ],
+   "repo": "",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "cinemeta",
+   "name": "Cinemeta",
+   "desc": "El catálogo oficial de Stremio: películas y series populares, nuevas y destacadas.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "animes-season",
+   "name": "Animes' season",
+   "desc": "El anime de la temporada: las series y películas más recientes.",
+   "cats": [
+    "anime"
+   ],
+   "repo": "",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "dragonball-es",
+   "name": "Dragon Ball ES - Cronología",
+   "desc": "Dragon Ball en español en orden para verlo: series, películas, especiales y OVAs.",
+   "cats": [
+    "anime"
+   ],
+   "repo": "",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "tv-latam-lista",
+   "name": "TV Latam",
+   "desc": "144 canales en vivo de Latinoamérica, España y canales internacionales, agrupados por género. Trae una copia de la lista y puede actualizarla desde una direcció",
+   "cats": [
+    "live",
+    "movies"
+   ],
+   "repo": "JuandreXter/kino-plugin-tvlatam",
+   "author": "JuandreXter",
+   "pop": 0
+  },
+  {
+   "id": "ytmusic",
+   "name": "YouTube Music",
+   "desc": "YouTube Music con interfaz de exploración por carruseles, búsqueda limpia, Playlist IA, biblioteca personal y tu Recap con lo más escuchado.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "JuandreXter/kino-plugin-ytmusic",
+   "author": "JuandreXter",
+   "pop": 0
+  },
+  {
+   "id": "kinora",
+   "name": "Kinora",
+   "desc": "Películas, series y anime con catalogación de JuanResolve y reproducción con Kino Resolver.",
+   "cats": [
+    "anime",
+    "movies",
+    "series"
+   ],
+   "repo": "JuanResolve/kino-plugin-kinora",
+   "author": "JuanDEVYT",
+   "pop": 0
+  },
+  {
+   "id": "kino-clasicos",
+   "name": "Kino Clásicos",
+   "desc": "Cine clásico y de dominio público de Wikimedia Commons: miles de películas con licencia libre, con subtítulos cuando existen, sin anuncios",
+   "cats": [
+    "movies"
+   ],
+   "repo": "kinotvapp/kino-plugin-clasicos",
+   "author": "kinotvapp",
+   "pop": 0
+  },
+  {
+   "id": "imdb",
+   "name": "KIMDb",
+   "desc": "Catálogo de IMDb para Kino: rankings, estrenos, cines, fichas, personas y tráileres.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "kinotvapp/kino-plugin-imdb",
+   "author": "kinotvapp",
+   "pop": 0
+  },
+  {
+   "id": "mega-catalogo",
+   "name": "Mega Catálogo",
+   "desc": "Qué hay en Netflix, Disney+, Prime Video y más según tu país: elige tus plataformas y mira lo nuevo y lo más visto. No reproduce nada.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "kinotvapp/kino-plugin-mega-catalogo",
+   "author": "kinotvapp",
+   "pop": 0
+  },
+  {
+   "id": "kino-podcast",
+   "name": "Kino Podcast",
+   "desc": "Podcasts de todo el mundo, gratis: busca, sigue tus programas y arma tu cola con el directorio abierto de Apple Podcasts",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "kinotvapp/kino-plugin-podcasts",
+   "author": "kinotvapp",
+   "pop": 0
+  },
+  {
+   "id": "tmdb",
+   "name": "TMDB",
+   "desc": "Catálogo e información de películas y series de TMDB, directo desde tu aparato (Kino 0.9.53 o más nueva).",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "kinotvapp/kino-plugin-tmdb",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "video-gram",
+   "name": "Video-Gram",
+   "desc": "Tus videos de Telegram, con tu propio bot o tu cuenta; solo lectura. No oficial: sin relación con Telegram.",
+   "cats": [
+    "movies"
+   ],
+   "repo": "kinotvapp/kino-plugin-video-gram",
+   "author": "kinotvapp",
+   "pop": 0
+  },
+  {
+   "id": "miruro-anime",
+   "name": "Miruro Anime",
+   "desc": "Catálogo de anime de Miruro con búsqueda, tendencias, estrenos, episodios y reproducción en subtitulado o doblaje.",
+   "cats": [
+    "anime"
+   ],
+   "repo": "Lenoxlkz/Miruro-plugin-",
+   "author": "comunidad",
+   "pop": 0
+  },
+  {
+   "id": "theme-manga",
+   "name": "Manga",
+   "desc": "Temas estilo manga para toda la app: tinta, papel, shōnen y sakura, con logo propio y paneles con borde.",
+   "cats": [
+    "anime"
+   ],
+   "repo": "MAIJESS/Manga",
+   "author": "Tu nombre",
+   "pop": 0
+  },
+  {
+   "id": "doramasyt",
+   "name": "DoramasYT",
+   "desc": "Doramas y películas en español desde doramasyt.com",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "noennn/doramasyt-kino-plugin",
+   "author": "community",
+   "pop": 0
+  },
+  {
+   "id": "latanime",
+   "name": "Latanime",
+   "desc": "Anime en español latino y subtitulado desde latanime.org",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "noennn/latanime-kino-plugin",
+   "author": "community",
+   "pop": 0
+  },
+  {
+   "id": "tdbn-play",
+   "name": "TDBN Play",
+   "desc": "Todo en un solo lugar. Películas, series, anime y TV en vivo independiente.",
+   "cats": [
+    "anime",
+    "live",
+    "movies",
+    "series"
+   ],
+   "repo": "stanpx/tdbn-play",
+   "author": "stanpx",
+   "pop": 0
+  },
+  {
+   "id": "anijing",
+   "name": "AniJing",
+   "desc": "Anijing es tu espacio ideal para descubrir, explorar y disfrutar de tus animes favoritos. Accede a un amplio catálogo de contenido desde diferentes fuentes,",
+   "cats": [
+    "anime"
+   ],
+   "repo": "Susejing/AniJing",
+   "author": "Susejing",
+   "pop": 0
+  },
+  {
+   "id": "anifeed",
+   "name": "AniFeed",
+   "desc": "Noticias de anime y calendario de emisión semanal con horarios por día, tendencias y próximos estrenos.",
+   "cats": [
+    "anime"
+   ],
+   "repo": "Susejing/kino-anifeed",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "anitrack",
+   "name": "AniTrack",
+   "desc": "Marca tu progreso de anime en AniList y MyAnimeList cada vez que terminas un episodio, desde cualquier fuente.",
+   "cats": [
+    "anime"
+   ],
+   "repo": "Susejing/kino-anitrack",
+   "author": "Susejing",
+   "pop": 0
+  },
+  {
+   "id": "flixtrack",
+   "name": "FlixTrack",
+   "desc": "Registra lo que terminas de ver en tu historial de Trakt y SIMKL, desde cualquier fuente.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "Susejing/kino-flixtrack",
+   "author": "Susejing",
+   "pop": 0
+  },
+  {
+   "id": "loop",
+   "name": "Loop — TikTok",
+   "desc": "TikTok en Kino: sección propia con destacado y pestañas llenas: continuar viendo, más de cada tema y canales del gusto. Colores TikTok en el reproductor, dorama",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "Susejing/Loop",
+   "author": "Susejing",
+   "pop": 0
+  },
+  {
+   "id": "susejing-gallery",
+   "name": "Susejing Gallery",
+   "desc": "La tienda de temas de Susejing: cada creador con su sección, portadas reales, y cualquier imagen se convierte en tu tema de Kino con un toque. Además galería mu",
+   "cats": [
+    "anime"
+   ],
+   "repo": "Susejing/Susejing-Gallery",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "xjing",
+   "name": "Xjing",
+   "desc": "X (Twitter) dentro de Kino. Inicia sesión y mira los vídeos de tu Inicio, tus Elementos guardados y tus Me gusta con URL fresca, descarga vídeos al aparato y mi",
+   "cats": [
+    "movies"
+   ],
+   "repo": "Susejing/Xjing",
+   "author": "Susejing",
+   "pop": 0
+  },
+  {
+   "id": "framextvplus",
+   "name": "FrameXTV +",
+   "desc": "Peliculas, series y anime de framextv.cc con todos los servidores.",
+   "cats": [
+    "anime",
+    "movies",
+    "series"
+   ],
+   "repo": "syberia1/frametv",
+   "author": "community",
+   "pop": 0
+  },
+  {
+   "id": "torcino-player",
+   "name": "Torcino Player",
+   "desc": "Torrent: tus magnets en el Home y a un clic. Pega los enlaces y se reproducen con la app Torcino.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "torcino/kino-plugin-torcino-player",
+   "author": "torcino",
+   "pop": 0
+  },
+  {
+   "id": "absolute-cinema",
+   "name": "Absolute Cinema",
+   "desc": "Películas, series, anime y TV en vivo desde un addon de Absolute Cinema (protocolo de Stremio) con fuentes HTTP directas. Los títulos vienen de TMDB; el video, ",
+   "cats": [
+    "live",
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-absolute-cinema",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "animaxlatino",
+   "name": "Animax Latino",
+   "desc": "Anime en español latino desde Animax Latino: series, películas y últimos episodios. Catálogo propio con géneros, buscador y pantalla dedicada.",
+   "cats": [
+    "anime"
+   ],
+   "repo": "xuper-plugin/kino-plugin-animaxlatino",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "animes-es",
+   "name": "AnimES",
+   "desc": "Anime en español, doblado o subtitulado, desde AnimeAV1, Henaojara, TioAnime y Latanime. Catálogo y enlaces del addon AnimES de Pigamer37.",
+   "cats": [
+    "anime",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-animes-es",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "biblia",
+   "name": "Biblia en audio",
+   "desc": "La Biblia completa en audio (Reina Valera), libro por libro y capítulo por capítulo, con el texto de cada capítulo en la letra.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-biblia",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "cinecalidad",
+   "name": "CineCalidad",
+   "desc": "Películas, series, animes y novelas en español latino de CineCalidad: pantalla propia con destacados y filtros combinables por género, año, plataforma, idioma, ",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-cinecalidad",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "cinemitas",
+   "name": "Cinemitas",
+   "desc": "Películas y series de cinemitas.org. Resuelve los hosters con el plugin Kino Resolver.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-cinemitas",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "cuevanapro",
+   "name": "Cuevana Pro",
+   "desc": "Películas y series en español latino, castellano o en su idioma original de Cuevana (cuevana3.eu): sección propia, géneros, estrenos, tendencias, búsqueda y var",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-cuevanapro",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "fylmotv",
+   "name": "FYLMOTV",
+   "desc": "Películas y series de muchas fuentes en un solo catálogo que se actualiza solo. En preparación.",
+   "cats": [
+    "live",
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-fylmotv",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "gnulahdx",
+   "name": "GnulaHD",
+   "desc": "Películas, series y anime de gnulahd.ws. Resuelve los hosters con el plugin Kino Resolver.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-gnulahd",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "hdfull-local",
+   "name": "HDFull",
+   "desc": "Películas y series de HDFull en servidores que cargan sin captcha (Vidmoly, Streamtape, Mixdrop). Catálogo que se actualiza solo y pantalla propia; títulos y pó",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-hdfull",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "kawaii",
+   "name": "Kawaii Animes",
+   "desc": "Kawaii Animes: catálogo completo de anime con descarga offline automática.",
+   "cats": [
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-kawaii",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "kingred",
+   "name": "KingRed",
+   "desc": "Películas y series de KingRed — catálogo público resuelto con Kino Resolver (Latino, Castellano y Subtitulado).",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-kingred",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "kisskh",
+   "name": "KissKH",
+   "desc": "Doramas, series y películas asiáticas, y anime, con subtítulos en varios idiomas",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-kisskh",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "todoanime",
+   "name": "TodoAnime",
+   "desc": "Anime en español latino, castellano o subtitulado de latanime.org, con slider, géneros y buscador.",
+   "cats": [
+    "anime"
+   ],
+   "repo": "xuper-plugin/kino-plugin-latanime",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "latino",
+   "name": "Latino",
+   "desc": "Películas y series en español latino, castellano o subtituladas desde varias fuentes, y una lista de canales de eventos deportivos en vivo",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-latino",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "megaplay",
+   "name": "Megaplay",
+   "desc": "Anime japonés subtitulado al español y otros idiomas, o doblado: series y películas con pantalla propia, el catálogo de TMDB y los episodios de Megaplay",
+   "cats": [
+    "anime"
+   ],
+   "repo": "xuper-plugin/kino-plugin-megaplay",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "megavideo",
+   "name": "MegaVideo",
+   "desc": "Películas y series de muchas fuentes en un solo catálogo que se actualiza solo. En preparación.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-megavideo",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "moviebox",
+   "name": "MovieBox",
+   "desc": "Películas, series, anime, doramas, TV en vivo y deportes",
+   "cats": [
+    "live",
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-moviebox",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "oleadatv",
+   "name": "Oleada TV",
+   "desc": "Películas, series y TV en vivo de Oleada TV. Entra con un toque.",
+   "cats": [
+    "live",
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-oleadatv",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "onlineradiobox",
+   "name": "Online Radio Box",
+   "desc": "Radio en vivo de Online Radio Box: miles de emisoras por país y género, con búsqueda.",
+   "cats": [
+    "live",
+    "movies"
+   ],
+   "repo": "xuper-plugin/kino-plugin-onlineradiobox",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "pelisgo",
+   "name": "Pelisgo",
+   "desc": "Películas y series en español latino, castellano o subtituladas desde Pelisgo",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-pelisgo",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "seriesflix",
+   "name": "Seriesflix",
+   "desc": "Series en latino, castellano o subtituladas, a través de Seriesflix.",
+   "cats": [
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-seriesflix",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "seriesmetro",
+   "name": "SeriesMetro",
+   "desc": "Películas y series en latino, castellano o subtituladas, a través de SeriesMetro.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-seriesmetro",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "telelatino-tv",
+   "name": "TeleLatino TV",
+   "desc": "Películas y series de TeleLatino TV. Entra con un toque.",
+   "cats": [
+    "live",
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-telelatino",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "ultra-hd",
+   "name": "Ultra Hd",
+   "desc": "Películas, series y TV en vivo en Ultra HD.",
+   "cats": [
+    "live",
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-ultrahd",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "verpelis",
+   "name": "VerPelis",
+   "desc": "Películas de verpelis.gratis. Resuelve los hosters con el plugin Kino Resolver.",
+   "cats": [
+    "movies"
+   ],
+   "repo": "xuper-plugin/kino-plugin-verpelis",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "zapptv",
+   "name": "ZappTV",
+   "desc": "Catálogo y streaming de ZappTV (películas, series y TV en vivo).",
+   "cats": [
+    "live",
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-zapptv",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "zeno-fm",
+   "name": "Zeno FM",
+   "desc": "Radio en vivo y podcasts de Zeno.FM: miles de emisoras por país y género, y podcasts con todos sus episodios.",
+   "cats": [
+    "live",
+    "movies",
+    "series"
+   ],
+   "repo": "xuper-plugin/kino-plugin-zeno",
+   "author": "xuper-plugin",
+   "pop": 0
+  },
+  {
+   "id": "flixlatam",
+   "name": "FlixLatam",
+   "desc": "Series, películas y anime en latino, castellano e inglés sub español. Resolve vía kino-resolver (rápido: 1 stream y listo).",
+   "cats": [
+    "anime",
+    "movies",
+    "series"
+   ],
+   "repo": "YumeminHotarunData/Kino-FlixLatam",
+   "author": "Hotaru Yume",
+   "pop": 0
+  },
+  {
+   "id": "jkanime",
+   "name": "JKAnime",
+   "desc": "Series y peliculas anime sub español",
+   "cats": [
+    "anime",
+    "movies",
+    "series"
+   ],
+   "repo": "YumeminHotarunData/Kino-Jkanime",
+   "author": "Hotaru Yume",
+   "pop": 0
+  },
+  {
+   "id": "ok-cine",
+   "name": "OK.ru Video",
+   "desc": "Películas, series y WWE de OK.ru en español. Sesión opcional. Login móvil. Fila WWE Español.",
+   "cats": [
+    "anime",
+    "movies",
+    "series"
+   ],
+   "repo": "YumeminHotarunData/Kino-OkRu",
+   "author": "Hotaru Yume",
+   "pop": 0
+  },
+  {
+   "id": "balandro-tv",
+   "name": "Balandro-NO INSTALAR",
+   "desc": "Balandro: películas, series y canales, con su propia pantalla para navegar y buscar.",
+   "cats": [
+    "movies"
+   ],
+   "repo": "YxhelZvl/balandro-plugin",
+   "author": "",
+   "pop": 0
+  },
+  {
+   "id": "legionanime-k",
+   "name": "LegionAnime",
+   "desc": "Anime en subtitulado, latino y castellano vía legion anime.",
+   "cats": [
+    "anime"
+   ],
+   "repo": "YxhelZvl/legionanime-k",
+   "author": "YxhelZvl",
+   "pop": 0
+  },
+  {
+   "id": "moviep-yxhel",
+   "name": "Movie+",
+   "desc": "Plugin a la aplicacion Movie Plus. Estado del plugin en pruebas, activo solo unos dias",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "YxhelZvl/Movie-",
+   "author": "YxhelZvl",
+   "pop": 0
+  },
+  {
+   "id": "pelis182",
+   "name": "Pelis182",
+   "desc": "Películas y series de Pelis182: buscador, categorías, episodios, descargas y tu propia pantalla con compartir en Kino Social.",
+   "cats": [
+    "movies",
+    "series"
+   ],
+   "repo": "YxhelZvl/Pelis182-Yxhel",
+   "author": "YxhelZvl",
+   "pop": 0
+  },
+  {
+   "id": "stella-tv",
+   "name": "Stella TV-Pruebas",
+   "desc": "Stella TV: películas, series y TV en vivo.",
+   "cats": [
+    "live",
+    "movies",
+    "series"
+   ],
+   "repo": "YxhelZvl/stella-plugin",
+   "author": "YxhelZvl",
+   "pop": 0
+  }
+ ],
+ "extractores_servidor": [
+  {
+   "name": "mp4upload",
+   "how": "mp4 directo en el HTML del embed",
+   "verified": "18-12-2026 HTTP 206"
+  },
+  {
+   "name": "dood",
+   "how": "pass_md5 + token (doodstream y clones my3cloud)",
+   "verified": "18-12-2026 HTTP 206"
+  },
+  {
+   "name": "streamwish",
+   "how": "unpack eval(p,a,c,k,e,d) → links.hls2/hls4/hls3",
+   "verified": "18-12-2026 m3u8 #EXTM3U"
+  },
+  {
+   "name": "filemoon",
+   "how": "PoW sha256-leading-zero-bits + AES-256-GCM playback",
+   "verified": "18-12-2026 sources 720p"
+  },
+  {
+   "name": "voe",
+   "how": "unpack eval → hls/mp4 en config",
+   "verified": "patrón soportado"
+  }
+ ],
+ "webs_verificadas": [
+  {
+   "name": "Latanime",
+   "base": "https://latanime.org",
+   "cat": "anime",
+   "note": "500 eps Naruto Shippuden latino, 7 reproductores/cap"
+  },
+  {
+   "name": "PelisPlus",
+   "base": "https://ww6.pelisplushd.to",
+   "cat": "*",
+   "note": "peliculas y series latino, embeds streamwish"
+  },
+  {
+   "name": "PelisPlus2",
+   "base": "https://pelisplus2.ai",
+   "cat": "*",
+   "note": "HTTP 200"
+  },
+  {
+   "name": "PelisFlix2",
+   "base": "https://pelisflix2.my",
+   "cat": "*",
+   "note": "HTTP 200"
+  },
+  {
+   "name": "PlayFy",
+   "base": "https://playfy.org",
+   "cat": "*",
+   "note": "HTTP 200"
+  },
+  {
+   "name": "Cuevana8",
+   "base": "https://cuevana8.com",
+   "cat": "*",
+   "note": "HTTP 200"
+  }
+ ]
+}

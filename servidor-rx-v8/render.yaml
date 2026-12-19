@@ -1,0 +1,21 @@
+# Blueprint de Render — tu servidor Rx MEGA v2.0 gratis, en 2 clics.
+#
+#   1. Sube esta carpeta completa a un repositorio de GitHub.
+#   2. En render.com: New → Blueprint → elige el repo → Apply.
+#
+# Render lee este archivo y configura todo solo: plan free, Node 18+,
+# arranque con `node server.js` y health-check en /v1/health.
+# El token (RX_TOKEN) lo pones tú en el panel de Render: Generate Value
+# o escribe uno difícil de adivinar. Si lo dejas vacío, el servidor
+# queda abierto a cualquiera que conozca la URL (no recomendado en nube).
+services:
+  - type: web
+    name: rx-server
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /v1/health
+    envVars:
+      - key: RX_TOKEN
+        sync: false
