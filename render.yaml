@@ -1,0 +1,23 @@
+# RxPro Server v9.3 — deploy en Render (https://render.com)
+#
+# El servidor escucha en process.env.PORT (Render lo asigna solo).
+# La primera llamada puede tardar ~1 min (npm install) y el arranque
+# calienta el catálogo en background sin bloquear la API.
+services:
+  - type: web
+    name: rxpro-server
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev --no-audit --no-fund
+    startCommand: node server.js
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: RXPRO_ENV
+        value: render
+      # El modo +18 va DESACTIVADO por defecto; en Render (URL pública)
+      # se recomienda dejarlo apagado: el contenido +18 vive en tu Termux.
+      # Para activarlo aquí: RXPRO_ADULT_ENABLED=true
+      - key: RXPRO_ADULT_ENABLED
+        value: "false"

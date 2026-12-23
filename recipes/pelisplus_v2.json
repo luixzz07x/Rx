@@ -1,0 +1,14 @@
+{
+  "name": "pelisplus-v2",
+  "base": "https://pelisplus.co",
+  "enabled": true,
+  "note": "Dominio actual de PelisPlus (el .to de la v1 está muerto). Players span[lid][url].",
+  "search": {
+    "url": "https://pelisplus.co/search?s={q}",
+    "resultsSelector": "a[href*='/serie/'], a[href*='/pelicula/'], a[href*='/anime/']"
+  },
+  "episode": { "pattern": "{serie}/temporada/{t}/capitulo/{c}" },
+  "players": { "selector": "span[lid][url], [data-video-url], iframe[src]" },
+  "idioma": { "hints": ["latino", "castellano", "sub"] },
+  "kind": { "pathPrefixes": { "/serie/": "series", "/pelicula/": "movie", "/anime/": "anime" } }
+}

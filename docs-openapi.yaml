@@ -1,0 +1,219 @@
+openapi: 3.1.0
+info:
+  title: RxPro Server
+  version: 2.0.0
+  summary: Resuelve el capítulo reproducible. El catálogo (AniList/TMDB) vive en la app.
+  description: |
+    Motor de extracción por capas: receta por sitio (JSON) → extractor genérico
+    (JSON-LD/OG/m3u8 incrustados/iframes) → puente WebView del móvil → extractores por host.
+    El servidor no aloja ni transmite vídeo: solo encuentra y valida enlaces.
+    Reglas: nada simulado; cada respuesta reporta qué fuentes consultó y cuáles
+    fallaron; los idiomas se marcan con confianza (confirmado/probable/sin_confirmar).
+servers:
+  - url: /
+security:
+  - apiKey: []
+components:
+  securitySchemes:
+    apiKey:
+      type: apiKey
+      in: header
+      name: X-Api-Key
+  schemas:
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          properties:
+            code: { type: string }
+            message: { type: string }
+            retryable: { type: boolean }
+            details: {}
+    Source:
+      type: object
+      properties:
+        kind: { type: string, enum: [media_directo, manifiesto, embed, pagina] }
+        url: { type: string }
+        host: { type: string }
+        idioma: { type: string }
+        confianza_idioma: { type: string, enum: [confirmado, probable, sin_confirmar] }
+        calidad: { type: string }
+        formato: { type: string, enum: [mp4, hls, dash, ts] }
+        headers: { type: object }
+        estado: { type: string, enum: [disponible, solo_web, no_encontrado, bloqueada, caducada] }
+        score: { type: number }
+        desde: { type: string, description: qué capa lo encontró }
+paths:
+  /api/v1/health:
+    get:
+      summary: Estado del servidor (sin auth)
+      responses:
+        "200":
+          description: ok
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status: { type: string }
+                  version: { type: string }
+                  env: { type: string, enum: [render, termux, test] }
+                  despertando: { type: boolean, description: true durante los primeros ~2 s tras despertar del sleep de Render }
+  /api/v1/openapi.json:
+    get:
+      summary: Esta especificación (JSON)
+      responses:
+        "200": { description: OpenAPI 3.1 }
+  /api/v1/sources/search:
+    post:
+      summary: Buscar fuentes reproducibles de un capítulo (Opción B)
+      description: |
+        Busca primero en el índice propio y las fuentes registradas (en paralelo);
+        si nada, sale a la web abierta (Bing/SearXNG/DDG). Devuelve searchId; los
+        resultados llegan como eventos progresivos (polling o SSE).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [title]
+              properties:
+                title: { type: string }
+                season: { type: integer, default: 1 }
+                episode: { type: integer, default: 1 }
+                idioma: { type: string, default: latino }
+                serverTag: { type: string, description: etiqueta del servidor para el diagnóstico (Termux/Render) }
+      responses:
+        "202":
+          description: searchId creado
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  searchId: { type: string }
+                  eventos: { type: string }
+                  sse: { type: string }
+        "400": { description: falta title }
+        "401": { description: sin auth }
+  /api/v1/sources/search/{searchId}/events:
+    get:
+      summary: Eventos progresivos (polling con ?after=seq)
+      parameters:
+        - { name: searchId, in: path, required: true, schema: { type: string } }
+        - { name: after, in: query, schema: { type: integer, default: 0 } }
+      responses:
+        "200":
+          description: eventos
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  done: { type: boolean }
+                  events:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        seq: { type: integer }
+                        type: { type: string, enum: [etapa, titulo_corregido, coverage, source, done, error] }
+  /api/v1/sources/search/{searchId}/events/stream:
+    get:
+      summary: Eventos por SSE
+      parameters:
+        - { name: searchId, in: path, required: true, schema: { type: string } }
+      responses:
+        "200": { description: text/event-stream }
+  /api/v1/sources/analyze:
+    post:
+      summary: Analizar URLs pegadas (Opción A)
+      description: |
+        Clasifica cada URL (media/manifiesto/embed/página), extrae y VALIDA los
+        vídeos reales (MP4 ftyp / HLS #EXTM3U / DASH), resuelve iframes por host
+        y aprende el dominio + patrón como receta para la próxima. SSRF bloqueado.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                url: { type: string }
+                urls: { type: array, items: { type: string } }
+                idioma: { type: string, default: latino }
+                season: { type: integer }
+                episode: { type: integer }
+      responses:
+        "200":
+          description: resultados por URL con estado y motivo de fallo
+        "403": { description: ssrf_bloqueado (todas privadas/localhost) }
+  /api/v1/sources/resolve:
+    post:
+      summary: Re-resolver un embed/URL caducada
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [url]
+              properties:
+                url: { type: string }
+                idioma: { type: string }
+      responses:
+        "200":
+          description: ok + url fresca validada, o motivo
+  /api/v1/bridge/report:
+    post:
+      summary: Modo puente: el móvil reporta HTML/medios capturados con SU red
+      description: |
+        Muchas webs bloquean IPs datacenter; el teléfono no. La WebView oculta
+        de la app baja la página y POSTea aquí {url, html, urls[]}; el servidor
+        valida los medios y aprende la receta del dominio.
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                url: { type: string }
+                html: { type: string, description: HTML capturado (máx 500 KB) }
+                urls: { type: array, items: { type: string }, description: medios sniffeados }
+                idioma: { type: string }
+      responses:
+        "200": { description: guardado + medios validados + recetas aprendidas }
+  /api/v1/bridge/fetch:
+    post:
+      summary: Pedir al móvil que baje una página (cola de trabajos)
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [url]
+              properties:
+                url: { type: string }
+      responses:
+        "202": { description: jobId para que la app la baje y reporte }
+  /api/v1/sources/status:
+    get:
+      summary: Salud de fuentes y extractores (solo cifras medidas)
+      responses:
+        "200":
+          description: recetas cargadas + salud por conector (ok/fallo/bloqueo/avg ms/último error)
+  /api/v1/diagnostics:
+    get:
+      summary: Métricas del servidor
+      responses:
+        "200": { description: env, recetas, conectores medidos }
+  /api/v1/diagnostics/benchmark:
+    post:
+      summary: Benchmark real — busca 3 capítulos y mide tiempos por fuente
+      description: Los 3 casos son fijos (Tensura 1x5, Rent 1x1, Frieren 1x1). Compara Termux vs Render con los mismos casos.
+      responses:
+        "200":
+          description: casos con ms_total, fuentes_validadas y detalle por fuente

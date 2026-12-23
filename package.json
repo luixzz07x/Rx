@@ -1,0 +1,22 @@
+{
+  "name": "rxpro-server",
+  "version": "9.3.0",
+  "description": "RxPro Server v9.0 — Termux-first resolvedor puro: devuelve URLs + headers; la app transmite el vídeo ella misma. Catálogo local con web propia, crawler que crece solo y sesión +18 verificada. 15 extractores por host, cheerio, undici con cookies, p-queue.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "p-queue": "^8.0.1",
+    "iconv-lite": "^0.6.3",
+    "fast-xml-parser": "^4.5.1",
+    "undici": "^7.21.0"
+  }
+}

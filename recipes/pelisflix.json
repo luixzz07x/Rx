@@ -1,0 +1,14 @@
+{
+  "name": "pelisflix",
+  "base": "https://pelisflix.how",
+  "enabled": true,
+  "note": "Series/películas/anime latino + sub. Estructura similar a PelisPlus (players span[lid][url]).",
+  "search": {
+    "url": "https://pelisflix.how/search?s={q}",
+    "resultsSelector": "a[href*='/serie/'], a[href*='/pelicula/'], a[href*='/anime/']"
+  },
+  "episode": { "pattern": "{serie}/temporada/{t}/capitulo/{c}" },
+  "players": { "selector": "span[lid][url], [data-video-url], iframe[src]" },
+  "idioma": { "hints": ["latino", "castellano", "sub"] },
+  "kind": { "pathPrefixes": { "/serie/": "series", "/pelicula/": "movie", "/anime/": "anime" } }
+}

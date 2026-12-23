@@ -1,0 +1,36 @@
+{
+  "name": "pelisplus",
+  "base": "https://ww6.pelisplushd.to",
+  "enabled": true,
+  "note": "Fuente latina verificada E2E 2026-12-21 (servidor v1.2.0). Si el dominio muere, cambia 'base' aquí sin recompilar.",
+  "search": {
+    "url": "https://ww6.pelisplushd.to/search?s={q}",
+    "resultsSelector": "a[href*='/serie/'], a[href*='/anime/'], a[href*='/pelicula/']"
+  },
+  "episode": {
+    "pattern": "{serie}/temporada/{t}/capitulo/{c}"
+  },
+  "players": {
+    "selector": "span[lid][url], [data-video-url], iframe[src]",
+    "attr": "url"
+  },
+  "idioma": {
+    "hints": [
+      "latino",
+      "castellano",
+      "sub"
+    ],
+    "from": [
+      "title",
+      "url",
+      "label"
+    ]
+  },
+  "kind": {
+    "pathPrefixes": {
+      "/serie/": "series",
+      "/anime/": "anime",
+      "/pelicula/": "movie"
+    }
+  }
+}
