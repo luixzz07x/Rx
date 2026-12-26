@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "functions": {
+    "/api/rx/aprender": {
+      "maxDuration": 30
+    },
+    "/api/rx/importar": {
+      "maxDuration": 30
+    },
+    "/api/v1/anime/[slug]": {
+      "maxDuration": 60
+    },
+    "/api/v1/buscar": {
+      "maxDuration": 60
+    },
+    "/api/v1/cron/refresh": {
+      "maxDuration": 60
+    },
+    "/api/v1/curados": {
+      "maxDuration": 30
+    },
+    "/api/v1/descargar": {
+      "maxDuration": 300
+    },
+    "/api/v1/franquicias": {
+      "maxDuration": 60
+    },
+    "/api/v1/ia/buscar": {
+      "maxDuration": 60
+    },
+    "/api/v1/salud": {
+      "maxDuration": 60
+    },
+    "/api/v1/servidores/[slug]/[ep]": {
+      "maxDuration": 30
+    },
+    "/api/v1/stream": {
+      "maxDuration": 60
+    },
+    "/api/v1/stream/h/[token]/[archivo]": {
+      "maxDuration": 60
+    },
+    "/api/v1/telegram/buscar": {
+      "maxDuration": 30
+    },
+    "/api/v1/telegram/canal": {
+      "maxDuration": 60
+    },
+    "/api/v1/telegram/descarga": {
+      "maxDuration": 60
+    },
+    "/api/v1/telegram/video": {
+      "maxDuration": 30
+    }
+  }
+}

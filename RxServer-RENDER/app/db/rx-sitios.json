@@ -1,0 +1,47 @@
+[
+  {
+    "dominio": "animelat.com",
+    "nombre": "AnimeLat",
+    "patronBusqueda": "/buscar?texto={q}",
+    "patronFicha": "/anime/{slug}",
+    "patronEpisodio": "/ver/{slug}/{ep}",
+    "idioma": "latino",
+    "puntaje": 100,
+    "notas": "MHTML del usuario · fichas /anime/{id}, episodios /ver/{id}/{n}",
+    "fecha": 1798245603332,
+    "vivo": true
+  },
+  {
+    "dominio": "justanime.me",
+    "nombre": "JustAnime",
+    "patronFicha": "/es/anime/{slug}",
+    "patronEpisodio": "/es/anime/{slug}/episodes/{ep}",
+    "idioma": "sub",
+    "puntaje": 70,
+    "notas": "MHTML del usuario · SPA Next.js, episodios /es/anime/{slug}/episodes/{n}",
+    "fecha": 1798245603332
+  },
+  {
+    "dominio": "wwv.veranimes.net",
+    "nombre": "VerAnimes",
+    "patronBusqueda": "/?s={q}",
+    "patronFicha": "/anime/{slug}",
+    "patronEpisodio": "/ver/{slug}-{ep}",
+    "idioma": "latino",
+    "puntaje": 110,
+    "notas": "descubridor RxServer · score 110, latino",
+    "fecha": 1798245603332,
+    "vivo": true
+  },
+  {
+    "dominio": "tioanime.com",
+    "nombre": "Directorio",
+    "patronBusqueda": "/directorio/?q={q}",
+    "idioma": "sub",
+    "puntaje": 50,
+    "notas": "MHTML 2026-12-26 · eps:0 fichas:10 players:- directos:0 · Directorio - TioAnime",
+    "fecha": 1798246163256,
+    "players": [],
+    "vivo": true
+  }
+]

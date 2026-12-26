@@ -1,0 +1,11 @@
+var R=require("../../../../../chunks/[turbopack]_runtime.js")("server/app/api/v1/telegram/video/route.js")
+R.c("server/chunks/[externals]__20hmuhh-g1kcl._.js")
+R.c("server/chunks/[root-of-the-server]__1pe7jg-gbx06k._.js")
+R.c("server/chunks/src_lib_animax_fuentes_json_[json]_cjs_15fileda-jbi7._.js")
+R.c("server/chunks/[root-of-the-server]__15xq-0bkl-fbp._.js")
+R.c("server/chunks/[root-of-the-server]__1f3n-e-3ufi0b._.js")
+R.c("server/chunks/_0wpkegza-ahy7._.js")
+R.c("server/chunks/src_lib_animax_telegram_ts_1atq31c7lfz6v._.js")
+R.c("server/chunks/_next-internal_server_app_api_v1_telegram_video_route_actions_mjs_0zspmsp8iwgm5._.js")
+R.m(37721)
+module.exports=R.m(37721).exports

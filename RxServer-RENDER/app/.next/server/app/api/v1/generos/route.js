@@ -1,0 +1,11 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/v1/generos/route.js")
+R.c("server/chunks/[externals]__20hmuhh-g1kcl._.js")
+R.c("server/chunks/src_lib_animax_0109zcv5kn998._.js")
+R.c("server/chunks/src_lib_animax_fuentes_json_[json]_cjs_15fileda-jbi7._.js")
+R.c("server/chunks/[root-of-the-server]__15xq-0bkl-fbp._.js")
+R.c("server/chunks/[root-of-the-server]__1pe7jg-gbx06k._.js")
+R.c("server/chunks/[root-of-the-server]__1f3n-e-3ufi0b._.js")
+R.c("server/chunks/_1q2qsczb9slad._.js")
+R.c("server/chunks/_next-internal_server_app_api_v1_generos_route_actions_mjs_0taec2otz78k6._.js")
+R.m(24111)
+module.exports=R.m(24111).exports

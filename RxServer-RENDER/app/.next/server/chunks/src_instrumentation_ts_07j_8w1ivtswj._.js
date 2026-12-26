@@ -1,0 +1,3 @@
+module.exports=[9561,a=>{"use strict";a.s(["register",0,async function(){async function a(){try{let a=await fetch(`http://127.0.0.1:${process.env.PORT||3e3}/api/v1/cron/refresh`,{cache:"no-store"});if(!a.ok)throw Error(`HTTP ${a.status}`);let b=await a.json();console.log(`[animax-job] refresco OK \xb7 ${b.episodios??0} episodios`)}catch(a){console.log("[animax-job] refresco falló (se reintenta en 10 min):",a.message)}}setTimeout(()=>void a(),8e3),setInterval(()=>void a(),6e5)}])}];
+
+//# sourceMappingURL=src_instrumentation_ts_07j_8w1ivtswj._.js.map
