@@ -1,0 +1,10 @@
+{
+  "name": "animax-streaming",
+  "version": "1.0.0",
+  "description": "ANIMAX · Streaming proxy (puerto 3031): proxy de bytes puro en Bun que elimina el overhead de framework del video entrecortado",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --hot index.ts",
+    "start": "bun index.ts"
+  }
+}

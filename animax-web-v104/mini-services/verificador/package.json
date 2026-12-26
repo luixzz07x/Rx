@@ -1,0 +1,8 @@
+{
+  "name": "animax-verificador",
+  "version": "1.0.0",
+  "description": "Verificador total del catálogo: doblaje latino reproducible en TODO, ciclo tras ciclo",
+  "scripts": {
+    "dev": "bun --hot index.ts"
+  }
+}

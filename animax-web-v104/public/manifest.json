@@ -1,0 +1,25 @@
+{
+  "name": "ANIMAX · la señal del anime",
+  "short_name": "ANIMAX",
+  "description": "Anime en latino al instante: 2 MEGA, 88.000 rutas, modo navegador con autoplay y descarga por adelantado.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#FF3D00",
+  "lang": "es",
+  "dir": "ltr",
+  "categories": ["entertainment", "video"],
+  "icons": [
+    { "src": "/iconos/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/iconos/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/iconos/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Modo navegador", "url": "/#/navegador", "description": "Buscar y reproducir como en la web" },
+    { "name": "Mi lista", "url": "/#/milista" },
+    { "name": "Descubrir", "url": "/#/descubrir" }
+  ]
+}

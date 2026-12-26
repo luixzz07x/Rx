@@ -1,0 +1,250 @@
+// ANIMAX · Índice de animes (deduplicado, multi-fuente)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Anime {
+  id              Int           @id @default(autoincrement())
+  /// Slug global deduplicado: "ded:{tituloNormalizado}"
+  slug            String        @unique
+  titulo          String
+  portada         String?
+  sinopsis        String?
+  /// Géneros unidos por "," (SQLite no soporta listas)
+  generos         String        @default("")
+  estado          String?
+  totalEpisodios  Int           @default(0)
+  /// "latino" | "sub" | "dual"
+  idioma          String        @default("sub")
+  /// Tipo de entrada: "pelicula" | "ova" | "especial" | "tv"…
+  tipo            String?
+  creado          DateTime      @default(now())
+  actualizado     DateTime      @updatedAt
+  fuentes         AnimeFuente[]
+
+  /* ── Metadatos enriquecidos (AniList) ── */
+  /// ID de media en AniList (match por título)
+  anilistId       Int?
+  /// Portada XL oficial (cdn.anilist.co) — "portada verdadera"
+  portadaHD       String?
+  /// Banner horizontal de la ficha
+  banner          String?
+  /// Sinopsis en español (original si ya era español, o traducida por IA)
+  sinopsisEs      String?
+  tituloEn        String?
+  tituloJp        String?
+  estudio         String?
+  anio            Int?
+  /// Puntuación 0-100 de AniList
+  puntuacion      Int?
+  /// URL del tráiler (YouTube)
+  trailer         String?
+  /// "ok" | "sin_resultado" (evita reintentar para siempre)
+  estadoMeta      String?
+  enriquecidoEn   DateTime?
+
+  @@index([titulo])
+}
+
+model AnimeFuente {
+  id          Int     @id @default(autoincrement())
+  animeId     Int
+  anime       Anime  @relation(fields: [animeId], references: [id], onDelete: Cascade)
+  /// id de la fuente (animeflv, tioanime…)
+  fuente      String
+  slugLocal   String
+  /// URL de la página del anime en la fuente
+  url         String?
+  /// idioma de esa fuente concreta
+  idioma      String  @default("sub")
+
+  @@unique([animeId, fuente, slugLocal])
+  @@index([fuente, slugLocal])
+}
+
+/// Registro de "últimos episodios" cacheado por el job de 10 min
+model EpisodioReciente {
+  id          Int      @id @default(autoincrement())
+  titulo      String
+  slug        String
+  portada     String?
+  numero      Int
+  fuente      String
+  idioma      String   @default("sub")
+  registrado  DateTime @default(now())
+
+  @@index([registrado])
+  @@unique([slug, numero, fuente])
+}
+
+/* ─────────────────────────────────────────────────────────────
+ * FIABILIDAD · dominios vivos y ranking de servidores
+ * (sistema "siempre reproduce": fuente autorreparable + stats)
+ * ───────────────────────────────────────────────────────────── */
+
+/// Dominio VIVO por fuente: el job de salud comprueba cada baseUrl y,
+/// si cae, descubre un espejo (TLDs alternativos) y lo guarda aquí.
+/// Los scrapers leen este valor ANTES que el de fuentes.json.
+model FuenteViva {
+  id          Int      @id @default(autoincrement())
+  fuente      String   @unique
+  /// URL base viva (la que respondió OK el último chequeo)
+  baseUrl     String
+  /// "ok" | "lenta" | "caida"
+  estado      String   @default("ok")
+  latenciaMs  Int      @default(0)
+  verificada  DateTime @default(now())
+  error       String?
+
+  @@index([estado])
+}
+
+/// Estadística de fiabilidad por servidor de video: cada éxito/fallo
+/// alimenta el ranking. Los servidores se ordenan por tasa de éxito
+/// reciente y los crónicamente rotos se degradan al final.
+model ServidorStats {
+  id          Int      @id @default(autoincrement())
+  /// Clave: "fuente:servidor" (p. ej. "tioanime:mp4upload")
+  clave       String   @unique
+  exitos      Int      @default(0)
+  fallos      Int      @default(0)
+  /// ms promedio de verificación (media móvil)
+  msPromedio  Int      @default(0)
+  ultimoExito DateTime?
+  ultimoFallo DateTime?
+
+  @@index([clave])
+}
+
+/* ─────────────────────────────────────────────────────────────
+ * TELEGRAM · integración de canales (videos públicos extraíbles)
+ * ───────────────────────────────────────────────────────────── */
+
+/// Canal de Telegram guardado por el usuario (catálogo persistente)
+model CanalTelegram {
+  id         Int            @id @default(autoincrement())
+  /// username del canal sin @ (t.me/<canal>)
+  canal      String         @unique
+  /// nombre visible del canal (título de la página t.me)
+  nombre     String?
+  agregado   DateTime       @default(now())
+  ultimaSync DateTime?
+  posts      PostTelegram[]
+}
+
+/// Post de un canal indexado (metadatos; el MP4 se resuelve al vuelo
+/// porque el token de telesco.pe caduca)
+model PostTelegram {
+  id           Int           @id @default(autoincrement())
+  canalId      Int
+  canal        CanalTelegram @relation(fields: [canalId], references: [id], onDelete: Cascade)
+  /// ID numérico del mensaje dentro del canal
+  postId       Int
+  titulo       String        @default("")
+  /// video | grande | doc | otro
+  tipo         String        @default("video")
+  /// true = reproducible/descargable directo desde la app (MP4 público)
+  extraible    Boolean       @default(false)
+  duracion     String?
+  fecha        DateTime?
+  /// número de episodio parseado del título (#Cap12, Episodio 3…)
+  numero       Int?
+  /// nombre del anime parseado del título
+  anime        String?
+  /// latino | sub | "" (desconocido)
+  idioma       String        @default("")
+  sincronizado DateTime      @default(now())
+
+  @@unique([canalId, postId])
+  @@index([canalId, numero])
+}
+
+/* ─────────────────────────────────────────────────────────────
+ * DOBLAJE LATINO DINÁMICO · frontera que se actualiza sola
+ * (reemplaza el diccionario estático DOBLAJE_LATINO de doblaje.ts)
+ * ───────────────────────────────────────────────────────────── */
+
+/// Frontera de doblaje por anime: hasta qué episodio existe doblaje.
+/// Se alimenta de 3 formas automáticas:
+///  1. "seed"      · carga inicial desde el diccionario medido (doblaje.ts)
+///  2. "feed"      · una fuente latina publica un episodio nuevo → sube la frontera
+///  3. "confirmado"· un usuario REPRODUJO un episodio latino > frontera → sube
+/// Además un sondeo binario (medirFrontera) la verifica en el cron.
+model DoblajeEstado {
+  id         Int      @id @default(autoincrement())
+  /// Slug deduplicado global ("ded:{tituloNormalizado}")
+  slug       String   @unique
+  titulo     String
+  /// Último episodio con doblaje latino confirmado
+  ultimoEp   Int      @default(0)
+  /// "seed" | "feed" | "confirmado" | "medido"
+  origen     String   @default("seed")
+  actualizado DateTime @updatedAt
+
+  @@index([origen])
+}
+
+/// "Avisarme cuando salga en latino" (idea 31): el usuario suscribe
+/// animes que hoy están en SUB; cuando la frontera de DoblajeEstado
+/// supera 0 para ese slug, se marca notificado y la app muestra la alerta.
+model AvisoLatino {
+  id           Int       @id @default(autoincrement())
+  slug         String    @unique
+  titulo       String
+  portada      String?
+  creado       DateTime  @default(now())
+  /// true = ya salió en latino y la app debe mostrar la alerta
+  notificado   Boolean   @default(false)
+  notificadoEn DateTime?
+  /// true = el usuario ya vio la alerta (toast) en la app
+  visto        Boolean   @default(false)
+
+  @@index([notificado, visto])
+}
+
+/* ─────────────────────────────────────────────────────────────
+ * MOTOR DE CARRERA v3 · "el primer frame gana"
+ * (agregador unificado: todos los servidores en 1 sola puerta)
+ * ───────────────────────────────────────────────────────────── */
+
+/// ELO por servidor de video: cada carrera alimenta el ranking.
+/// Los que históricamente ganan salen con ventaja (arranque
+/// escalonado), los lentos entran después. Se persiste para que
+/// el aprendizaje sobreviva reinicios/despliegues de Render.
+model ServidorElo {
+  id          Int      @id @default(autoincrement())
+  /// Clave estable: "fuente|servidor" (p. ej. "tioanime|mp4upload")
+  clave       String   @unique
+  elo         Float    @default(1500)
+  victorias   Int      @default(0)
+  derrotas    Int      @default(0)
+  /// ms promedio de victoria (media móvil exponencial)
+  msPromedio  Int      @default(0)
+  ultimaVic   DateTime @default(now())
+  actualizado DateTime @updatedAt
+
+  @@index([elo])
+}
+
+/* ─────────────────────────────────────────────────────────────
+ * CACHÉ PERSISTENTE L2 · sobrevive reinicios del servidor
+ * (idea 4: el caché de RAM se pierde en cada deploy de Render)
+ * ───────────────────────────────────────────────────────────── */
+
+/// Entradas de caché serializadas (JSON). La capa L1 sigue siendo la
+/// Map en RAM; esta tabla es el nivel 2 que se consulta cuando la RAM
+/// se vació (reinicio) evitando el scraping en frío.
+model CacheEntrada {
+  clave    String   @id
+  /// JSON serializado del valor cacheado
+  valor    String
+  expiraEn DateTime
+
+  @@index([expiraEn])
+}

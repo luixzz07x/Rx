@@ -1,0 +1,69 @@
+# ─────────────────────────────────────────────────────────────
+# ANIMAX v1.0.4 · Despliegue en Render (plan FREE) — 1 servicio.
+#
+# CÓMO USARLO (5 minutos, ver README-RENDER.md):
+#   1. Crea un repositorio en GitHub y sube el contenido de este zip.
+#   2. Entra a https://dashboard.render.com → New → Web Service.
+#   3. Conecta el repo. Render detecta este render.yaml o copia:
+#        Build:  npm install -g bun && bun install && mkdir -p db &&
+#                bunx prisma generate && bunx prisma db push --accept-data-loss &&
+#                npm run build
+#        Start:  node .next/standalone/server.js
+#   4. ¡Listo! Tu web queda en https://TU-ANIMAX.onrender.com
+#
+# NOVEDADES v1.0.4 (todo incluido en este ZIP):
+#   · ENJAMBRE v3.6 — búsqueda en TODO Internet: 44 grupos,
+#     1500-2200 indexadores con partición garantizada (cada uno
+#     sondea una página distinta), grupos de motores reales
+#     (DuckDuckGo/Bing/Mojeek), verificación de temporada/episodio/
+#     idioma y salto constructivo de episodios (FIX del regex
+#     del salto: entrega servidores de verdad) + enfriamiento
+#     adaptativo por dominio (rate-limits respetados solos).
+#   · EXPLORADOR «JERARQUÍA MEGA» en el reproductor: los 88.000
+#     navegables nivel a nivel, elegir hoja = reproducirla.
+#   · Carrera v16 — failover INAGOTABLE: rotación + rescate +
+#     re-búsqueda + caza en todo Internet. El «Recuperando señal»
+#     eterno es imposible por construcción (corte a 40 ciclos).
+#   · JERARQUÍA MEGA — 88.000 servidores (2 MEGA × 11 ULTRA ×
+#     50 Normal × 80 Animax) con panel explorador.
+#   · NUNCA «servidor no disponible»: si una ruta cae, la siguiente
+#     ya se está conectando. Paneles honestos con salida siempre.
+#   · Rent a Girlfriend S1-S5 en latino (alias romaji ↔ inglés).
+#   · Botones compactos y UI angular v17.
+#
+# Notas del plan FREE:
+#   · El servicio se duerme tras 15 min sin tráfico → el primer
+#     click tarda ~30 s en despertar. SOLUCIÓN 100% gratis:
+#     crea un cron en https://cron-job.org apuntando a
+#     https://TU-ANIMAX.onrender.com/api/v1/keepalive cada 10 min.
+#   · El disco es EFÍMERO: la DB SQLite (caché) se regenera sola
+#     en el primer arranque. No pierdes nada importante.
+#   · TODO funciona en 1 solo servicio: el proxy de video, la
+#     carrera y los extractores corren DENTRO de la web.
+# ─────────────────────────────────────────────────────────────
+
+services:
+  - type: web
+    name: animax
+    runtime: node
+    plan: free
+    region: oregon
+    branch: main
+    buildCommand: npm install -g bun && bun install && mkdir -p db && bunx prisma generate && bunx prisma db push --accept-data-loss && npm run build
+    startCommand: node .next/standalone/server.js
+    healthCheckPath: /api/v1/salud
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"
+      # Ruta absoluta escribible en Render (build y runtime).
+      # La DB es solo caché: si se borra, se reconstruye sola.
+      - key: DATABASE_URL
+        value: file:/opt/render/project/src/db/custom.db
+      # Render inyecta $PORT — el servidor standalone lo respeta.
+      # (opcional) Agregador externo para extraer embeds con huella
+      # TLS de curl. SIN esta variable la web funciona igual:
+      # - key: AGREGADOR_URL
+      #   sync: false

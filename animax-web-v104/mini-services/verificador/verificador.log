@@ -1,0 +1,1377 @@
+$ bun --hot index.ts
+[verificador] escuchando en :3035 · GET /estado
+[verificador] 18:00:41 arrancando: cargando catálogo completo…
+[verificador] 18:00:42 catálogo cargado: 1186 animes
+[verificador] 18:00:42 ── ciclo 1: 1186 animes en total ──
+[verificador] 18:00:42 a verificar: 1185 con doblaje prometido (0 en reintento)
+[verificador] 18:00:52 ✓ Dragon Ball Daima#1: 8 latinos, stream sin bytes en 10342ms
+[verificador] 18:00:53 ✓ Dragon Ball Super#1: 18 latinos, stream sin bytes en 10868ms
+[verificador] 18:01:09 ✓ Dragon Ball#1: 14 latinos, stream sin bytes en 12755ms
+[verificador] 18:01:19 ✓ One Piece D&D#1: 6 latinos, stream sin bytes en 22688ms
+[verificador] 18:01:34 ✓ ONE PIECE: Into the Grand Line: Official Podcast#1: 6 latinos, stream sin bytes en 20507ms
+[verificador] 18:01:49 ✓ ONE PIECE BONUS CONTENT#1: 6 latinos, stream sin bytes en 24395ms
+[verificador] 18:01:59 ✓ SPECIAL EDITED VERSION『ONE PIECE』魚人島編#1: 6 latinos, stream sin bytes en 21058ms
+[verificador] 18:02:14 ✗ LEGO ONE PIECE#1: stream latino sin bytes (pasada 1)
+[verificador] 18:02:15 ✓ THE ONE PIECE#1: 6 latinos, stream sin bytes en 22573ms
+[verificador] 18:02:22 ✓ Ver One piece Latino Online HD#1: 7 latinos, stream sin bytes en 4361ms
+[verificador] 18:02:26 ✗ One Piece: Episode of Sabo - 3 Kyoudai no Kizuna Kiseki no Saikai to Uketsugareru Ishi#1: sin servidores latinos (pasada 1)
+[verificador] 18:02:30 ✗ One Piece: Episode of Chopper Plus - Fuyu ni Saku, Kiseki no Sakura (2014) Special#1: sin servidores latinos (pasada 1)
+[verificador] 18:02:35 ✗ One Piece Episodio de Merry: La historia de un amigo mas#1: sin servidores latinos (pasada 1)
+[verificador] 18:02:38 ✗ One Piece: Episodio de Nami: K&#333;kaishi no Namida to Naka#1: sin servidores latinos (pasada 1)
+[verificador] 18:02:46 ✗ Toriko x One Piece x Dragon Ball Z Crossover#1: sin servidores latinos (pasada 1)
+[verificador] 18:02:48 ✗ One Piece: Episode of Luffy - Hand Island no Bouken#1: sin servidores latinos (pasada 1)
+[verificador] 18:02:55 ✗ One Piece: Episodio del East Blue#1: sin servidores latinos (pasada 1)
+[verificador] 18:02:57 ✗ One Piece: Glorious Island#1: sin servidores latinos (pasada 1)
+[verificador] 18:03:02 ✓ One Piece#1: 7 latinos, stream sin bytes en 65ms
+[verificador] 18:03:04 ✗ One Piece: Gyojin Tou-hen#1: sin servidores latinos (pasada 1)
+[verificador] 18:03:12 ✗ One Piece 3D: Mugiwara Chase#1: sin servidores latinos (pasada 1)
+[verificador] 18:03:13 ✗ One Piece: Episode of Sorajima#1: sin servidores latinos (pasada 1)
+[verificador] 18:03:25 ✓ Rent a Girlfriend · Temporada 3#1: 8 latinos, stream sin bytes en 6369ms
+[verificador] 18:03:27 ✓ Rent a Girlfriend · Temporada 2#1: 7 latinos, stream sin bytes en 7808ms
+[verificador] 18:03:30 ✓ Rent a Girlfriend · T1 y T2 (Latino)#1: 6 latinos, stream sin bytes en 103ms
+[verificador] 18:03:31 ✓ Rent a Girlfriend#1: 6 latinos, stream sin bytes en 77ms
+[verificador] 18:03:39 ✓ Ver Naruto Shippuden Latino Online HD#1: 6 latinos, stream sin bytes en 4268ms
+[verificador] 18:04:00 ✓ 『FLOW THE CARNIVAL 2023 〜NARUTO縛り〜』SPECIAL#1: 4 latinos, stream sin bytes en 24299ms
+[verificador] 18:04:11 ✓ Naruto: The Ocean Cut#1: 4 latinos, stream sin bytes en 26647ms
+[verificador] 18:04:32 ✓ NARUTO-ナルト- × NINKŪ-忍空-#1: 4 latinos, stream sin bytes en 27056ms
+[verificador] 18:04:36 ✓ Rebuild of Naruto#1: 4 latinos, stream sin bytes en 22340ms
+[verificador] 18:04:45 ✓ Ver Naruto Latino Online HD#1: 7 latinos, stream sin bytes en 4023ms
+[verificador] 18:04:56 ✗ Honoo no Chuunin Shiken Naruto vs Konohamaru#1: sin servidores latinos (pasada 1)
+[verificador] 18:05:01 ✓ Naruto SD: Rock Lee no Seishun Full-Power Ninden#1: 4 latinos, stream sin bytes en 25536ms
+[verificador] 18:05:04 ✗ Naruto Shippuden Sunny Side Battle#1: sin servidores latinos (pasada 1)
+[verificador] 18:05:12 ✗ Naruto Shippuden: Blood Prison#1: sin servidores latinos (pasada 1)
+[verificador] 18:05:20 ✓ Boruto: Naruto Next Generations#1: 8 latinos, stream sin bytes en 14501ms
+[verificador] 18:05:31 ✓ Naruto Shippuden#1: 23 latinos, stream sin bytes en 12954ms
+[verificador] 18:05:35 ✓ Ver Boruto: Naruto Next Generations Latino Online HD#1: 8 latinos, stream sin bytes en 72ms
+[verificador] 18:05:37 ✓ Naruto#1: 11 latinos, stream sin bytes en 12554ms
+[verificador] 18:05:44 ✓ Kiseijuu: Sei no Kakuritsu#1: 4 latinos, stream sin bytes en 5113ms
+[verificador] 18:05:48 ✗ Code Geass: Hangyaku no Lelouch#1: stream latino sin bytes (pasada 1)
+[verificador] 18:05:54 ✓ Latino Castellano Demons' Crest#1: 22 latinos, stream sin bytes en 4758ms
+[verificador] 18:06:01 ✓ Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen#1: 6 latinos, stream sin bytes en 9332ms
+[verificador] 18:06:05 ✗ Kono Subarashii Sekai ni Shukufuku wo!#1: stream latino sin bytes (pasada 1)
+[verificador] 18:06:12 ✗ Nanatsu no Taizai#1: sin servidores latinos (pasada 1)
+[verificador] 18:06:30 ✗ BLEACH#1: stream latino sin bytes (pasada 1)
+[verificador] 18:06:42 ✗ Boku no Hero Academia 4#1: sin servidores latinos (pasada 1)
+[verificador] 18:06:51 ✗ Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen 2nd Season#1: sin servidores latinos (pasada 1)
+[verificador] 18:07:04 ✗ Dark Machine: The Animation#1: sin servidores latinos (pasada 1)
+[verificador] 18:07:05 ✗ Chitose-kun wa Ramune Bin no Naka Part 2#1: sin servidores latinos (pasada 1)
+[verificador] 18:07:13 ✗ Mushoku Tensei III: Isekai Ittara Honki Dasu#1: sin servidores latinos (pasada 1)
+[verificador] 18:07:49 ✓ No Game No Life#1: 14 latinos, stream sin bytes en 40390ms
+[verificador] 18:08:02 ✓ Akame ga Kill!#1: 11 latinos, stream sin bytes en 45136ms
+[verificador] 18:08:13 ✗ Kaguya-sama wa Kokurasetai: Otona e no Kaidan#1: sin servidores latinos (pasada 1)
+[verificador] 18:08:16 ✓ Toradora!#1: 6 latinos, stream sin bytes en 22868ms
+[verificador] 18:08:33 ✓ Horimiya#1: 5 latinos, stream sin bytes en 12544ms
+[verificador] 18:08:43 ✗ Mushoku Tensei II: Isekai Ittara Honki Dasu#1: sin servidores latinos (pasada 1)
+[verificador] 18:08:52 ✗ Sasaki to Pii-chan Season 2#1: sin servidores latinos (pasada 1)
+[verificador] 18:08:53 ✓ Violet Evergarden#1: 10 latinos, stream sin bytes en 5476ms
+[verificador] 18:09:02 ✓ VINLAND SAGA#1: 17 latinos, stream sin bytes en 4736ms
+[verificador] 18:09:04 ✗ Code Geass#1: sin servidores latinos (pasada 1)
+[verificador] 18:09:13 ✗ Dr. STONE#1: sin servidores latinos (pasada 1)
+[verificador] 18:09:16 ✓ Tantei wa Mou, Shindeiru. Season 2#1: 4 latinos, stream sin bytes en 8704ms
+[verificador] 18:09:40 ✗ Boku dake ga Inai Machi#1: sin servidores latinos (pasada 1)
+[verificador] 18:09:50 ✗ Mushoku Tensei: Isekai Ittara Honki Dasu Part 2#1: sin servidores latinos (pasada 1)
+[verificador] 18:09:51 ✗ Kaguya-sama wa Kokurasetai: First Kiss wa Owaranai#1: sin servidores latinos (pasada 1)
+[verificador] 18:10:01 ✓ Haikyuu!!#1: 14 latinos, stream sin bytes en 4664ms
+[verificador] 18:10:18 ✓ Mushoku Tensei: Isekai Ittara Honki Dasu#1: 24 latinos, stream sin bytes en 11903ms
+[verificador] 18:10:26 ✗ Kizu darake Seijo yori Houfuku wo Komete Season2#1: sin servidores latinos (pasada 1)
+[verificador] 18:10:28 ✗ Kaguya-sama wa Kokurasetai: Ultra Romantic#1: sin servidores latinos (pasada 1)
+[verificador] 18:10:37 ✓ Black Clover#1: 6 latinos, stream sin bytes en 6836ms
+[verificador] 18:10:39 ✓ Kusuriya no Hitorigoto 3ra Temporada#1: 22 latinos, stream sin bytes en 5691ms
+[verificador] 18:10:46 ✓ Steins;Gate#1: 20 latinos, stream sin bytes en 5195ms
+[verificador] 18:10:49 ✗ Boku no Hero Academia 3#1: sin servidores latinos (pasada 1)
+[verificador] 18:10:57 ✓ Latino Castellano Steel Ball Run: JoJo no Kimyou na Bouken#1: 6 latinos, stream sin bytes en 6379ms
+[verificador] 18:10:58 ✗ Shingeki no Kyojin Season 3 Part 2#1: sin servidores latinos (pasada 1)
+[verificador] 18:11:06 ✗ Sora wa Akai Kawa no Hotori#1: sin servidores latinos (pasada 1)
+[verificador] 18:11:17 ✗ Re:Zero kara Hajimeru Isekai Seikatsu#1: sin servidores latinos (pasada 1)
+[verificador] 18:11:26 ✓ Mob Psycho 100#1: 10 latinos, stream sin bytes en 4496ms
+[verificador] 18:11:34 ✓ nanatsu no taizai s3#1: 6 latinos, stream sin bytes en 3524ms
+[verificador] 18:11:36 ✗ Shigatsu wa Kimi no Uso#1: sin servidores latinos (pasada 1)
+[verificador] 18:11:51 ✓ Chainsaw Man#1: 21 latinos, stream sin bytes en 9280ms
+[verificador] 18:11:54 ✓ Yakusoku no Neverland#1: 2 latinos, stream sin bytes en 14568ms
+[verificador] 18:12:01 ✗ Shingeki no Kyojin: The Final Season#1: sin servidores latinos (pasada 1)
+[verificador] 18:12:03 ✗ Boku no Hero Academia 2#1: sin servidores latinos (pasada 1)
+[verificador] 18:12:11 ✓ devils crest#1: 6 latinos, stream sin bytes en 3565ms
+[verificador] 18:12:20 ✓ los diarios de la boticaria s3#1: 6 latinos, stream sin bytes en 3976ms
+[verificador] 18:12:29 ✗ Shingeki no Kyojin Season 2#1: sin servidores latinos (pasada 1)
+[verificador] 18:12:30 ✓ Sword Art Online#1: 8 latinos, stream sin bytes en 24206ms
+[verificador] 18:12:37 ✓ bleach sennen kessen hen s4#1: 6 latinos, stream sin bytes en 2594ms
+[verificador] 18:12:43 ✓ Tokyo Ghoul#1: 15 latinos, stream sin bytes en 8995ms
+[verificador] 18:12:53 ✓ One Punch Man#1: 21 latinos, stream sin bytes en 11732ms
+[verificador] 18:13:02 ✓ Boku no Hero Academia#1: 6 latinos, stream sin bytes en 14744ms
+[verificador] 18:13:04 ✓ tougen anki temporada 2#1: 6 latinos, stream sin bytes en 5855ms
+[verificador] 18:13:17 ✓ DEATH NOTE#1: 42 latinos, stream sin bytes en 10150ms
+[verificador] 18:13:21 ✓ Jujutsu Kaisen#1: 39 latinos, stream sin bytes en 12511ms
+[verificador] 18:13:28 ✗ oshi no ko s3#1: stream latino sin bytes (pasada 1)
+[verificador] 18:13:38 ✓ Kimetsu no Yaiba#1: 36 latinos, stream sin bytes en 15438ms
+[verificador] 18:13:45 ✓ Shingeki no Kyojin#1: 12 latinos, stream sin bytes en 10864ms
+[verificador] 18:13:46 ✓ otonari ni ginga#1: 6 latinos, stream sin bytes en 4160ms
+[verificador] 18:13:50 ✗ jojos bizarre adventure steel ball run s6#1: sin servidores latinos (pasada 1)
+[verificador] 18:13:51 ✗ yaiba samurai legend#1: sin servidores latinos (pasada 1)
+[verificador] 18:13:54 ✗ rompiendo el hielo#1: sin servidores latinos (pasada 1)
+[verificador] 18:13:55 ✗ rilakkuma#1: sin servidores latinos (pasada 1)
+[verificador] 18:13:59 ✗ Demons’ Crest#1: sin servidores latinos (pasada 1)
+[verificador] 18:14:01 ✗ Sekai Saikyou no Majo, Hajimemashita#1: sin servidores latinos (pasada 1)
+[verificador] 18:14:27 ✗ Juuou Mujin Dandivine#1: sin servidores latinos (pasada 1)
+[verificador] 18:14:44 ✓ Hyouken no Majutsushi ga Sekai wo Suberu II#1: 21 latinos, stream sin bytes en 13096ms
+[verificador] 18:14:44 ✗ Kikansha no Mahou wa Tokubetsu desu 2nd Season#1: sin servidores latinos (pasada 1)
+[verificador] 18:15:19 ✗ Toaru Anbu no ITEM#1: sin servidores latinos (pasada 1)
+[verificador] 18:15:21 ✗ Tetsuryou! meet with Tetsudou Musume#1: sin servidores latinos (pasada 1)
+[verificador] 18:15:54 ✗ Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen#1: sin servidores latinos (pasada 1)
+[verificador] 18:15:55 ✗ Tensei shitara Ken deshita II#1: sin servidores latinos (pasada 1)
+[verificador] 18:16:05 ✓ Tougen Anki: Nikko Kegon no Taki-hen#1: 4 latinos, stream sin bytes en 5391ms
+[verificador] 18:16:16 ✓ Tokyo Revengers: Santen Sensou-hen#1: 10 latinos, stream sin bytes en 5538ms
+[verificador] 18:16:26 ✗ Steel Ball Run: JoJo no Kimyou na Bouken#1: sin servidores latinos (pasada 1)
+[verificador] 18:16:30 ✗ FX Senshi Kurumi-chan#1: sin servidores latinos (pasada 1)
+[verificador] 18:16:41 ✓ Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru#1: 5 latinos, stream sin bytes en 5765ms
+[verificador] 18:16:49 ✗ Koori no Jouheki 2nd Season#1: sin servidores latinos (pasada 1)
+[verificador] 18:16:56 ✗ Kusuriya no Hitorigoto 3rd Season#1: sin servidores latinos (pasada 1)
+[verificador] 18:17:01 ✗ Uchi no Otouto-domo ga Sumimasen#1: sin servidores latinos (pasada 1)
+[verificador] 18:17:10 ✓ magic knight rayearth 2026#1: 6 latinos, stream sin bytes en 8068ms
+[verificador] 18:17:13 ✗ hotaru no yomeiri#1: sin servidores latinos (pasada 1)
+[verificador] 18:17:26 ✓ Tenki no Ko#1: 5 latinos, stream sin bytes en 10127ms
+[verificador] 18:17:35 ✗ Katanagatari#1: sin servidores latinos (pasada 1)
+[verificador] 18:17:39 ✓ given#1: 12 latinos, stream sin bytes en 6906ms
+[verificador] 18:17:58 ✗ Redline#1: stream latino sin bytes (pasada 1)
+[verificador] 18:18:02 ✗ Natsume Yuujinchou#1: stream latino sin bytes (pasada 1)
+[verificador] 18:18:38 ✗ One Outs#1: sin servidores latinos (pasada 1)
+[verificador] 18:19:02 ✓ Usagi Drop#1: 4 latinos, stream sin bytes en 18252ms
+[verificador] 18:19:03 ✗ Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai.#1: sin servidores latinos (pasada 1)
+[verificador] 18:19:42 ✗ NHK ni Youkoso!#1: sin servidores latinos (pasada 1)
+[verificador] 18:20:09 ✗ Made in Abyss: Hourou Suru Tasogare#1: sin servidores latinos (pasada 1)
+[verificador] 18:20:24 ✗ Bakemonogatari#1: sin servidores latinos (pasada 1)
+[verificador] 18:20:27 ✗ Psycho-Pass#1: stream latino sin bytes (pasada 1)
+[verificador] 18:20:39 ✓ Chou Kaguya-hime!#1: 15 latinos, stream sin bytes en 5974ms
+[verificador] 18:20:49 ✓ Initial D First Stage#1: 8 latinos, stream sin bytes en 4452ms
+[verificador] 18:20:50 ✗ Baccano!#1: sin servidores latinos (pasada 1)
+[verificador] 18:21:18 ✓ Violet Evergarden: Kitto "Ai" wo Shiru Hi ga Kuru no Darou#1: 51 latinos, stream sin bytes en 25007ms
+[verificador] 18:21:29 ✓ Fumetsu no Anata e#1: 47 latinos, stream sin bytes en 5768ms
+[verificador] 18:21:29 ✗ Kaze no Tani no Nausicaä#1: sin servidores latinos (pasada 1)
+[verificador] 18:21:52 ✗ Kaze ga Tsuyoku Fuiteiru#1: sin servidores latinos (pasada 1)
+[verificador] 18:22:02 ✓ Vivy: Fluorite Eye's Song#1: 9 latinos, stream sin bytes en 4923ms
+[verificador] 18:22:07 ✗ Barakamon#1: sin servidores latinos (pasada 1)
+[verificador] 18:22:46 ✓ Saenai Heroine no Sodatekata Fine#1: 4 latinos, stream sin bytes en 33157ms
+[verificador] 18:22:55 ✗ Josee to Tora to Sakana-tachi#1: stream latino sin bytes (pasada 1)
+[verificador] 18:23:01 ✗ Sangatsu no Lion#1: sin servidores latinos (pasada 1)
+[verificador] 18:23:09 ✓ Houseki no Kuni#1: 8 latinos, stream sin bytes en 4616ms
+[verificador] 18:23:18 ✓ Shinseiki Evangelion#1: 20 latinos, stream sin bytes en 5131ms
+[verificador] 18:23:20 ✗ Uchuu Kyoudai#1: sin servidores latinos (pasada 1)
+[verificador] 18:23:29 ✓ Nippon Sangoku#1: 26 latinos, stream sin bytes en 4475ms
+[verificador] 18:23:36 ✗ Sayonara no Asa ni Yakusoku no Hana wo Kazarou#1: sin servidores latinos (pasada 1)
+[verificador] 18:23:38 ✓ Dandadan#1: 29 latinos, stream sin bytes en 5018ms
+[verificador] 18:23:48 ✓ Mahou Shoujo Madoka★Magica#1: 18 latinos, stream sin bytes en 4851ms
+[verificador] 18:24:35 ✗ Koukaku Kidoutai: Stand Alone Complex#1: sin servidores latinos (pasada 1)
+[verificador] 18:24:46 ✗ Saiki Kusuo no Ψ-nan (TV)#1: sin servidores latinos (pasada 1)
+[verificador] 18:24:55 ✓ Hunter x Hunter#1: 11 latinos, stream sin bytes en 14994ms
+[verificador] 18:25:04 ✓ Banana Fish#1: 7 latinos, stream sin bytes en 4590ms
+[verificador] 18:25:06 ✗ Rainbow: Nisha Rokubou no Shichinin#1: sin servidores latinos (pasada 1)
+[verificador] 18:25:45 ✓ Summertime Render#1: 15 latinos, stream sin bytes en 34613ms
+[verificador] 18:25:46 ✗ Grand Blue#1: sin servidores latinos (pasada 1)
+[verificador] 18:25:55 ✓ Yu Yu Hakusho#1: 13 latinos, stream sin bytes en 5128ms
+[verificador] 18:26:04 ✓ Kaoru Hana wa Rin to Saku#1: 23 latinos, stream sin bytes en 5023ms
+[verificador] 18:26:14 ✓ Ousama Ranking#1: 12 latinos, stream sin bytes en 5630ms
+[verificador] 18:26:26 ✗ Nichijou#1: sin servidores latinos (pasada 1)
+[verificador] 18:26:46 ✓ Shouwa Genroku Rakugo Shinjuu#1: 5 latinos, stream sin bytes en 26633ms
+[verificador] 18:26:47 ✗ Sora yori mo Tooi Basho#1: sin servidores latinos (pasada 1)
+[verificador] 18:26:56 ✓ Tongari Boushi no Atelier#1: 29 latinos, stream sin bytes en 5143ms
+[verificador] 18:27:12 ✗ Yojouhan Shinwa Taikei#1: sin servidores latinos (pasada 1)
+[verificador] 18:27:19 ✓ Samurai Champloo#1: 4 latinos, stream sin bytes en 17549ms
+[verificador] 18:27:23 ✓ Slam Dunk#1: 11 latinos, stream sin bytes en 6609ms
+[verificador] 18:27:28 ✓ [Oshi no Ko]#1: 32 latinos, stream sin bytes en 4962ms
+[verificador] 18:27:40 ✗ Kimi no Suizou wo Tabetai#1: stream latino sin bytes (pasada 1)
+[verificador] 18:27:41 ✗ Hotaru no Haka#1: sin servidores latinos (pasada 1)
+[verificador] 18:27:52 ✓ Ookami Kodomo no Ame to Yuki#1: 3 latinos, stream sin bytes en 5208ms
+[verificador] 18:28:00 ✓ Nana#1: 8 latinos, stream sin bytes en 4529ms
+[verificador] 18:28:07 ✗ PERFECT BLUE#1: sin servidores latinos (pasada 1)
+[verificador] 18:28:19 ✓ Dungeon Meshi#1: 16 latinos, stream sin bytes en 6069ms
+[verificador] 18:28:28 ✗ Ikoku Nikki#1: sin servidores latinos (pasada 1)
+[verificador] 18:28:37 ✓ Ping Pong the Animation#1: 20 latinos, stream sin bytes en 4020ms
+[verificador] 18:28:45 ✓ Look Back#1: 9 latinos, stream sin bytes en 21383ms
+[verificador] 18:28:47 ✓ Odd Taxi#1: 14 latinos, stream sin bytes en 5475ms
+[verificador] 18:28:55 ✓ Cyberpunk: Edgerunners#1: 31 latinos, stream sin bytes en 6049ms
+[verificador] 18:29:04 ✓ Mushishi#1: 6 latinos, stream sin bytes en 4769ms
+[verificador] 18:29:09 ✓ Made in Abyss#1: 22 latinos, stream sin bytes en 18521ms
+[verificador] 18:29:25 ✓ Tengen Toppa Gurren Lagann#1: 5 latinos, stream sin bytes en 14561ms
+[verificador] 18:29:27 ✗ Chi. Chikyuu no Undou ni Tsuite#1: sin servidores latinos (pasada 1)
+[verificador] 18:29:45 ✓ Mononoke Hime#1: 23 latinos, stream sin bytes en 15534ms
+[verificador] 18:29:56 ✗ Great Teacher Onizuka#1: sin servidores latinos (pasada 1)
+[verificador] 18:30:09 ✓ Howl no Ugoku Shiro#1: 8 latinos, stream sin bytes en 18336ms
+[verificador] 18:30:19 ✓ Bocchi the Rock!#1: 30 latinos, stream sin bytes en 5161ms
+[verificador] 18:30:29 ✓ Cowboy Bebop#1: 14 latinos, stream sin bytes en 5306ms
+[verificador] 18:30:35 ✗ Takopii no Genzai#1: sin servidores latinos (pasada 1)
+[verificador] 18:30:39 ✓ Hajime no Ippo#1: 11 latinos, stream sin bytes en 4950ms
+[verificador] 18:30:51 ✓ Kusuriya no Hitorigoto#1: 36 latinos, stream sin bytes en 8769ms
+[verificador] 18:30:59 ✓ Sen to Chihiro no Kamikakushi#1: 12 latinos, stream sin bytes en 20706ms
+[verificador] 18:31:02 ✓ Monster#1: 14 latinos, stream sin bytes en 5330ms
+[verificador] 18:31:09 ✓ Gintama#1: 3 latinos, stream sin bytes en 5226ms
+[verificador] 18:31:26 ✓ Fullmetal Alchemist: Brotherhood#1: 24 latinos, stream sin bytes en 11770ms
+[verificador] 18:31:28 ✗ Ginga Eiyuu Densetsu#1: sin servidores latinos (pasada 1)
+[verificador] 18:31:35 ✓ Sousou no Frieren#1: 32 latinos, stream sin bytes en 6134ms
+[verificador] 18:31:57 ✗ Romeria Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita#1: sin servidores latinos (pasada 1)
+[verificador] 18:32:06 ✗ Gensou Suikoden#1: sin servidores latinos (pasada 1)
+[verificador] 18:32:18 ✗ Keroro Gunsou☆#1: sin servidores latinos (pasada 1)
+[verificador] 18:32:33 ✓ Ao no Hako 2nda Temporada#1: 15 latinos, stream sin bytes en 8888ms
+[verificador] 18:32:41 ✓ Ao Ashi 2nda Temporada#1: 7 latinos, stream sin bytes en 31711ms
+[verificador] 18:32:42 ✓ TANK CHAIR: Sensha Isu#1: 15 latinos, stream sin bytes en 4556ms
+[verificador] 18:32:52 ✓ Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai#1: 17 latinos, stream sin bytes en 5038ms
+[verificador] 18:32:57 ✗ Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta#1: sin servidores latinos (pasada 1)
+[verificador] 18:33:15 ✗ Seitokai ni mo Ana wa Aru!#1: sin servidores latinos (pasada 1)
+[verificador] 18:33:23 ✗ Oji-san wa Kawaii Mono ga Osuki.#1: sin servidores latinos (pasada 1)
+[verificador] 18:33:51 ✗ Hotel Inhumans 2nda Temporada#1: sin servidores latinos (pasada 1)
+[verificador] 18:34:00 ✓ PSYЯEN#1: 4 latinos, stream sin bytes en 4245ms
+[verificador] 18:34:03 ✗ Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.#1: sin servidores latinos (pasada 1)
+[verificador] 18:34:23 ✗ Kanata Kara#1: sin servidores latinos (pasada 1)
+[verificador] 18:34:52 ✗ Mahou Shoujo Ikusei Keikaku: restart#1: sin servidores latinos (pasada 1)
+[verificador] 18:34:55 ✗ Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onnanoko wo Ippai Click Shimasu#1: sin servidores latinos (pasada 1)
+[verificador] 18:35:13 ✗ Kyouran Reijou Nia Liston#1: sin servidores latinos (pasada 1)
+[verificador] 18:35:47 ✗ Junket Bank#1: sin servidores latinos (pasada 1)
+[verificador] 18:36:07 ✗ Choujun! Choujou Senpai#1: sin servidores latinos (pasada 1)
+[verificador] 18:36:15 ✗ Battle Spirits [Re]: Zekkai no Kuu#1: sin servidores latinos (pasada 1)
+[verificador] 18:36:17 ✗ Girls und Panzer: Saishuushou 5#1: sin servidores latinos (pasada 1)
+[verificador] 18:36:37 ✗ Shuiro no Kamen#1: sin servidores latinos (pasada 1)
+[verificador] 18:36:39 ✗ Seishun Buta Yarou wa Dear Friend no Yume wo Minai#1: sin servidores latinos (pasada 1)
+[verificador] 18:36:56 ✓ Made in Abyss: Mezameru Shinpi#1: 22 latinos, stream sin bytes en 12460ms
+[verificador] 18:37:28 ✗ BanG Dream! Ave Mujica: prima aurora#1: sin servidores latinos (pasada 1)
+[verificador] 18:37:49 ✗ Maebashi Witches: Majo Minarai no Emoemories#1: sin servidores latinos (pasada 1)
+[verificador] 18:38:16 ✗ GROTESQQQUE#1: sin servidores latinos (pasada 1)
+[verificador] 18:38:38 ✗ Cardfight!! Vanguard Divinez Unmei Seisen-hen#1: sin servidores latinos (pasada 1)
+[verificador] 18:39:02 ✗ Rakuen Tsuihou: Kokoro no Resonance#1: sin servidores latinos (pasada 1)
+[verificador] 18:39:23 ✗ Mahou no Princess Minky Momo - Akogare no Yume he, Magokoro no Duo#1: sin servidores latinos (pasada 1)
+[verificador] 18:39:26 ✗ Mahoutsukai no Yoru#1: sin servidores latinos (pasada 1)
+[verificador] 18:39:50 ✓ Fool Night#1: 6 latinos, stream sin bytes en 19928ms
+[verificador] 18:40:21 ✗ Soukou Kihei Votoms: Haiiro no Hexe#1: sin servidores latinos (pasada 1)
+[verificador] 18:40:41 ✗ Takopii no Genzai: Arigatou, Mata Ashita#1: sin servidores latinos (pasada 1)
+[verificador] 18:41:18 ✗ Disney Twisted-Wonderland: THE ANIMATION - 2nda Temporada: EPISODE of SAVANACLAW#1: sin servidores latinos (pasada 1)
+[verificador] 18:41:31 ✗ Norman the Snowman: Kodomo-tachi no Hitotsuboshi#1: sin servidores latinos (pasada 1)
+[verificador] 18:41:37 ✗ Kyouran Reijou Nia Liston 9#1: sin servidores latinos (pasada 1)
+[verificador] 18:41:47 ✗ Chii Fuyo 9#1: sin servidores latinos (pasada 1)
+[verificador] 18:42:06 ✗ Spirit Circle#1: sin servidores latinos (pasada 1)
+[verificador] 18:42:08 ✗ Tensei Goblin dakedo Shitsumon Aru?#1: sin servidores latinos (pasada 1)
+[verificador] 18:42:29 ✗ Shiotaiou no Satou-san ga Ore ni dake Amai#1: sin servidores latinos (pasada 1)
+[verificador] 18:42:38 ✓ Latino Koori no Jouheki 2nda Temporada#1: 4 latinos, stream sin bytes en 4855ms
+[verificador] 18:43:03 ✗ Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku#1: sin servidores latinos (pasada 1)
+[verificador] 18:43:33 ✗ La emperatriz divorciada Temporada 1 Capítulo 7#1: stream latino sin bytes (pasada 1)
+[verificador] 18:43:41 ✓ psyren#1: 6 latinos, stream sin bytes en 3216ms
+[verificador] 18:43:47 ✓ tank chair#1: 6 latinos, stream sin bytes en 2784ms
+[verificador] 18:43:55 ✓ overgeared#1: 6 latinos, stream sin bytes en 3737ms
+[verificador] 18:43:59 ✗ GET JIRO Temporada 1 Capítulo 10#1: sin servidores latinos (pasada 1)
+[verificador] 18:44:03 ✓ la caja azul#1: 8 latinos, stream sin bytes en 4300ms
+[verificador] 18:44:08 ✗ Kanojo, Okarishimasu 5th Season#1: sin servidores latinos (pasada 1)
+[verificador] 18:44:13 ✓ Kanojo, Okarishimasu 4th Season#1: 8 latinos, stream sin bytes en 60ms
+[verificador] 18:44:19 ✓ Kanojo, Okarishimasu 2nd Season#1: 7 latinos, stream sin bytes en 76ms
+[verificador] 18:44:24 ✓ Kanojo, Okarishimasu 3rd Season#1: 8 latinos, stream sin bytes en 55ms
+[verificador] 18:44:25 ✗ Choujun! Choujou-senpai#1: sin servidores latinos (pasada 1)
+[verificador] 18:44:29 ✓ Rent-a-Girlfriend#1: 6 latinos, stream sin bytes en 85ms
+[verificador] 18:44:43 ✓ Naruto to Boruto: The Live 2019#1: 7 latinos, stream sin bytes en 8439ms
+[verificador] 18:44:48 ✗ Hajime no Ippo: New Challenger#1: sin servidores latinos (pasada 1)
+[verificador] 18:44:57 ✓ Lapis Re:LiGHTs#1: 5 latinos, stream sin bytes en 10339ms
+[verificador] 18:45:07 ✓ Ver Re:Monster Latino Online HD#1: 6 latinos, stream sin bytes en 3898ms
+[verificador] 18:45:16 ✓ Re:Monster#1: 16 latinos, stream sin bytes en 22921ms
+[verificador] 18:45:25 ✗ Re: Hamatora#1: sin servidores latinos (pasada 1)
+[verificador] 18:45:33 ✗ Hamatora#1: sin servidores latinos (pasada 1)
+[verificador] 18:45:58 ✓ Naruto: Guardianes del Reino de la Luna Creciente#1: 7 latinos, stream sin bytes en 19763ms
+[verificador] 18:46:12 ✗ Yowamushi Pedal Re ROAD#1: sin servidores latinos (pasada 1)
+[verificador] 18:46:27 ✓ Naruto: La Leyenda de la Piedra De Gelel#1: 7 latinos, stream sin bytes en 23258ms
+[verificador] 18:46:36 ✓ Naruto: ¡Batalla ninja en la tierra de la nieve!#1: 7 latinos, stream sin bytes en 19375ms
+[verificador] 18:46:52 ✓ Naruto Bersyukur#1: 7 latinos, stream sin bytes en 20859ms
+[verificador] 18:47:00 ✗ Entre mujeres#1: stream latino sin bytes (pasada 1)
+[verificador] 18:47:00 ✓ Naruto: Caminos Cruzados OVA#1: 7 latinos, stream sin bytes en 20167ms
+[verificador] 18:47:13 ✓ Expediente Linares#1: 4 latinos, stream sin bytes en 8975ms
+[verificador] 18:47:23 ✓ La reina africana#1: 4 latinos, stream sin bytes en 5568ms
+[verificador] 18:47:46 ✗ Maddie's Secret#1: sin servidores latinos (pasada 1)
+[verificador] 18:48:21 ✗ The Mutiny of the Elsinore#1: sin servidores latinos (pasada 1)
+[verificador] 18:48:32 ✓ Elsinore#1: 1 latinos, stream sin bytes en 6630ms
+[verificador] 18:48:43 ✓ The Trials of Karen Read#1: 5 latinos, stream sin bytes en 6538ms
+[verificador] 18:48:44 ✗ Hamlet at Elsinore#1: sin servidores latinos (pasada 1)
+[verificador] 18:49:06 ✗ Breeders#1: sin servidores latinos (pasada 1)
+[verificador] 18:49:49 ✗ Breeder#1: sin servidores latinos (pasada 1)
+[verificador] 18:49:54 ✗ Nina Forever#1: sin servidores latinos (pasada 1)
+[verificador] 18:49:55 ✓ Ver Kanojo, Okarishimasu S1 y S2 Latino Online HD#1: 6 latinos, stream sin bytes en 69ms
+[verificador] 18:50:13 ✓ Dexter: Resurrección#1: 1 latinos, stream sin bytes en 13868ms
+[verificador] 18:50:41 ✗ Sister Street Fighter#1: sin servidores latinos (pasada 1)
+[verificador] 18:51:02 ✗ The Street Fighter#1: sin servidores latinos (pasada 1)
+[verificador] 18:51:38 ✗ Street Fighter, la serie Animada#1: sin servidores latinos (pasada 1)
+[verificador] 18:51:57 ✗ Street Fighter: Resurrection#1: sin servidores latinos (pasada 1)
+[verificador] 18:52:12 ✓ Street Fighter: La última batalla#1: 21 latinos, stream sin bytes en 8769ms
+[verificador] 18:52:22 ✗ Street Fighter II: La película#1: stream latino sin bytes (pasada 1)
+[verificador] 18:52:24 ✗ Street Fighter: Assassin's fist#1: sin servidores latinos (pasada 1)
+[verificador] 18:52:32 ✓ Street Fighter: La leyenda#1: 5 latinos, stream sin bytes en 5521ms
+[verificador] 18:52:35 ✓ Street Fighter: El puño del asesino#1: 5 latinos, stream sin bytes en 7288ms
+[verificador] 18:52:41 ✗ Street Fighter Alpha#1: stream latino sin bytes (pasada 1)
+[verificador] 18:52:47 ✗ Street Fighter Alpha: Generations#1: stream latino sin bytes (pasada 1)
+[verificador] 18:52:52 ✗ Street Fighter II V#1: stream latino sin bytes (pasada 1)
+[verificador] 18:52:56 ✓ Street Fighter II: La pelicula Animada#1: 10 latinos, stream sin bytes en 4493ms
+[verificador] 18:53:06 ✗ Culpa tuya: Londres#1: stream latino sin bytes (pasada 1)
+[verificador] 18:53:08 ✓ Street Fighter#1: 19 latinos, stream sin bytes en 9997ms
+[verificador] 18:53:56 ✗ El Secreto de Alejandra#1: sin servidores latinos (pasada 1)
+[verificador] 18:54:05 ✗ El secreto de los dioses cocotama#1: sin servidores latinos (pasada 1)
+[verificador] 18:54:45 ✗ El Secreto de Akko#1: sin servidores latinos (pasada 1)
+[verificador] 18:55:04 ✗ El secreto del río#1: stream latino sin bytes (pasada 1)
+[verificador] 18:55:27 ✗ Jardín secreto#1: stream latino sin bytes (pasada 1)
+[verificador] 18:55:35 ✗ El círculo secreto#1: sin servidores latinos (pasada 1)
+[verificador] 18:56:21 ✗ Amor secreto#1: sin servidores latinos (pasada 1)
+[verificador] 18:56:29 ✗ El camino secreto#1: sin servidores latinos (pasada 1)
+[verificador] 18:57:09 ✗ Secreto de Amor#1: sin servidores latinos (pasada 1)
+[verificador] 18:57:29 ✗ Mi Secreto#1: sin servidores latinos (pasada 1)
+[verificador] 18:57:58 ✗ Objetivo Secreto#1: stream latino sin bytes (pasada 1)
+[verificador] 18:58:04 ✗ El secreto de Puente Viejo#1: sin servidores latinos (pasada 1)
+[verificador] 18:58:08 ✓ Secretos del deporte: El tiroteo en Hawthorne Hill#1: 2 latinos, stream sin bytes en 4826ms
+[verificador] 18:58:13 ✓ El secreto del herrerillo#1: 2 latinos, stream sin bytes en 4752ms
+[verificador] 18:58:18 ✓ El secreto de Marrowbone#1: 1 latinos, stream sin bytes en 4285ms
+[verificador] 18:58:22 ✓ Polloliebre y el secreto de la marmota#1: 2 latinos, stream sin bytes en 4135ms
+[verificador] 18:58:28 ✗ Secretos del deporte (Reino Unido): Jamie Vardy#1: stream latino sin bytes (pasada 1)
+[verificador] 18:58:32 ✗ Secretos del deporte (Reino Unido): Vinnie Jones#1: stream latino sin bytes (pasada 1)
+[verificador] 18:58:38 ✗ Servicio Secreto by Chicote#1: stream latino sin bytes (pasada 1)
+[verificador] 18:58:40 ✗ Secretos del deporte (Reino Unido): El milagro de Estambul#1: stream latino sin bytes (pasada 1)
+[verificador] 18:58:47 ✓ Secretos del deporte: La muerte y la vida de Lamar Odom#1: 1 latinos, stream sin bytes en 4306ms
+[verificador] 18:58:57 ✗ 25 años de secretos#1: sin servidores latinos (pasada 1)
+[verificador] 18:58:57 ✓ Gremlins: Los Secretos de Mogwai#1: 2 latinos, stream sin bytes en 4951ms
+[verificador] 18:59:06 ✓ Russell Brand: Un secreto a voces#1: 2 latinos, stream sin bytes en 5308ms
+[verificador] 18:59:09 ✓ El abismo secreto#1: 18 latinos, stream sin bytes en 6187ms
+[verificador] 18:59:15 ✓ Los secretos que ocultamos#1: 4 latinos, stream sin bytes en 4799ms
+[verificador] 18:59:18 ✓ El secreto del orfebre#1: 6 latinos, stream sin bytes en 4879ms
+[verificador] 18:59:23 ✓ El secreto del refugio#1: 2 latinos, stream sin bytes en 4803ms
+[verificador] 18:59:27 ✓ Un terrible secreto#1: 2 latinos, stream sin bytes en 4442ms
+[verificador] 18:59:34 ✓ El secreto de Santa#1: 18 latinos, stream sin bytes en 5479ms
+[verificador] 18:59:36 ✓ Amélie y los secretos de la lluvia#1: 17 latinos, stream sin bytes en 4805ms
+[verificador] 18:59:46 ✓ El agente secreto#1: 11 latinos, stream sin bytes en 5689ms
+[verificador] 18:59:47 ✓ El secreto de los pájaros cantores#1: 10 latinos, stream sin bytes en 5298ms
+[verificador] 19:00:00 ✓ Melodía de un amor secreto#1: 2 latinos, stream sin bytes en 7036ms
+[verificador] 19:00:00 ✓ Un secreto mágico#1: 2 latinos, stream sin bytes en 9561ms
+[verificador] 19:00:12 ✓ Un oscuro secreto#1: 8 latinos, stream sin bytes en 8050ms
+[verificador] 19:00:20 ✓ Coven Academy: El Secreto de las Brujas#1: 3 latinos, stream sin bytes en 14648ms
+[verificador] 19:00:28 ✓ El Secreto#1: 6 latinos, stream sin bytes en 11633ms
+[verificador] 19:00:30 ✗ Cadillac Records#1: stream latino sin bytes (pasada 1)
+[verificador] 19:01:15 ✗ Hey Remember!#1: sin servidores latinos (pasada 1)
+[verificador] 19:01:23 ✗ Remember This?#1: sin servidores latinos (pasada 1)
+[verificador] 19:02:24 ✗ Hello Remember Me#1: sin servidores latinos (pasada 1)
+[verificador] 19:02:25 ✗ I Remember Harlem#1: sin servidores latinos (pasada 1)
+[verificador] 19:03:12 ✗ Remember my boy#1: sin servidores latinos (pasada 1)
+[verificador] 19:03:19 ✗ Do You Remember?#1: sin servidores latinos (pasada 1)
+[verificador] 19:04:02 ✗ I Remember Nelson#1: sin servidores latinos (pasada 1)
+[verificador] 19:04:10 ✗ Remember When#1: sin servidores latinos (pasada 1)
+[verificador] 19:05:04 ✗ Remember 15#1: sin servidores latinos (pasada 1)
+[verificador] 19:05:14 ✗ A Woman to Remember#1: sin servidores latinos (pasada 1)
+[verificador] 19:05:36 ✗ David Crosby: Remember My Name#1: sin servidores latinos (pasada 1)
+[verificador] 19:05:47 ✗ Remember Me, Mommy?#1: stream latino sin bytes (pasada 1)
+[verificador] 19:05:54 ✗ Remember WENN#1: sin servidores latinos (pasada 1)
+[verificador] 19:06:02 ✗ Remember Me#1: stream latino sin bytes (pasada 1)
+[verificador] 19:06:05 ✗ I Remember You#1: stream latino sin bytes (pasada 1)
+[verificador] 19:06:12 ✗ A Murder to Remember#1: stream latino sin bytes (pasada 1)
+[verificador] 19:06:15 ✗ Why Does Nobody Remember Me in This World?#1: stream latino sin bytes (pasada 1)
+[verificador] 19:06:24 ✗ Haiyoru! Nyaruani: Remember My Love#1: sin servidores latinos (pasada 1)
+[verificador] 19:06:27 ✓ Remember#1: 8 latinos, stream sin bytes en 9967ms
+[verificador] 19:06:37 ✗ To Heart: Remember My Memories#1: sin servidores latinos (pasada 1)
+[verificador] 19:07:09 ✗ Urusei Yatsura Movie 3: Remember My Love#1: sin servidores latinos (pasada 1)
+[verificador] 19:07:30 ✗ Terror Re-Animator#1: sin servidores latinos (pasada 1)
+[verificador] 19:08:11 ✗ Re-animator 2#1: sin servidores latinos (pasada 1)
+[verificador] 19:08:26 ✗ Bride of Re-Animator Documentary#1: sin servidores latinos (pasada 1)
+[verificador] 19:09:00 ✗ Re-Animator Resurrectus#1: sin servidores latinos (pasada 1)
+[verificador] 19:09:25 ✗ Herbert West: Reanimator#1: sin servidores latinos (pasada 1)
+[verificador] 19:09:48 ✗ Reanimator Academy#1: sin servidores latinos (pasada 1)
+[verificador] 19:10:10 ✗ Beyond Re-Animator#1: sin servidores latinos (pasada 1)
+[verificador] 19:10:35 ✗ La novia de Re-Animator#1: sin servidores latinos (pasada 1)
+[verificador] 19:10:48 ✓ El Primer Rey#1: 8 latinos, stream sin bytes en 8361ms
+[verificador] 19:11:01 ✗ Re-Animator#1: sin servidores latinos (pasada 1)
+[verificador] 19:11:47 ✗ You're Not Alone#1: sin servidores latinos (pasada 1)
+[verificador] 19:12:04 ✗ Bullied: You're Not Alone#1: sin servidores latinos (pasada 1)
+[verificador] 19:12:38 ✗ Hai, They Recycle Heartbreaks in Tokyo so Nothing's Wasted#1: sin servidores latinos (pasada 1)
+[verificador] 19:12:58 ✗ REUSE Because You Can't Recycle The Planet#1: sin servidores latinos (pasada 1)
+[verificador] 19:13:25 ✗ How Do They Recycle Paper?#1: sin servidores latinos (pasada 1)
+[verificador] 19:13:44 ✗ The Recycle King#1: sin servidores latinos (pasada 1)
+[verificador] 19:14:18 ✗ Seduce Reuse Recycle#1: sin servidores latinos (pasada 1)
+[verificador] 19:14:38 ✗ I CAN Recycle#1: sin servidores latinos (pasada 1)
+[verificador] 19:15:04 ✗ Recycle Me#1: sin servidores latinos (pasada 1)
+[verificador] 19:15:37 ✗ Recycle#1: sin servidores latinos (pasada 1)
+[verificador] 19:15:57 ✗ Recycle Rex#1: sin servidores latinos (pasada 1)
+[verificador] 19:16:14 ✓ "Oshi no Ko"#1: 11 latinos, stream sin bytes en 12539ms
+[verificador] 19:16:25 ✗ Recep İvedik 8: Veresiye#1: sin servidores latinos (pasada 1)
+[verificador] 19:16:26 ✗ #Zombie Sagashitemasu#1: sin servidores latinos (pasada 1)
+[verificador] 19:16:35 ✓ Ver Oshi no Ko Online HD#1: 7 latinos, stream sin bytes en 3917ms
+[verificador] 19:16:46 ✗ Re:Zero kara Hajimeru Isekai Seikatsu - Memory Snow#1: sin servidores latinos (pasada 1)
+[verificador] 19:16:56 ✗ Re:Zero kara Hajimeru Isekai Seikatsu: Shin Henshuu-ban#1: sin servidores latinos (pasada 1)
+[verificador] 19:17:06 ✗ Re:Zero kara Hajimeru Isekai Seikatsu 4th Season#1: sin servidores latinos (pasada 1)
+[verificador] 19:17:15 ✗ Oshi no Ko: The Final Act#1: sin servidores latinos (pasada 1)
+[verificador] 19:17:16 ✗ Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season#1: sin servidores latinos (pasada 1)
+[verificador] 19:17:28 ✗ Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season#1: sin servidores latinos (pasada 1)
+[verificador] 19:18:05 ✗ Rent a Ride#1: sin servidores latinos (pasada 1)
+[verificador] 19:18:15 ✗ Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Película: Orion no Ya#1: sin servidores latinos (pasada 1)
+[verificador] 19:18:23 ✗ Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka V#1: sin servidores latinos (pasada 1)
+[verificador] 19:18:27 ✗ Rent A Boyfriend#1: sin servidores latinos (pasada 1)
+[verificador] 19:18:34 ✗ Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka IV#1: sin servidores latinos (pasada 1)
+[verificador] 19:18:36 ✗ Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka III#1: sin servidores latinos (pasada 1)
+[verificador] 19:18:43 ✗ Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Gaiden: Sword Oratoria#1: sin servidores latinos (pasada 1)
+[verificador] 19:18:45 ✗ Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka II#1: sin servidores latinos (pasada 1)
+[verificador] 19:19:06 ✗ Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka#1: sin servidores latinos (pasada 1)
+[verificador] 19:19:44 ✗ Det' ren kage, mand#1: sin servidores latinos (pasada 1)
+[verificador] 19:20:05 ✗ Zhang Shi Liao Ren#1: sin servidores latinos (pasada 1)
+[verificador] 19:20:32 ✗ Ren Jian Shi Er#1: sin servidores latinos (pasada 1)
+[verificador] 19:20:54 ✗ Ren je rot#1: sin servidores latinos (pasada 1)
+[verificador] 19:21:22 ✗ Ren teknologi#1: sin servidores latinos (pasada 1)
+[verificador] 19:21:42 ✗ Soy Ren Feifan#1: sin servidores latinos (pasada 1)
+[verificador] 19:21:58 ✓ fei ren zai#1: 4 latinos, stream sin bytes en 11357ms
+[verificador] 19:22:12 ✗ Wen Zhou Yi Jia Ren#1: sin servidores latinos (pasada 1)
+[verificador] 19:22:49 ✗ Ren: The Girl with the Mark#1: sin servidores latinos (pasada 1)
+[verificador] 19:22:59 ✗ Ren & Stimpy: Have Yourself a Stinky Little Christmas#1: sin servidores latinos (pasada 1)
+[verificador] 19:23:36 ✗ Ren & Stimpy: The Lost Episodes#1: sin servidores latinos (pasada 1)
+[verificador] 19:23:58 ✗ Happy Happy Joy Joy: The Ren & Stimpy Story#1: sin servidores latinos (pasada 1)
+[verificador] 19:24:21 ✗ The Ren & Stimpy Show#1: sin servidores latinos (pasada 1)
+[verificador] 19:24:46 ✗ Ren & Stimpy Adult Party Cartoon#1: sin servidores latinos (pasada 1)
+[verificador] 19:25:06 ✗ Happy!#1: stream latino sin bytes (pasada 1)
+[verificador] 19:25:10 ✗ Ren & Stimpy#1: sin servidores latinos (pasada 1)
+[verificador] 19:25:54 ✗ Rent A Plus-One#1: sin servidores latinos (pasada 1)
+[verificador] 19:26:02 ✗ Shokugeki no Souma: San no Sara - Toutsuki Ressha-hen#1: sin servidores latinos (pasada 1)
+[verificador] 19:26:13 ✗ Shokugeki no Soma#1: sin servidores latinos (pasada 1)
+[verificador] 19:26:13 ✗ Shokugeki no Souma#1: sin servidores latinos (pasada 1)
+[verificador] 19:26:30 ✓ Fate/Zero#1: 2 latinos, stream sin bytes en 11259ms
+[verificador] 19:26:52 ✗ Kaguya-sama wa Kokurasetai 2: Tensai-tachi no Renai Zunōsen#1: stream latino sin bytes (pasada 1)
+[verificador] 19:27:20 ✗ Food Wars Asia#1: sin servidores latinos (pasada 1)
+[verificador] 19:27:56 ✗ Kaguya-sama wa Kokurasetai#1: sin servidores latinos (pasada 1)
+[verificador] 19:28:11 ✗ Psycho-Pass 3: First Inspector#1: stream latino sin bytes (pasada 1)
+[verificador] 19:28:22 ✗ Kaguya-sama: Love Is War -Stairway to Adulthood-#1: sin servidores latinos (pasada 1)
+[verificador] 19:29:00 ✗ Tezuka Osamu no Kyuuyaku Seisho Monogatari: In the Beginning#1: sin servidores latinos (pasada 1)
+[verificador] 19:29:20 ✗ Isekai No Seikishi Monogatari#1: sin servidores latinos (pasada 1)
+[verificador] 19:29:21 ✗ Isekai Harem Monogatari#1: sin servidores latinos (pasada 1)
+[verificador] 19:30:06 ✗ Binbou Shimai Monogatari#1: sin servidores latinos (pasada 1)
+[verificador] 19:30:14 ✗ Fuujin Monogatari#1: sin servidores latinos (pasada 1)
+[verificador] 19:30:25 ✗ Hirune Hime: Shiranai Watashi no Monogatari#1: stream latino sin bytes (pasada 1)
+[verificador] 19:30:49 ✓ Tatoeba Last Dungeon Mae no Mura no Shounen ga Joban no Machi de Kurasu Youna Monogatari#1: 5 latinos, stream sin bytes en 18495ms
+[verificador] 19:30:52 ✗ Kizumonogatari I: Tekketsu-hen#1: sin servidores latinos (pasada 1)
+[verificador] 19:30:58 ✓ Kurasu Youma Monogatari#1: 5 latinos, stream sin bytes en 3885ms
+[verificador] 19:31:10 ✗ Monogatari#1: stream latino sin bytes (pasada 1)
+[verificador] 19:31:24 ✗ Umi Monogatari ~Anata ga Ite Kureta Koto~#1: sin servidores latinos (pasada 1)
+[verificador] 19:31:32 ✗ Pokemon: Minna no Monogatari#1: sin servidores latinos (pasada 1)
+[verificador] 19:31:34 ✗ Butlers: Chitose Momotose Monogatari#1: sin servidores latinos (pasada 1)
+[verificador] 19:31:43 ✗ Saiunkoku Monogatari 2nd Season#1: sin servidores latinos (pasada 1)
+[verificador] 19:31:51 ✗ Gekijouban Mahou Shoujo Madoka Magica (Shinpen) - Hangyaku no Monogatari#1: sin servidores latinos (pasada 1)
+[verificador] 19:31:56 ✗ Last Period: Owarinaki Rasen no Monogatari#1: sin servidores latinos (pasada 1)
+[verificador] 19:32:01 ✗ Gekijouban Mahou Shoujo Madoka Magica (Kouhen) - Eien no Monogatari#1: sin servidores latinos (pasada 1)
+[verificador] 19:32:05 ✗ Gekijouban Mahou Shoujo Madoka Magica (Zenpen) - Hajimari no Monogatari#1: sin servidores latinos (pasada 1)
+[verificador] 19:32:11 ✗ Kousetsu Hyaku Monogatari#1: sin servidores latinos (pasada 1)
+[verificador] 19:32:19 ✗ Kagihime Monogatari Eikyuu Alice Rinbukyoku#1: sin servidores latinos (pasada 1)
+[verificador] 19:32:25 ✗ Tokyo Daigaku Monogatari#1: sin servidores latinos (pasada 1)
+[verificador] 19:32:47 ✓ Saiunkoku Monogatari#1: 3 latinos, stream sin bytes en 23938ms
+[verificador] 19:32:57 ✗ Monogatari Series: Second Season#1: sin servidores latinos (pasada 1)
+[verificador] 19:33:18 ✗ Monogatari Series: Off & Monster Season#1: sin servidores latinos (pasada 1)
+[verificador] 19:33:45 ✗ Showa Monogatari#1: sin servidores latinos (pasada 1)
+[verificador] 19:33:45 ✓ Kekkon Yubiwa Monogatari#1: 19 latinos, stream sin bytes en 22538ms
+[verificador] 19:33:54 ✗ Kekkon Yubiwa Monogatari II#1: sin servidores latinos (pasada 1)
+[verificador] 19:33:55 ✗ Perrine Monogatari#1: sin servidores latinos (pasada 1)
+[verificador] 19:34:04 ✗ Ore Monogatari!!#1: sin servidores latinos (pasada 1)
+[verificador] 19:34:14 ✗ psycho pass sinners of the system caso 3 mas alla del bien y del mal#1: stream latino sin bytes (pasada 1)
+[verificador] 19:34:20 ✓ Heike Monogatari#1: 4 latinos, stream sin bytes en 20217ms
+[verificador] 19:34:23 ✗ psycho pass sinners of the system caso 2 primer guardian#1: stream latino sin bytes (pasada 1)
+[verificador] 19:34:29 ✗ psycho pass sinners of the system caso 1 crimen y castigo#1: stream latino sin bytes (pasada 1)
+[verificador] 19:34:39 ✗ Psycho-Pass New Edit Version#1: sin servidores latinos (pasada 1)
+[verificador] 19:34:48 ✗ Psycho-Pass 2#1: sin servidores latinos (pasada 1)
+[verificador] 19:34:57 ✗ Psycho-Pass 3#1: sin servidores latinos (pasada 1)
+[verificador] 19:35:02 ✗ Psycho-Pass Movie: Providence#1: stream latino sin bytes (pasada 1)
+[verificador] 19:35:35 ✗ 舞台 PSYCHO-PASS サイコパス Virtue and Vice 2#1: sin servidores latinos (pasada 1)
+[verificador] 19:35:58 ✗ 舞台 PSYCHO-PASS サイコパス Virtue and Vice 3#1: stream latino sin bytes (pasada 1)
+[verificador] 19:36:07 ✗ 舞台 PSYCHO-PASS サイコパス Virtue and Vice#1: stream latino sin bytes (pasada 1)
+[verificador] 19:36:37 ✗ Psycho-Pass: Sinners of the System - Caso.3 Mas Allá del Bien y del Mal#1: stream latino sin bytes (pasada 1)
+[verificador] 19:36:44 ✗ Psycho-Pass: Sinners of the System - Caso.1 Crimen y Castigo#1: stream latino sin bytes (pasada 1)
+[verificador] 19:36:56 ✓ Kaze no Tani no Naushika#1: 7 latinos, stream sin bytes en 6930ms
+[verificador] 19:37:01 ✓ Nausicaä del Valle del Viento#1: 7 latinos, stream sin bytes en 64ms
+[verificador] 19:37:14 ✗ Psycho-Pass: Sinners of the System - Caso.2 Primer Guardián#1: stream latino sin bytes (pasada 1)
+[verificador] 19:37:33 ✗ Barakamon: Mijikamon#1: sin servidores latinos (pasada 1)
+[verificador] 19:38:02 ✗ KABUKI 「KAZE NO TANI NO NAUSICAÄ- Nausicaä of the Valley of the Wind」Part 1 and Part 2#1: sin servidores latinos (pasada 1)
+[verificador] 19:38:35 ✗ Josée Boudreault, plus forte que l'AVC#1: sin servidores latinos (pasada 1)
+[verificador] 19:39:00 ✗ Sainte Marie-Josée part en croisade#1: sin servidores latinos (pasada 1)
+[verificador] 19:39:31 ✗ Josée Andréi, an Insane Portrait#1: sin servidores latinos (pasada 1)
+[verificador] 19:39:31 ✗ BBQ chez Josée et Serge#1: sin servidores latinos (pasada 1)
+[verificador] 19:39:35 ✗ Qui a tué Marie-Josée?#1: sin servidores latinos (pasada 1)
+[verificador] 19:39:37 ✗ Josee, el Tigre y los Peces#1: sin servidores latinos (pasada 1)
+[verificador] 19:39:40 ✗ Josée (2020)#1: sin servidores latinos (pasada 1)
+[verificador] 19:39:55 ✗ Urashimasakatasen no Nichijou#1: stream latino sin bytes (pasada 1)
+[verificador] 19:40:07 ✗ 29-sai Dokushin Chuuken Boukensha no Nichijou#1: sin servidores latinos (pasada 1)
+[verificador] 19:40:19 ✗ Monster Musume no Iru Nichijou#1: sin servidores latinos (pasada 1)
+[verificador] 19:40:46 ✗ Danshi Koukousei no Nichijou#1: sin servidores latinos (pasada 1)
+[verificador] 19:41:00 ✗ Youkai Apartment no Yuuga na Nichijou#1: sin servidores latinos (pasada 1)
+[verificador] 19:41:36 ✗ Inou-Battle wa Nichijou-kei no Naka de#1: sin servidores latinos (pasada 1)
+[verificador] 19:41:45 ✗ Mamekichi Mameko NEET no Nichijou#1: sin servidores latinos (pasada 1)
+[verificador] 19:42:33 ✗ PERFECT BLUE RELAY INTERVIEW FILE『into the BLUE』#1: sin servidores latinos (pasada 1)
+[verificador] 19:42:41 ✗ The Perfect Blue#1: sin servidores latinos (pasada 1)
+[verificador] 19:42:50 ✓ Ver Perfect Blue Online HD#1: 5 latinos, stream sin bytes en 3851ms
+[verificador] 19:43:05 ✗ Ginga Eiyuu Densetsu Gaiden: Ougon no Tsubasa#1: stream latino sin bytes (pasada 1)
+[verificador] 19:43:16 ✗ Ginga Eiyuu Densetsu: Arata Naru Tatakai no Overture#1: sin servidores latinos (pasada 1)
+[verificador] 19:43:32 ✗ Perfect Blue: Yume Nara Samete#1: sin servidores latinos (pasada 1)
+[verificador] 19:43:40 ✗ Shin Captain Tsubasa#1: stream latino sin bytes (pasada 1)
+[verificador] 19:43:41 ✗ Captain Tsubasa Season 2: Junior Youth-hen#1: sin servidores latinos (pasada 1)
+[verificador] 19:43:44 ✗ Captain Tsubasa (2018)#1: stream latino sin bytes (pasada 1)
+[verificador] 19:43:50 ✗ Ginga Eiyuu Densetsu: Waga Yuku wa Hoshi no Taikai#1: sin servidores latinos (pasada 1)
+[verificador] 19:44:27 ✗ Sasaki to Pii-chan#1: sin servidores latinos (pasada 1)
+[verificador] 19:44:36 ✗ Ginga Eiyuu Densetsu: Die Neue These - Kaikou#1: sin servidores latinos (pasada 1)
+[verificador] 19:44:43 ✓ Ver Tantei wa Mou, Shindeiru. Latino Online HD#1: 7 latinos, stream sin bytes en 2118ms
+[verificador] 19:44:45 ✗ 銀河英雄伝説 Die Neue These 激突 第⼀章#1: sin servidores latinos (pasada 1)
+[verificador] 19:44:52 ✗ Tantei wa Mou, Shindeiru.#1: sin servidores latinos (pasada 1)
+[verificador] 19:44:57 ✗ Dark Summoner to Dekiteiru#1: sin servidores latinos (pasada 1)
+[verificador] 19:45:00 ✗ Tensei shitara Ken Deshita#1: sin servidores latinos (pasada 1)
+[verificador] 19:45:45 ✗ Inside Cyber City Oedo 808#1: sin servidores latinos (pasada 1)
+[verificador] 19:45:49 ✗ MIDNIGHT EYE ゴクウ#1: sin servidores latinos (pasada 1)
+[verificador] 19:45:53 ✗ Midnight Eyes#1: sin servidores latinos (pasada 1)
+[verificador] 19:45:55 ✗ Cyber City Oedo 808#1: sin servidores latinos (pasada 1)
+[verificador] 19:45:57 ✗ Goku II: Midnight Eye#1: sin servidores latinos (pasada 1)
+[verificador] 19:45:58 ✗ Goku: Midnight Eye#1: sin servidores latinos (pasada 1)
+[verificador] 19:46:02 ✗ Queen's Blade: Utsukushiki Toushi-tachi#1: sin servidores latinos (pasada 1)
+[verificador] 19:46:03 ✗ Queen's Blade: Gyokuza o Tsugu Mono#1: sin servidores latinos (pasada 1)
+[verificador] 19:46:06 ✗ Queen&#039;s Blade: Vanquished Specials#1: sin servidores latinos (pasada 1)
+[verificador] 19:46:07 ✗ Queen&#039;s Blade: Grimoire#1: sin servidores latinos (pasada 1)
+[verificador] 19:46:12 ✗ Queen's Blade#1: sin servidores latinos (pasada 1)
+[verificador] 19:46:13 ✗ Queen's Blade: Rebellion#1: sin servidores latinos (pasada 1)
+[verificador] 19:46:16 ✗ Queen&#039;s Blade: Vanquished#1: sin servidores latinos (pasada 1)
+[verificador] 19:46:18 ✗ Hatsukoi Limited#1: sin servidores latinos (pasada 1)
+[verificador] 19:46:30 ✗ One Piece Film Z: Glorious Island (2012) Película Completa#1: stream latino sin bytes (pasada 1)
+[verificador] 19:46:43 ✓ One Piece: Aventura en la Isla Engranaje#1: 6 latinos, stream sin bytes en 20622ms
+[verificador] 19:46:54 ✓ ¡Súper especial de colaboración Toriko x One Piece x Dragon Ball Z!#1: 11 latinos, stream sin bytes en 19103ms
+[verificador] 19:47:04 ✓ One Piece: La aventura sin salida#1: 6 latinos, stream sin bytes en 16852ms
+[verificador] 19:47:15 ✓ One Piece: El baile de Carnaval de Jango#1: 6 latinos, stream sin bytes en 17040ms
+[verificador] 19:47:27 ✓ One Piece 3D: Persecución del sombrero de paja#1: 6 latinos, stream sin bytes en 17595ms
+[verificador] 19:47:35 ✓ One Piece: Aventura en Nevlandia#1: 6 latinos, stream sin bytes en 16461ms
+[verificador] 19:47:49 ✓ One Piece: Heroínas#1: 6 latinos, stream sin bytes en 16041ms
+[verificador] 19:47:57 ✗ Grisaia no Meikyuu Special#1: sin servidores latinos (pasada 1)
+[verificador] 19:48:01 ✗ Grisaia no Meikyuu#1: sin servidores latinos (pasada 1)
+[verificador] 19:48:14 ✓ Dragon Ball Z#1: 38 latinos, stream sin bytes en 12362ms
+[verificador] 19:48:19 ✓ Super Dragon Ball Heroes#1: 38 latinos, stream sin bytes en 55ms
+[verificador] 19:48:50 ✓ Dragon Ball Z: Son Goku el Super Saiyan#1: 33 latinos, stream sin bytes en 27400ms
+[verificador] 19:49:14 ✓ Dragon Ball Z: El Más Poderoso Contra el Más Poderoso#1: 33 latinos, stream sin bytes en 17961ms
+[verificador] 19:49:23 ✗ Bokusatsu Tenshi Dokuro-chan#1: sin servidores latinos (pasada 1)
+[verificador] 19:49:37 ✓ Dragon Ball: Gran Aventura Mística#1: 33 latinos, stream sin bytes en 18836ms
+[verificador] 19:49:45 ✓ Dragon Ball Z: La Resurrección de F#1: 33 latinos, stream sin bytes en 18131ms
+[verificador] 19:49:50 ✗ Dragon Ball Z: La Batalla de los Dioses#1: stream latino sin bytes (pasada 1)
+[verificador] 19:50:09 ✓ Dragon Ball: Episodio de Bardock#1: 33 latinos, stream sin bytes en 20199ms
+[verificador] 19:50:14 ✓ Dragon Ball Z꞉ La super batalla#1: 33 latinos, stream sin bytes en 19412ms
+[verificador] 19:50:24 ✓ Dragon Ball Z: Garlick Junior inmortal#1: 5 latinos, stream sin bytes en 8925ms
+[verificador] 19:50:26 ✓ Dragon Ball: La Leyenda de Shenron#1: 5 latinos, stream sin bytes en 7666ms
+[verificador] 19:50:31 ✓ Dragon Ball Z: La Resurrección de Freezer#1: 5 latinos, stream sin bytes en 168ms
+[verificador] 19:50:33 ✓ Dragon Ball Z: Los Guerreros más Poderosos#1: 17 latinos, stream sin bytes en 4951ms
+[verificador] 19:50:35 ✓ Dragon Ball Z: Estalla el duelo#1: 5 latinos, stream sin bytes en 42ms
+[verificador] 19:50:38 ✓ Dragon Ball Z: El Regreso de Broly#1: 5 latinos, stream sin bytes en 121ms
+[verificador] 19:50:40 ✓ Dragon Ball Super Broly HD#1: 5 latinos, stream sin bytes en 40ms
+[verificador] 19:50:44 ✓ Dragon Ball: La Bella Durmiente en el Castillo del Mal#1: 5 latinos, stream sin bytes en 56ms
+[verificador] 19:50:53 ✓ Dragon Ball Super: Super Hero#1: 26 latinos, stream sin bytes en 8572ms
+[verificador] 19:50:59 ✓ Dragon Ball Z Kai#1: 6 latinos, stream sin bytes en 9752ms
+[verificador] 19:51:03 ✓ Dragon Ball: La princesa durmiente del castillo embrujado#1: 17 latinos, stream sin bytes en 4202ms
+[verificador] 19:51:10 ✓ Dragon Ball Z: La Pelea de los Tres Saiyajin#1: 17 latinos, stream sin bytes en 5281ms
+[verificador] 19:51:12 ✓ Dragon Ball Z: El Combate Final#1: 16 latinos, stream sin bytes en 4626ms
+[verificador] 19:51:22 ✓ Dragon Ball Z: La Fusión de Goku y Vegeta#1: 16 latinos, stream sin bytes en 5988ms
+[verificador] 19:51:23 ✓ Dragon Ball: El camino hacia el poder#1: 18 latinos, stream sin bytes en 5515ms
+[verificador] 19:51:30 ✓ Dragon Ball Z: El plan para erradicar a los Saiyajins (remake)#1: 4 latinos, stream sin bytes en 4815ms
+[verificador] 19:51:33 ✓ Dragon Ball Z: Goku y sus amigos regresan#1: 4 latinos, stream sin bytes en 4092ms
+[verificador] 19:51:39 ✓ Dragon Ball Z: Bardock El legendario Super Saiyajin#1: 4 latinos, stream sin bytes en 4595ms
+[verificador] 19:51:40 ✓ Dragon Ball Z: El Poder Invencible#1: 17 latinos, stream sin bytes en 4224ms
+[verificador] 19:51:48 ✓ Dragon Ball: La leyenda de Shen Long#1: 18 latinos, stream sin bytes en 4288ms
+[verificador] 19:51:48 ✓ Dragon Ball Z: Los dos Guerreros del Futuro Gohan y Trunks#1: 4 latinos, stream sin bytes en 4214ms
+[verificador] 19:51:56 ✓ Ver Dragon Ball Latino Online HD#1: 7 latinos, stream sin bytes en 3674ms
+[verificador] 19:51:57 ✗ Dragon Ball Z Pelicula 13: El ataque del drag&oacute;n#1: sin servidores latinos (pasada 1)
+[verificador] 19:52:06 ✓ Dragon Ball Z Pelicula 09: La Galaxia corre peligro#1: 22 latinos, stream sin bytes en 6169ms
+[verificador] 19:52:07 ✗ Dragon Ball Z Pelicula 01: Devuelveme a mi Gohan#1: sin servidores latinos (pasada 1)
+[verificador] 19:52:13 ✗ Dragon Ball Z Especial: Los guerreros de futuro#1: sin servidores latinos (pasada 1)
+[verificador] 19:52:20 ✗ Dragon Ball Z: Battle of Gods#1: sin servidores latinos (pasada 1)
+[verificador] 19:52:30 ✓ Dragon Ball GT 100 Años Después#1: 8 latinos, stream sin bytes en 5383ms
+[verificador] 19:52:32 ✓ Dragon Ball GT#1: 5 latinos, stream sin bytes en 19455ms
+[verificador] 19:52:39 ✗ Dragon Ball Kai: Majin Buu-hen#1: sin servidores latinos (pasada 1)
+[verificador] 19:52:41 ✓ Dragon Ball Z Pelicula 05: Los rivales mas poderosos#1: 17 latinos, stream sin bytes en 4933ms
+[verificador] 19:52:47 ✗ Dragon Ball Kai#1: sin servidores latinos (pasada 1)
+[verificador] 19:52:49 ✗ Dragon Ball Heroes#1: sin servidores latinos (pasada 1)
+[verificador] 19:52:55 ✗ Dragon Ball: Episode of Bardock#1: sin servidores latinos (pasada 1)
+[verificador] 19:53:03 ✗ Dragon Ball Z Pelicula 04: Goku es un Super Saiyajin#1: sin servidores latinos (pasada 1)
+[verificador] 19:53:07 ✓ Dragon Ball Z Abridged#1: 5 latinos, stream sin bytes en 11943ms
+[verificador] 19:53:12 ✓ dragon ball super broly ai#1: 2 latinos, stream sin bytes en 4340ms
+[verificador] 19:53:21 ✓ Ver Dragon Ball Super: Broly Latino Online HD#1: 5 latinos, stream sin bytes en 4533ms
+[verificador] 19:53:27 ✓ Dragon Ball Super Broly Full HD#1: 16 latinos, stream sin bytes en 15765ms
+[verificador] 19:53:29 ✓ Ver Dragon Ball Super Latino Online HD#1: 4 latinos, stream sin bytes en 3626ms
+[verificador] 19:53:48 ✗ Bleach: Memories of Nobody#1: sin servidores latinos (pasada 1)
+[verificador] 19:53:56 ✗ Bleach: Fade to Black - Kimi no Na o Yobu#1: sin servidores latinos (pasada 1)
+[verificador] 19:54:02 ✗ Bleach: The diamondDust rebellion#1: sin servidores latinos (pasada 1)
+[verificador] 19:55:21 ✗ Bleach: Hell Verse#1: sin servidores latinos (pasada 1)
+[verificador] 19:55:29 ✗ Beyond the Bleachers#1: sin servidores latinos (pasada 1)
+[verificador] 19:55:38 ✓ Attack on Titan: THE LAST ATTACK#1: 18 latinos, stream sin bytes en 12702ms
+[verificador] 19:55:44 ✓ Shingeki no Kyojin: Chronicle#1: 18 latinos, stream sin bytes en 1355ms
+[verificador] 19:55:45 ✓ Attack on Titan: Kakusei no Houkou#1: 17 latinos, stream sin bytes en 11090ms
+[verificador] 19:56:01 ✗ Shingeki No Kyojin: Capitulo final Parte 1#1: sin servidores latinos (pasada 1)
+[verificador] 19:56:01 ✗ Ver Shingeki no Kyojin S1 Latino Online HD#1: sin servidores latinos (pasada 1)
+[verificador] 19:56:10 ✗ Shingeki no Kyojin: Lost Girls#1: sin servidores latinos (pasada 1)
+[verificador] 19:56:11 ✗ Shingeki no Kyojin: Chimi Kyara Gekijou - Tondeke! Kunren Heidan#1: sin servidores latinos (pasada 1)
+[verificador] 19:56:19 ✗ Shingeki no Kyojin Movie 2: Jiyuu no Tsubasa#1: sin servidores latinos (pasada 1)
+[verificador] 19:56:21 ✗ Shingeki no Kyojin Movie: Kanketsu-hen - The Last Attack#1: sin servidores latinos (pasada 1)
+[verificador] 19:56:30 ✗ Shingeki no Kyojin Movie 1: Guren no Yumiya#1: sin servidores latinos (pasada 1)
+[verificador] 19:56:37 ✗ Shingeki no Kyojin: The Final Season Part 2#1: sin servidores latinos (pasada 1)
+[verificador] 19:56:39 ✗ Shingeki no Kyojin: The Final Season - Kanketsu-hen#1: sin servidores latinos (pasada 1)
+[verificador] 19:56:49 ✗ Shingeki no Kyojin Live Action#1: sin servidores latinos (pasada 1)
+[verificador] 19:56:50 ✗ Shingeki no Kyojin: Kuinaki Sentaku#1: sin servidores latinos (pasada 1)
+[verificador] 19:56:54 ✓ Attack on Titan#1: 18 latinos, stream sin bytes en 51ms
+[verificador] 19:56:55 ✓ Attack on Titan - Specials#1: 18 latinos, stream sin bytes en 47ms
+[verificador] 19:57:23 ✓ Attack on Titan: EL ATAQUE FINAL#1: 18 latinos, stream sin bytes en 24997ms
+[verificador] 19:57:39 ✓ MLB x Demon Slayer#1: 34 latinos, stream sin bytes en 38464ms
+[verificador] 19:57:44 ✓ Demon Slayer: Kimetsu no Yaiba: Bonds of Siblings#1: 34 latinos, stream sin bytes en 1474ms
+[verificador] 19:57:50 ✓ Guardianes de la noche: Kimetsu no Yaiba - Rumbo al Entrenamiento de los Pilares#1: 34 latinos, stream sin bytes en 54ms
+[verificador] 19:57:54 ✓ Demon Slayer: Kimetsu no Yaiba: The Hashira Meeting Arc#1: 34 latinos, stream sin bytes en 49ms
+[verificador] 19:57:58 ✓ Demon Slayer: Kimetsu no Yaiba ON STAGE#1: 34 latinos, stream sin bytes en 94ms
+[verificador] 19:58:03 ✓ Kimetsu No Yaiba: Mt. Natagumo Arc#1: 34 latinos, stream sin bytes en 776ms
+[verificador] 19:58:05 ✓ Bryson, the Demon Slayer#1: 34 latinos, stream sin bytes en 37617ms
+[verificador] 19:58:07 ✓ Kimetsu no Yaiba: Guardianes de la Noche#1: 34 latinos, stream sin bytes en 46ms
+[verificador] 19:58:10 ✓ Guardianes de la noche: Kimetsu no Yaiba - La fortaleza infinita#1: 34 latinos, stream sin bytes en 46ms
+[verificador] 19:58:15 ✗ Kimetsu no Yaiba : Tren infinito#1: stream latino sin bytes (pasada 1)
+[verificador] 19:58:21 ✓ Demon Slayer: Kimetsu no Yaiba -Entrenamiento con los Hashira-#1: 5 latinos, stream sin bytes en 4464ms
+[verificador] 19:58:24 ✓ Demon Slayer: Kimetsu no Yaiba#1: 4 latinos, stream sin bytes en 4068ms
+[verificador] 19:58:32 ✓ Demon Slayer: Kimetsu no Yaiba Castillo infinito#1: 2 latinos, stream sin bytes en 5059ms
+[verificador] 19:58:32 ✓ Ver Kimetsu no Yaiba Latino Online HD#1: 7 latinos, stream sin bytes en 2817ms
+[verificador] 19:58:40 ✗ Kimetsu no Yaiba Movie 1: Mugenjou-hen - Akaza Sairai#1: sin servidores latinos (pasada 1)
+[verificador] 19:58:41 ✗ Kimetsu no Yaiba: Mugen Ressha-hen Arc TV#1: sin servidores latinos (pasada 1)
+[verificador] 19:58:50 ✗ Kimetsu no Yaiba: Katanakaji no Sato-hen#1: sin servidores latinos (pasada 1)
+[verificador] 19:58:51 ✗ Kimetsu no Yaiba: Hashira Geiko-hen#1: sin servidores latinos (pasada 1)
+[verificador] 19:59:00 ✗ Kimetsu no Yaiba: Yuukaku-hen#1: sin servidores latinos (pasada 1)
+[verificador] 19:59:01 ✓ Ver Re:Zero kara Hajimeru Isekai Seikatsu - Memory Snow Latino Online HD#1: 5 latinos, stream sin bytes en 4910ms
+[verificador] 19:59:13 ✓ Jujutsu Kaisen: Hidden Inventory / Premature Death – The Movie#1: 14 latinos, stream sin bytes en 7489ms
+[verificador] 19:59:24 ✓ JUJUTSU KAISEN: Ejecución#1: 1 latinos, stream sin bytes en 6506ms
+[verificador] 19:59:27 ✓ If Saitama Was in Jujutsu Kaisen#1: 30 latinos, stream sin bytes en 20090ms
+[verificador] 19:59:32 ✓ Ver Jujutsu Kaisen Latino Online HD#1: 5 latinos, stream sin bytes en 3894ms
+[verificador] 19:59:37 ✗ Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen#1: sin servidores latinos (pasada 1)
+[verificador] 19:59:41 ✗ Jujutsu Kaisen 2nd Season#1: sin servidores latinos (pasada 1)
+[verificador] 19:59:45 ✗ One Punch Man: Road to Hero#1: sin servidores latinos (pasada 1)
+[verificador] 19:59:50 ✗ One Punch Man 2nd Season#1: sin servidores latinos (pasada 1)
+[verificador] 19:59:54 ✗ One Punch Man Specials#1: sin servidores latinos (pasada 1)
+[verificador] 20:00:00 ✗ One Punch Man 3#1: sin servidores latinos (pasada 1)
+[verificador] 20:00:03 ✓ Ver Tokyo Revengers Latino Online HD#1: 6 latinos, stream sin bytes en 3934ms
+[verificador] 20:00:10 ✗ Tokyo Revengers: Seiya Kessen-hen#1: sin servidores latinos (pasada 1)
+[verificador] 20:00:12 ✗ Tokyo Revengers: Tenjiku-hen#1: sin servidores latinos (pasada 1)
+[verificador] 20:00:26 ✓ Tokyo Revengers#1: 7 latinos, stream sin bytes en 11539ms
+[verificador] 20:01:32 ✗ The Spy Family#1: sin servidores latinos (pasada 1)
+[verificador] 20:01:43 ✓ SPY x FAMILY CÓDIGO: Blanco#1: 23 latinos, stream sin bytes en 7250ms
+[verificador] 20:01:51 ✓ Ver Spy x Family Latino Online HD#1: 7 latinos, stream sin bytes en 3337ms
+[verificador] 20:01:56 ✗ My Spy Family#1: sin servidores latinos (pasada 1)
+[verificador] 20:02:00 ✗ Spy x Family Movie: Code: White#1: sin servidores latinos (pasada 1)
+[verificador] 20:02:04 ✗ Spy x Family Season 2#1: sin servidores latinos (pasada 1)
+[verificador] 20:02:14 ✗ Spy x Family Season 3#1: sin servidores latinos (pasada 1)
+[verificador] 20:02:17 ✓ Spy x Family#1: 4 latinos, stream sin bytes en 12670ms
+[verificador] 20:02:26 ✓ Chainsaw Man - La película: El arco de Reze#1: 4 latinos, stream sin bytes en 7445ms
+[verificador] 20:02:27 ✗ The Texas Chainsaw Manicure#1: stream latino sin bytes (pasada 1)
+[verificador] 20:02:30 ✓ Chainsaw Man – The Compilation#1: 4 latinos, stream sin bytes en 44ms
+[verificador] 20:02:36 ✓ Chainsaw Man la película -Arco de Reze#1: 18 latinos, stream sin bytes en 4707ms
+[verificador] 20:02:39 ✓ Ver Chainsaw Man Latino Online HD#1: 6 latinos, stream sin bytes en 4343ms
+[verificador] 20:02:44 ✗ Chainsaw Man Movie: Reze-hen#1: sin servidores latinos (pasada 1)
+[verificador] 20:02:50 ✗ My Hero Academia: You're Next#1: stream latino sin bytes (pasada 1)
+[verificador] 20:02:57 ✓ My Hero Academia: Misión mundial de héroes#1: 4 latinos, stream sin bytes en 8701ms
+[verificador] 20:03:02 ✓ Boku no Hero Academia: Misión Mundial de Héroes#1: 13 latinos, stream sin bytes en 7273ms
+[verificador] 20:03:09 ✗ Boku no Hero Academia the Movie 4: You're Next#1: sin servidores latinos (pasada 1)
+[verificador] 20:03:11 ✗ Boku no Hero Academia the Movie: Futari no Hero#1: sin servidores latinos (pasada 1)
+[verificador] 20:03:18 ✗ Boku no Hero Academia: Ikinokore! Kesshi no Survival Kunren#1: sin servidores latinos (pasada 1)
+[verificador] 20:03:18 ✗ Boku no Hero Academia: I Am a Hero Too#1: sin servidores latinos (pasada 1)
+[verificador] 20:03:26 ✗ Boku no Hero Academia: UA Heroes Battle#1: sin servidores latinos (pasada 1)
+[verificador] 20:03:29 ✗ Boku no Hero Academia the Movie 3: World Heroes' Mission#1: sin servidores latinos (pasada 1)
+[verificador] 20:03:34 ✗ Vigilante: Boku no Hero Academia Illegals 2nd Season#1: sin servidores latinos (pasada 1)
+[verificador] 20:03:38 ✗ Boku no Hero Academia the Movie 2: Heroes:Rising#1: sin servidores latinos (pasada 1)
+[verificador] 20:03:42 ✗ Boku no Hero Academia 6th Season#1: sin servidores latinos (pasada 1)
+[verificador] 20:03:48 ✗ Boku no Hero Academia 5th Season#1: sin servidores latinos (pasada 1)
+[verificador] 20:03:50 ✗ Boku no Hero Academia 7th Season#1: sin servidores latinos (pasada 1)
+[verificador] 20:03:58 ✗ Boku no Hero Academia: Final Season#1: sin servidores latinos (pasada 1)
+[verificador] 20:04:01 ✗ Vigilante: Boku no Hero Academia Illegals#1: sin servidores latinos (pasada 1)
+[verificador] 20:04:04 ✓ My Hero Academia: Two Heroes, la película#1: 4 latinos, stream sin bytes en 178ms
+[verificador] 20:04:06 ✓ My Hero Academia: Heroes Rising#1: 4 latinos, stream sin bytes en 88ms
+[verificador] 20:04:41 ✓ My Hero Academia: Save! Rescue Training!#1: 23 latinos, stream sin bytes en 31487ms
+[verificador] 20:04:47 ✓ My Hero Academia: Vigilantes#1: 31 latinos, stream sin bytes en 37096ms
+[verificador] 20:05:23 ✗ My Hero Academia: el despertar de los héroes#1: sin servidores latinos (pasada 1)
+[verificador] 20:05:40 ✓ My Hero Academia: Ahora es tu turno#1: 2 latinos, stream sin bytes en 13263ms
+[verificador] 20:05:42 ✓ My Hero Academia: Dos héroes#1: 23 latinos, stream sin bytes en 55354ms
+[verificador] 20:05:44 ✓ My Hero Academia#1: 4 latinos, stream sin bytes en 383ms
+[verificador] 20:05:51 ✓ Black Clover: Mahou Tei no Ken#1: 1 latinos, stream sin bytes en 5041ms
+[verificador] 20:05:57 ✗ Black Clover 2nd Season#1: sin servidores latinos (pasada 1)
+[verificador] 20:06:12 ✓ Hunter x Hunter: Greed Island Final#1: 25 latinos, stream sin bytes en 8858ms
+[verificador] 20:06:17 ✗ Hunter x Hunter: Phantom Rouge#1: sin servidores latinos (pasada 1)
+[verificador] 20:06:21 ✗ Hunter x Hunter: Greed Island#1: sin servidores latinos (pasada 1)
+[verificador] 20:06:27 ✗ Hunter x Hunter: The Last Mission#1: sin servidores latinos (pasada 1)
+[verificador] 20:06:33 ✗ Hunter X#1: sin servidores latinos (pasada 1)
+[verificador] 20:06:37 ✗ Death Note Rewrite 1: La visión de un Dios#1: sin servidores latinos (pasada 1)
+[verificador] 20:06:41 ✗ Mugyutto! Black Clover#1: sin servidores latinos (pasada 1)
+[verificador] 20:06:41 ✗ Death Note: El nuevo mundo#1: sin servidores latinos (pasada 1)
+[verificador] 20:06:46 ✗ Death Note Resurrection#1: sin servidores latinos (pasada 1)
+[verificador] 20:06:47 ✗ Making of Death Note#1: sin servidores latinos (pasada 1)
+[verificador] 20:06:51 ✗ Death Note Relight 2: Los sucesores de L#1: sin servidores latinos (pasada 1)
+[verificador] 20:06:52 ✗ Death Note: L cambia el mundo#1: sin servidores latinos (pasada 1)
+[verificador] 20:06:56 ✗ Death Note Relight: La visión de un Dios#1: sin servidores latinos (pasada 1)
+[verificador] 20:06:57 ✗ DEATH NOTE - IL LIBRICYNO DEL MUORI#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:00 ✗ Death Note: New generation#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:02 ✗ Death Note 2: El último nombre#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:05 ✗ Ver Death Note Latino Online HD#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:08 ✗ Making of Death Note: The Last Name#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:10 ✗ Fullmetal Alchemist: La película – El conquistador de Shamballa#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:13 ✗ Fullmetal Alchemist: La estrella sagrada de Milos#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:15 ✗ Fullmetal Alchemist: Brotherhood - OVA Collection#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:17 ✗ Fullmetal Alchemist Conqueror of Shamballa#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:20 ✗ Ver Fullmetal Alchemist: Brotherhood Latino Online HD#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:21 ✗ Dune: Parte tres#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:25 ✗ Vengadores: Doomsday#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:25 ✗ Sword Art Offline II#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:30 ✗ Sword Art Offline#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:31 ✗ Miraculous Sword Art#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:34 ✗ Creio em Ti, São Jorge de Ilhéus#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:34 ✗ Baque Mulher: Dia de São Jorge#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:39 ✗ São Jorge, Terra de Cultivo#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:40 ✗ São Jorge contra o Dragão#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:43 ✗ Naturalmente São Jorge#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:45 ✗ São Jorge#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:48 ✗ Bebê Diabo de São Bernardo#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:50 ✗ Antes e Depois de São Bernardo#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:52 ✗ São Bernardo#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:54 ✗ Sao Pop#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:56 ✗ São Silvestre#1: sin servidores latinos (pasada 1)
+[verificador] 20:07:59 ✗ Nang Sao Phorakot#1: sin servidores latinos (pasada 1)
+[verificador] 20:08:00 ✗ São Vito#1: sin servidores latinos (pasada 1)
+[verificador] 20:08:04 ✗ São Ateu#1: sin servidores latinos (pasada 1)
+[verificador] 20:08:05 ✗ São Bernoia#1: sin servidores latinos (pasada 1)
+[verificador] 20:08:09 ✗ Coldplay: Live in São Paulo#1: sin servidores latinos (pasada 1)
+[verificador] 20:08:09 ✗ Corpo São#1: sin servidores latinos (pasada 1)
+[verificador] 20:08:14 ✗ São Marino#1: sin servidores latinos (pasada 1)
+[verificador] 20:08:15 ✗ Evanescence: Live From São Paulo#1: sin servidores latinos (pasada 1)
+[verificador] 20:08:19 ✗ São Paulo, New York#1: sin servidores latinos (pasada 1)
+[verificador] 20:08:21 ✗ Punks de São Paulo#1: sin servidores latinos (pasada 1)
+[verificador] 20:09:48 ✗ I Hate Sao Paulo#1: sin servidores latinos (pasada 1)
+[verificador] 20:09:53 ✗ Kiss: São Paulo, 1994#1: sin servidores latinos (pasada 1)
+[verificador] 20:11:13 ✗ Capacitismo em São Paulo#1: sin servidores latinos (pasada 1)
+[verificador] 20:11:21 ✗ São Paulo#1: sin servidores latinos (pasada 1)
+[verificador] 20:12:35 ✗ TJ SP - Escrevente Técnico Judiciário do Tribunal de Justiça de São Paulo#1: sin servidores latinos (pasada 1)
+[verificador] 20:12:46 ✗ Viva o Cinema! Uma História da Mostra de São Paulo#1: sin servidores latinos (pasada 1)
+[verificador] 20:13:51 ✗ Metrópole São Paulo#1: sin servidores latinos (pasada 1)
+[verificador] 20:14:14 ✗ Street Cops: São Paulo#1: sin servidores latinos (pasada 1)
+[verificador] 20:15:00 ✗ Destino: São Paulo#1: sin servidores latinos (pasada 1)
+[verificador] 20:15:10 ✗ Demon Slayer: Mugen Train La Película#1: stream latino sin bytes (pasada 1)
+[verificador] 20:15:27 ✓ Pokemon#1: 13 latinos, stream sin bytes en 13163ms
+[verificador] 20:15:29 ✗ 9mm São Paulo#1: sin servidores latinos (pasada 1)
+[verificador] 20:16:40 ✗ Pokémon: Nieves de Hisui#1: sin servidores latinos (pasada 1)
+[verificador] 20:16:44 ✗ Pokémon: Los orígenes#1: sin servidores latinos (pasada 1)
+[verificador] 20:16:46 ✗ Pokémon: Alas del crepúsculo#1: sin servidores latinos (pasada 1)
+[verificador] 20:16:50 ✗ Pokémon: Crónicas#1: sin servidores latinos (pasada 1)
+[verificador] 20:16:51 ✗ Pokémon Get☆TV#1: sin servidores latinos (pasada 1)
+[verificador] 20:16:55 ✗ Pokémon: Generaciones#1: sin servidores latinos (pasada 1)
+[verificador] 20:16:57 ✗ ¿Puedes conseguir una casa Pokémon?#1: sin servidores latinos (pasada 1)
+[verificador] 20:17:01 ✗ Pokémon: Tour de Entrenadores#1: sin servidores latinos (pasada 1)
+[verificador] 20:17:01 ✗ Pokémon Flippo Update#1: sin servidores latinos (pasada 1)
+[verificador] 20:17:40 ✓ Horizontes Pokémon#1: 5 latinos, stream sin bytes en 33215ms
+[verificador] 20:17:48 ✗ Pokémon 10 : El desafío de Darkrai (2007)#1: stream latino sin bytes (pasada 1)
+[verificador] 20:17:57 ✗ Pokémon: Las crónicas de Arceus#1: stream latino sin bytes (pasada 1)
+[verificador] 20:18:05 ✗ Pokémon 15: Kyurem contra el Espadachín Místico#1: stream latino sin bytes (pasada 1)
+[verificador] 20:18:14 ✗ Pokémon 11: Giratina y el defensor de los cielos#1: stream latino sin bytes (pasada 1)
+[verificador] 20:18:15 ✗ Pokémon: Evoluciones#1: sin servidores latinos (pasada 1)
+[verificador] 20:18:25 ✓ Pokémon 9: Pokémon Ranger y el Templo del Mar#1: 1 latinos, stream sin bytes en 4830ms
+[verificador] 20:18:25 ✗ Pokémon 5: Héroes Pokémon: Latios y Latias#1: stream latino sin bytes (pasada 1)
+[verificador] 20:18:35 ✗ Pokémon 14 Blanco: Victini y Zekrom#1: stream latino sin bytes (pasada 1)
+[verificador] 20:18:43 ✗ Pokémon 2: El poder de uno#1: stream latino sin bytes (pasada 1)
+[verificador] 20:19:04 ✗ Pokemon Master Journeys#1: sin servidores latinos (pasada 1)
+[verificador] 20:19:15 ✓ Pokémon: Los secretos de la selva#1: 3 latinos, stream sin bytes en 5020ms
+[verificador] 20:19:24 ✓ Pokemon: El poder de todos#1: 3 latinos, stream sin bytes en 4180ms
+[verificador] 20:19:27 ✗ Pokémon 7: Destino Deoxys#1: sin servidores latinos (pasada 1)
+[verificador] 20:19:33 ✓ Pokémon: Volcanion y la maravilla mecánica#1: 3 latinos, stream sin bytes en 5366ms
+[verificador] 20:19:42 ✗ La conserje Pokémon#1: stream latino sin bytes (pasada 1)
+[verificador] 20:19:44 ✓ La película Pokémon: Los secretos de la selva#1: 5 latinos, stream sin bytes en 6067ms
+[verificador] 20:19:56 ✓ Pokémon: Vientos de Paldea#1: 5 latinos, stream sin bytes en 6590ms
+[verificador] 20:20:03 ✓ Pokémon: Senda a la cima#1: 4 latinos, stream sin bytes en 16418ms
+[verificador] 20:20:07 ✓ Horizontes Pokémon: La serie#1: 3 latinos, stream sin bytes en 6935ms
+[verificador] 20:20:12 ✗ Concierge Pokémon#1: stream latino sin bytes (pasada 1)
+[verificador] 20:20:18 ✓ Pokémon x siempre: Celebi, la voz del bosque#1: 4 latinos, stream sin bytes en 5032ms
+[verificador] 20:20:21 ✓ Héroes Pokémon: Latios y Latias#1: 5 latinos, stream sin bytes en 5020ms
+[verificador] 20:20:27 ✓ Pokémon: Jirachi y los deseos#1: 6 latinos, stream sin bytes en 5384ms
+[verificador] 20:20:31 ✓ Pokémon: El Destino de Deoxys#1: 6 latinos, stream sin bytes en 5184ms
+[verificador] 20:20:38 ✓ Pokémon: Lucario y el misterio de Mew#1: 6 latinos, stream sin bytes en 5910ms
+[verificador] 20:20:42 ✓ Pokémon Ranger y el templo del mar#1: 11 latinos, stream sin bytes en 6492ms
+[verificador] 20:20:47 ✓ Pokémon: El surgimiento de Darkrai#1: 6 latinos, stream sin bytes en 5013ms
+[verificador] 20:20:52 ✓ Pokémon: Giratina y el guerrero celestial#1: 6 latinos, stream sin bytes en 4938ms
+[verificador] 20:20:55 ✓ Pokémon, la película: Mewtwo contraataca#1: 6 latinos, stream sin bytes en 4447ms
+[verificador] 20:21:03 ✗ Pokemon XY: Saikyou Mega Shinka#1: sin servidores latinos (pasada 1)
+[verificador] 20:21:05 ✗ Pokemon Pel&iacute;cula 17: Diancie y la Cris&aacute;lida de la Destrucci&oacute;n#1: sin servidores latinos (pasada 1)
+[verificador] 20:21:14 ✗ Pokemon Best Wishes!: Kyurem vs. Seikenshi#1: sin servidores latinos (pasada 1)
+[verificador] 20:21:17 ✗ Pokemon Pel&iacute;cula 19: Volcanion to Karakuri no Magiana#1: sin servidores latinos (pasada 1)
+[verificador] 20:21:24 ✗ Pokemon Pel&iacute;cula 18: El gran genio de los anillos: Hoopa#1: sin servidores latinos (pasada 1)
+[verificador] 20:21:27 ✗ Pokemon: Pikachu, Kore Nan no Kagi?#1: sin servidores latinos (pasada 1)
+[verificador] 20:21:34 ✗ Pokemon Diamond &amp; Pearl#1: sin servidores latinos (pasada 1)
+[verificador] 20:21:38 ✗ Pokemon Sun & Moon#1: sin servidores latinos (pasada 1)
+[verificador] 20:21:45 ✗ Pokemon XY&amp;Z#1: sin servidores latinos (pasada 1)
+[verificador] 20:21:49 ✗ Pokemon: Kimi ni Kimeta!#1: sin servidores latinos (pasada 1)
+[verificador] 20:21:55 ✗ Pokemon: The Origin#1: sin servidores latinos (pasada 1)
+[verificador] 20:21:58 ✗ Pokemon: Best Wishes! 2#1: sin servidores latinos (pasada 1)
+[verificador] 20:22:06 ✗ Pokemon XY: Odemashi Ko Majin Fuupa#1: sin servidores latinos (pasada 1)
+[verificador] 20:22:10 ✗ Pokemon: Best Wishes!#1: sin servidores latinos (pasada 1)
+[verificador] 20:22:20 ✗ Pokemon: El Despertar de Mewtwo#1: sin servidores latinos (pasada 1)
+[verificador] 20:22:21 ✗ Pokemon Advanced#1: sin servidores latinos (pasada 1)
+[verificador] 20:22:31 ✗ Pokemon Generations#1: sin servidores latinos (pasada 1)
+[verificador] 20:22:33 ✗ Pokemon XY#1: sin servidores latinos (pasada 1)
+[verificador] 20:22:40 ✓ Ver Pokemon Latino Online HD#1: 4 latinos, stream sin bytes en 3166ms
+[verificador] 20:22:46 ✗ Pokémon: Mewtwo contraataca-Evolución#1: stream latino sin bytes (pasada 1)
+[verificador] 20:22:54 ✗ pokemon 7 destino deoxys 2#1: stream latino sin bytes (pasada 1)
+[verificador] 20:23:05 ✓ Ver Horizontes Pokémon Latino Online HD#1: 5 latinos, stream sin bytes en 6259ms
+[verificador] 20:23:56 ✗ Héroes Pokémon#1: stream latino sin bytes (pasada 1)
+[verificador] 20:24:25 ✗ Tomie: Re-birth#1: sin servidores latinos (pasada 1)
+[verificador] 20:24:54 ✗ The Resonator: Miskatonic U#1: sin servidores latinos (pasada 1)
+[verificador] 20:25:10 ✗ Atrangi Re#1: sin servidores latinos (pasada 1)
+[verificador] 20:26:01 ✗ Beyond the Resonator#1: sin servidores latinos (pasada 1)
+[verificador] 20:26:36 ✗ The Resonator#1: sin servidores latinos (pasada 1)
+[verificador] 20:27:02 ✗ Reborn#1: stream latino sin bytes (pasada 1)
+[verificador] 20:27:18 ✗ Re-Resonator: Looking Back at From Beyond#1: sin servidores latinos (pasada 1)
+[verificador] 20:28:07 ✗ Frankenstein Reborn#1: sin servidores latinos (pasada 1)
+[verificador] 20:28:31 ✗ Watchers Reborn#1: sin servidores latinos (pasada 1)
+[verificador] 20:29:18 ✗ Jurassic Reborn#1: sin servidores latinos (pasada 1)
+[verificador] 20:29:42 ✗ Liar Game: Reborn#1: sin servidores latinos (pasada 1)
+[verificador] 20:30:45 ✗ India Reborn#1: sin servidores latinos (pasada 1)
+[verificador] 20:30:56 ✗ Goku Reborn#1: sin servidores latinos (pasada 1)
+[verificador] 20:32:04 ✗ Reborn in the USA#1: sin servidores latinos (pasada 1)
+[verificador] 20:32:26 ✗ Reborn as a cat#1: sin servidores latinos (pasada 1)
+[verificador] 20:33:31 ✗ The Manor Reborn#1: sin servidores latinos (pasada 1)
+[verificador] 20:33:41 ✗ Wolverine Versus Sabretooth: Reborn#1: sin servidores latinos (pasada 1)
+[verificador] 20:34:52 ✗ Engineering Reborn#1: sin servidores latinos (pasada 1)
+[verificador] 20:35:10 ✗ Blazing Transfer Student: Reborn#1: sin servidores latinos (pasada 1)
+[verificador] 20:35:32 ✗ Dracula Reborn#1: sin servidores latinos (pasada 1)
+[verificador] 20:35:42 ✓ Robert Reborn#1: 2 latinos, stream sin bytes en 5010ms
+[verificador] 20:36:05 ✗ Jodoh Wasiat Bapak Reborn#1: sin servidores latinos (pasada 1)
+[verificador] 20:36:07 ✗ New Gods: Nezha Reborn#1: sin servidores latinos (pasada 1)
+[verificador] 20:36:21 ✗ Heroes Reborn#1: stream latino sin bytes (pasada 1)
+[verificador] 20:36:23 ✗ Monkey King Reborn#1: sin servidores latinos (pasada 1)
+[verificador] 20:36:26 ✗ Eraser: Reborn#1: stream latino sin bytes (pasada 1)
+[verificador] 20:36:29 ✗ The Greatest Demon Lord Is Reborn as a Typical Nobody#1: stream latino sin bytes (pasada 1)
+[verificador] 20:36:41 ✓ Reborn as a Vending Machine, I Now Wander the Dungeon#1: 4 latinos, stream sin bytes en 10230ms
+[verificador] 20:36:50 ✗ reina reina y reina#1: stream latino sin bytes (pasada 1)
+[verificador] 20:36:57 ✓ Katekyo Hitman Reborn!#1: 9 latinos, stream sin bytes en 23762ms
+[verificador] 20:37:55 ✗ Una revuelta sin imágenes#1: sin servidores latinos (pasada 1)
+[verificador] 20:38:18 ✗ Indio 2. La Revuelta#1: sin servidores latinos (pasada 1)
+[verificador] 20:39:07 ✗ La revuelta de las putas#1: sin servidores latinos (pasada 1)
+[verificador] 20:39:31 ✗ Revuelta en la India#1: sin servidores latinos (pasada 1)
+[verificador] 20:40:16 ✗ La revuelta de las batas blancas#1: sin servidores latinos (pasada 1)
+[verificador] 20:40:41 ✗ Revuelta en Haiti#1: sin servidores latinos (pasada 1)
+[verificador] 20:41:39 ✗ Transexpace: Revuelta Galactica#1: sin servidores latinos (pasada 1)
+[verificador] 20:41:54 ✗ Revuelta general#1: sin servidores latinos (pasada 1)
+[verificador] 20:42:52 ✗ Revuelta#1: stream latino sin bytes (pasada 1)
+[verificador] 20:43:02 ✗ En aguas revueltas#1: stream latino sin bytes (pasada 1)
+[verificador] 20:43:15 ✗ Juntas pero no revueltas#1: sin servidores latinos (pasada 1)
+[verificador] 20:43:23 ✓ La Revuelta#1: 2 latinos, stream sin bytes en 15092ms
+[verificador] 20:43:24 ✗ Rendirse jamás 4: La revuelta#1: stream latino sin bytes (pasada 1)
+[verificador] 20:43:35 ✓ Familia revuelta#1: 21 latinos, stream sin bytes en 7187ms
+[verificador] 20:43:41 ✓ extraterrestres ellos estan entre nosotros#1: 3 latinos, stream sin bytes en 11562ms
+[verificador] 20:44:49 ✗ Selkirk of Red River#1: sin servidores latinos (pasada 1)
+[verificador] 20:45:02 ✗ Outlaws of Red River#1: sin servidores latinos (pasada 1)
+[verificador] 20:45:59 ✗ Blood Red River Bed#1: sin servidores latinos (pasada 1)
+[verificador] 20:46:25 ✗ Red River Renegades#1: sin servidores latinos (pasada 1)
+[verificador] 20:47:08 ✗ Red River Robin Hood#1: sin servidores latinos (pasada 1)
+[verificador] 20:47:51 ✗ Red River Range#1: sin servidores latinos (pasada 1)
+[verificador] 20:48:15 ✗ Red River Shore#1: sin servidores latinos (pasada 1)
+[verificador] 20:49:07 ✗ Red River Valley#1: sin servidores latinos (pasada 1)
+[verificador] 20:49:29 ✗ Red River Jamboree#1: sin servidores latinos (pasada 1)
+[verificador] 20:50:10 ✗ Red River#1: sin servidores latinos (pasada 1)
+[verificador] 20:50:13 ✗ Red River Gold#1: sin servidores latinos (pasada 1)
+[verificador] 20:50:20 ✗ Sister Princess: Re Pure#1: sin servidores latinos (pasada 1)
+[verificador] 20:51:38 ✗ Things Are Lost and Forgotten But Oh My Gosh, They Remain!#1: sin servidores latinos (pasada 1)
+[verificador] 20:51:46 ✗ Still They Remain: The Epilogue#1: sin servidores latinos (pasada 1)
+[verificador] 20:51:56 ✗ They Remain#1: stream latino sin bytes (pasada 1)
+[verificador] 20:52:55 ✗ Just Remain#1: sin servidores latinos (pasada 1)
+[verificador] 20:53:12 ✗ Remain Silent#1: sin servidores latinos (pasada 1)
+[verificador] 20:54:17 ✗ Remain Calm#1: sin servidores latinos (pasada 1)
+[verificador] 20:54:37 ✗ What Remains After Love Burns Out#1: sin servidores latinos (pasada 1)
+[verificador] 20:55:38 ✗ What Remains#1: sin servidores latinos (pasada 1)
+[verificador] 20:56:09 ✗ Human Remains#1: sin servidores latinos (pasada 1)
+[verificador] 20:56:46 ✗ We Shall Remain#1: sin servidores latinos (pasada 1)
+[verificador] 20:57:10 ✗ Re-Main#1: sin servidores latinos (pasada 1)
+[verificador] 20:57:18 ✗ The Remaining#1: stream latino sin bytes (pasada 1)
+[verificador] 20:57:18 ✗ Remains#1: sin servidores latinos (pasada 1)
+[verificador] 20:57:43 ✗ Leave to Remain#1: sin servidores latinos (pasada 1)
+[verificador] 20:57:56 ✗ The Remains#1: sin servidores latinos (pasada 1)
+[verificador] 20:58:20 ✗ Natalie Wood: What Remains Behind#1: sin servidores latinos (pasada 1)
+[verificador] 20:58:29 ✗ The Child Remains#1: stream latino sin bytes (pasada 1)
+[verificador] 20:58:38 ✗ All That Remains#1: stream latino sin bytes (pasada 1)
+[verificador] 20:58:46 ✗ Remainder#1: sin servidores latinos (pasada 1)
+[verificador] 20:58:46 ✗ Fast þeir sóttu rekann#1: sin servidores latinos (pasada 1)
+[verificador] 20:58:50 ✗ Re-Kan!#1: sin servidores latinos (pasada 1)
+[verificador] 20:58:51 ✗ Sousou no Frieren 2nd Season#1: sin servidores latinos (pasada 1)
+[verificador] 20:58:56 ✗ Angel Beats#1: sin servidores latinos (pasada 1)
+[verificador] 20:58:56 ✗ Frieren#1: sin servidores latinos (pasada 1)
+[verificador] 20:59:00 ✗ Naruto Shippuden: La Película#1: sin servidores latinos (pasada 1)
+[verificador] 20:59:01 ✗ Akame ga Kill Theater#1: sin servidores latinos (pasada 1)
+[verificador] 20:59:15 ✗ Reina Charlotte: Una Historia de Bridgerton#1: stream latino sin bytes (pasada 1)
+[verificador] 20:59:15 ✓ Frieren: Más allá del final del viaje#1: 3 latinos, stream sin bytes en 11076ms
+[verificador] 20:59:25 ✗ Charlotte#1: stream latino sin bytes (pasada 1)
+[verificador] 20:59:29 ✓ Kuroko no Basket#1: 4 latinos, stream sin bytes en 8017ms
+[verificador] 20:59:36 ✗ Kuroko no Basket Movie 2: Winter Cup Soushuuhen - Namida no Saki e#1: sin servidores latinos (pasada 1)
+[verificador] 20:59:37 ✗ Kuroko no Basket Movie 1: Winter Cup Soushuuhen - Kage to Hikari#1: sin servidores latinos (pasada 1)
+[verificador] 20:59:46 ✗ Kuroko no Basket: Last Game#1: sin servidores latinos (pasada 1)
+[verificador] 20:59:48 ✗ Kuroko no Basket Movie 3: Winter Cup Soushuuhen - Tobira no Mukou#1: sin servidores latinos (pasada 1)
+[verificador] 20:59:54 ✗ Kuroko no basket NG-Shu#1: sin servidores latinos (pasada 1)
+[verificador] 20:59:57 ✗ Shokugeki no Souma: San no Sara#1: sin servidores latinos (pasada 1)
+[verificador] 21:00:03 ✗ Kuroko no Basket NG-Shuu 2#1: sin servidores latinos (pasada 1)
+[verificador] 21:00:06 ✗ Shokugeki no Souma: Shin no Sara#1: sin servidores latinos (pasada 1)
+[verificador] 21:00:14 ✗ Case Closed: The Culprit Hanzawa#1: stream latino sin bytes (pasada 1)
+[verificador] 21:00:15 ✗ Kuroko no Basket 3#1: sin servidores latinos (pasada 1)
+[verificador] 21:00:24 ✗ Lupin Sansei vs. Meitantei Conan The Movie#1: sin servidores latinos (pasada 1)
+[verificador] 21:00:27 ✗ DanMachi#1: sin servidores latinos (pasada 1)
+[verificador] 21:00:30 ✗ Lupin III vs. detective Conan: la película#1: stream latino sin bytes (pasada 1)
+[verificador] 21:00:34 ✗ Detective Conan 18: El francotirador de otra dimensión#1: stream latino sin bytes (pasada 1)
+[verificador] 21:00:40 ✗ InuYasha: Amor a través del tiempo#1: stream latino sin bytes (pasada 1)
+[verificador] 21:00:42 ✗ Detective Conan 22: El caso Zero#1: stream latino sin bytes (pasada 1)
+[verificador] 21:00:57 ✗ Detective Conan: Zero's Tea Time#1: stream latino sin bytes (pasada 1)
+[verificador] 21:01:05 ✗ Inuyasha: La batalla a través del tiempo#1: stream latino sin bytes (pasada 1)
+[verificador] 21:01:15 ✓ Detective Conan: El caso del francotirador dimensional#1: 6 latinos, stream sin bytes en 4563ms
+[verificador] 21:01:35 ✗ Inuyasha: El castillo de los sueños#1: stream latino sin bytes (pasada 1)
+[verificador] 21:01:49 ✓ Detective Conan: El puño de zafiro azul#1: 8 latinos, stream sin bytes en 9563ms
+[verificador] 21:01:55 ✗ InuYasha: El castillo de sueños en el espejo#1: sin servidores latinos (pasada 1)
+[verificador] 21:02:02 ✓ Inuyasha: La espada conquistadora#1: 4 latinos, stream sin bytes en 9367ms
+[verificador] 21:02:08 ✓ Detective Conan: El caso cero#1: 4 latinos, stream sin bytes en 6858ms
+[verificador] 21:02:11 ✗ Detective Conan Movie 17: Private Eye in the Distant Sea#1: sin servidores latinos (pasada 1)
+[verificador] 21:02:17 ✗ Tengen Toppa Gurren Lagann Movie: Lagann-hen#1: sin servidores latinos (pasada 1)
+[verificador] 21:02:21 ✗ Inuyasha: Fuego en la isla mística#1: stream latino sin bytes (pasada 1)
+[verificador] 21:02:27 ✗ Detective Conan Movie 19: The Hellfire Sunflowers#1: sin servidores latinos (pasada 1)
+[verificador] 21:02:30 ✗ Inuyasha Kanketsu-hen#1: sin servidores latinos (pasada 1)
+[verificador] 21:02:35 ✗ Detective Conan Movie 18: The Sniper from Another Dimension#1: sin servidores latinos (pasada 1)
+[verificador] 21:02:37 ✗ Gurren Lagann#1: sin servidores latinos (pasada 1)
+[verificador] 21:02:42 ✗ Tengen Toppa Gurren Lagann Movie: Gurren-hen#1: sin servidores latinos (pasada 1)
+[verificador] 21:02:48 ✓ Inuyasha#1: 7 latinos, stream sin bytes en 5312ms
+[verificador] 21:02:51 ✗ Detective Conan#1: sin servidores latinos (pasada 1)
+[verificador] 21:02:57 ✗ Danmachi: ¿Qué tiene de malo intentar ligar en una mazmorra?#1: stream latino sin bytes (pasada 1)
+[verificador] 21:03:01 ✗ Girls Und Panzer Especiales#1: sin servidores latinos (pasada 1)
+[verificador] 21:03:06 ✗ Girls und Panzer der Film: Arisu War!#1: sin servidores latinos (pasada 1)
+[verificador] 21:03:15 ✗ Girls und Panzer der Film#1: sin servidores latinos (pasada 1)
+[verificador] 21:03:21 ✗ Gurren Lagann: Las luces en el cielo son estrellas#1: sin servidores latinos (pasada 1)
+[verificador] 21:03:33 ✓ CODE GEASS: Rozé y la reconquista#1: 4 latinos, stream sin bytes en 5921ms
+[verificador] 21:03:35 ✗ Gurren Lagann: El fin de la infancia#1: sin servidores latinos (pasada 1)
+[verificador] 21:03:43 ✓ Kiseijû 2 (Parasyte: Part 2)#1: 1 latinos, stream sin bytes en 4278ms
+[verificador] 21:03:45 ✓ Parasyte. Parte 1#1: 7 latinos, stream sin bytes en 6228ms
+[verificador] 21:03:56 ✗ Parasyte. Parte 2#1: stream latino sin bytes (pasada 1)
+[verificador] 21:03:57 ✗ Neon Genesis Evangelion: Death &amp; Rebirth#1: sin servidores latinos (pasada 1)
+[verificador] 21:04:05 ✓ Parasyte#1: 6 latinos, stream sin bytes en 5594ms
+[verificador] 21:04:07 ✓ Neon Genesis Evangelion: The End of Evangelion#1: 5 latinos, stream sin bytes en 5212ms
+[verificador] 21:04:13 ✗ Dororon Enma-kun Meeramera#1: sin servidores latinos (pasada 1)
+[verificador] 21:04:18 ✓ Parasyte: Los grises#1: 4 latinos, stream sin bytes en 5101ms
+[verificador] 21:04:21 ✗ Dororo#1: sin servidores latinos (pasada 1)
+[verificador] 21:04:28 ✓ Neon Genesis Evangelion#1: 5 latinos, stream sin bytes en 6298ms
+[verificador] 21:04:29 ✗ Kiseijuu: Sei no Kakuritsu Part 1 Live Action#1: sin servidores latinos (pasada 1)
+[verificador] 21:04:36 ✗ Log Horizon 2#1: sin servidores latinos (pasada 1)
+[verificador] 21:04:46 ✗ Goblin Slayer: Goblin's Crown#1: sin servidores latinos (pasada 1)
+[verificador] 21:04:55 ✗ Tate no Yuusha no Nariagari Season 2#1: sin servidores latinos (pasada 1)
+[verificador] 21:05:05 ✗ Goblin Slayer II#1: sin servidores latinos (pasada 1)
+[verificador] 21:05:15 ✗ Tate no Yuusha no Nariagari Season 3#1: sin servidores latinos (pasada 1)
+[verificador] 21:05:26 ✗ Kage no Jitsuryokusha ni Naritakute! 2nd Season#1: sin servidores latinos (pasada 1)
+[verificador] 21:05:35 ✗ Tate no Yuusha no Nariagari Season 4#1: sin servidores latinos (pasada 1)
+[verificador] 21:05:37 ✗ Goblin Slayer, la corona del Goblin#1: sin servidores latinos (pasada 1)
+[verificador] 21:05:45 ✗ Kage no Jitsuryokusha ni Naritakute!#1: sin servidores latinos (pasada 1)
+[verificador] 21:05:48 ✓ Log Horizon#1: 6 latinos, stream sin bytes en 9138ms
+[verificador] 21:05:49 ✗ The Eminence in Shadow#1: sin servidores latinos (pasada 1)
+[verificador] 21:05:58 ✗ Log Horizon: Entaku Houkai#1: sin servidores latinos (pasada 1)
+[verificador] 21:06:06 ✓ Goblin Slayer#1: 4 latinos, stream sin bytes en 12363ms
+[verificador] 21:06:21 ✗ The Rising of the Shield Hero#1: stream latino sin bytes (pasada 1)
+[verificador] 21:06:31 ✓ The Rising of the Shield Hero Stage Play#1: 50 latinos, stream sin bytes en 27652ms
+[verificador] 21:06:35 ✓ Mushoku Tensei Jobless Reincarnation#1: 4 latinos, stream sin bytes en 8379ms
+[verificador] 21:06:41 ✓ Solo Leveling -ReAwakening-#1: 3 latinos, stream sin bytes en 4284ms
+[verificador] 21:06:52 ✓ Solo Leveling#1: 5 latinos, stream sin bytes en 5678ms
+[verificador] 21:06:55 ✗ Girls und Panzer#1: sin servidores latinos (pasada 1)
+[verificador] 21:07:03 ✓ SOLO LEVELING -segundo despertar-#1: 6 latinos, stream sin bytes en 4619ms
+[verificador] 21:07:05 ✓ kaiju no 8 mision de reconocimiento#1: 1 latinos, stream sin bytes en 5995ms
+[verificador] 21:07:22 ✓ Kaiju No. 8#1: 2 latinos, stream sin bytes en 11023ms
+[verificador] 21:07:31 ✗ Your Lie in April#1: sin servidores latinos (pasada 1)
+[verificador] 21:07:39 ✓ Horimiya: The Missing Pieces#1: 5 latinos, stream sin bytes en 11853ms
+[verificador] 21:07:41 ✗ Horimiya: Piece#1: sin servidores latinos (pasada 1)
+[verificador] 21:08:44 ✗ Clannad - Live At Christ Church Cathedral#1: sin servidores latinos (pasada 1)
+[verificador] 21:08:50 ✗ Clannad: A Celtic Dream#1: sin servidores latinos (pasada 1)
+[verificador] 21:09:00 ✗ Clannad The Motion Picture#1: sin servidores latinos (pasada 1)
+[verificador] 21:09:11 ✗ Yakusoku no Neverland 2nd Season#1: sin servidores latinos (pasada 1)
+[verificador] 21:09:20 ✗ Clannad After Story#1: sin servidores latinos (pasada 1)
+[verificador] 21:10:01 ✗ Toradora!: SOS!#1: sin servidores latinos (pasada 1)
+[verificador] 21:10:04 ✗ Clannad: Pastpresent#1: sin servidores latinos (pasada 1)
+[verificador] 21:10:16 ✓ The Promised Neverland#1: 2 latinos, stream sin bytes en 9061ms
+[verificador] 21:10:25 ✗ Toradora!: Bentou no Gokui#1: sin servidores latinos (pasada 1)
+[verificador] 21:10:31 ✗ Fairy Tail la Pelicula: La doncella del fenix#1: stream latino sin bytes (pasada 1)
+[verificador] 21:10:42 ✗ Fairy Tail: La Sacerdotisa del Fenix#1: stream latino sin bytes (pasada 1)
+[verificador] 21:10:44 ✗ Clannad#1: sin servidores latinos (pasada 1)
+[verificador] 21:10:49 ✗ Fairy Tail: 100-nen Quest#1: sin servidores latinos (pasada 1)
+[verificador] 21:10:55 ✓ dr stone ryusui#1: 3 latinos, stream sin bytes en 4972ms
+[verificador] 21:11:05 ✗ Dr. Stone: Science Future#1: sin servidores latinos (pasada 1)
+[verificador] 21:11:26 ✗ dr stone kwww#1: sin servidores latinos (pasada 1)
+[verificador] 21:11:34 ✗ Fairy Tail: Houou no Miko#1: sin servidores latinos (pasada 1)
+[verificador] 21:11:42 ✗ Dr. Stone: Stone Wars#1: sin servidores latinos (pasada 1)
+[verificador] 21:11:43 ✓ Fairy Tail Movie 2: Dragon Cry#1: 4 latinos, stream sin bytes en 33449ms
+[verificador] 21:11:51 ✗ Kono Subarashii Sekai ni Shukufuku wo!: Kurenai Densetsu#1: sin servidores latinos (pasada 1)
+[verificador] 21:11:53 ✗ Enen no Shouboutai: San no Shou#1: sin servidores latinos (pasada 1)
+[verificador] 21:12:02 ✗ Dr. Stone: New World#1: sin servidores latinos (pasada 1)
+[verificador] 21:12:03 ✗ Enen no Shouboutai: Ni no Shou#1: sin servidores latinos (pasada 1)
+[verificador] 21:12:12 ✗ Dr. Stone: Ryuusui#1: sin servidores latinos (pasada 1)
+[verificador] 21:12:13 ✗ Kono Subarashii Sekai ni Shukufuku wo! 3#1: sin servidores latinos (pasada 1)
+[verificador] 21:12:21 ✗ Fairy Tail: Final Series#1: sin servidores latinos (pasada 1)
+[verificador] 21:12:27 ✗ Fairy Tail Ova#1: stream latino sin bytes (pasada 1)
+[verificador] 21:12:28 ✗ Robot Overlords#1: stream latino sin bytes (pasada 1)
+[verificador] 21:12:37 ✗ Kono Subarashii Sekai ni Shukufuku wo! 2#1: sin servidores latinos (pasada 1)
+[verificador] 21:12:48 ✗ Nazi Overlord#1: sin servidores latinos (pasada 1)
+[verificador] 21:13:00 ✗ Konosuba#1: stream latino sin bytes (pasada 1)
+[verificador] 21:13:16 ✓ Fire Force#1: 27 latinos, stream sin bytes en 34474ms
+[verificador] 21:13:25 ✗ Alien Overlords#1: sin servidores latinos (pasada 1)
+[verificador] 21:13:26 ✗ Nanatsu no Taizai: Prisioneros del Cielo#1: stream latino sin bytes (pasada 1)
+[verificador] 21:13:34 ✗ Nanatsu no Taizai Movie 2: La maldición de la luz#1: stream latino sin bytes (pasada 1)
+[verificador] 21:13:38 ✓ Operación Overlord#1: 24 latinos, stream sin bytes en 5786ms
+[verificador] 21:13:45 ✗ Nanatsu no Taizai Movie: Tenkuu no Torawarebito#1: sin servidores latinos (pasada 1)
+[verificador] 21:13:48 ✗ Nanatsu no Taizai: Imashime no Fukkatsu#1: sin servidores latinos (pasada 1)
+[verificador] 21:13:55 ✓ OVERLORD: El Reino Sagrado#1: 18 latinos, stream sin bytes en 5311ms
+[verificador] 21:13:57 ✗ Overlord III#1: sin servidores latinos (pasada 1)
+[verificador] 21:14:03 ✗ Nanatsu no Taizai Movie 2: Hikari ni Norowareshi Mono-tachi#1: sin servidores latinos (pasada 1)
+[verificador] 21:14:05 ✗ Overlord Specials#1: sin servidores latinos (pasada 1)
+[verificador] 21:14:12 ✗ Nanatsu no Taizai: Fundo no Shinpan#1: sin servidores latinos (pasada 1)
+[verificador] 21:14:15 ✗ Overlord IV#1: sin servidores latinos (pasada 1)
+[verificador] 21:14:23 ✗ Konosuba: God's Blessing on this Wonderful World! - Legend of Crimson#1: stream latino sin bytes (pasada 1)
+[verificador] 21:14:24 ✗ Nanatsu no Taizai: Kamigami no Gekirin#1: sin servidores latinos (pasada 1)
+[verificador] 21:14:33 ✗ Slime Taoshite 300-nen#1: stream latino sin bytes (pasada 1)
+[verificador] 21:14:42 ✗ Overlord Movie 3: Sei Oukoku-hen#1: sin servidores latinos (pasada 1)
+[verificador] 21:14:48 ✓ No Game No Life: Zero#1: 12 latinos, stream sin bytes en 19426ms
+[verificador] 21:14:53 ✓ KONOSUBA: An Explosion on This Wonderful World!#1: 5 latinos, stream sin bytes en 6152ms
+[verificador] 21:15:04 ✓ ¡Aquella Vez Que Me Convertí en un Slime!#1: 3 latinos, stream sin bytes en 6212ms
+[verificador] 21:15:16 ✗ Nanatsu no Taizai: Seisen no Shirushi#1: sin servidores latinos (pasada 1)
+[verificador] 21:15:25 ✓ Sin: Nanatsu no Taizai#1: 13 latinos, stream sin bytes en 33032ms
+[verificador] 21:15:28 ✗ That Time I Got Reincarnated as a Slime: El vínculo escarlata#1: stream latino sin bytes (pasada 1)
+[verificador] 21:15:34 ✗ Konosuba: God's Blessing on this Wonderful World!#1: stream latino sin bytes (pasada 1)
+[verificador] 21:15:36 ✗ No Game No Life Specials#1: sin servidores latinos (pasada 1)
+[verificador] 21:15:46 ✓ Overlord#1: 4 latinos, stream sin bytes en 5976ms
+[verificador] 21:15:46 ✓ Aquella vez que me convertí en Slime#1: 5 latinos, stream sin bytes en 5928ms
+[verificador] 21:15:53 ✗ Overlord II#1: sin servidores latinos (pasada 1)
+[verificador] 21:15:54 ✗ The Seven Deadly Sins#1: sin servidores latinos (pasada 1)
+[verificador] 21:15:57 ✗ I've Been Killing Slimes For 300 Years And Maxed Out My Level#1: sin servidores latinos (pasada 1)
+[verificador] 21:15:59 ✗ That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea#1: sin servidores latinos (pasada 1)
+[verificador] 21:16:02 ✗ Tensei shitara Slime Datta Ken 3rd Season#1: sin servidores latinos (pasada 1)
+[verificador] 21:16:03 ✗ Fairy Tail La Sacerdotisa del Fénix. Prólogo#1: sin servidores latinos (pasada 1)
+[verificador] 21:16:14 ✗ Tensei shitara Slime Datta Ken Movie 2: Soukai no Namida-hen#1: sin servidores latinos (pasada 1)
+[verificador] 21:16:15 ✗ Tensura Nikki: Tensei shitara Slime Datta Ken#1: stream latino sin bytes (pasada 1)
+[verificador] 21:16:25 ✓ The Seven Deadly Sins: Cursed By Light#1: 1 latinos, stream sin bytes en 5650ms
+[verificador] 21:17:33 ✗ My Fantastic Pag-ibig: Fairy Tail Romance#1: sin servidores latinos (pasada 1)
+[verificador] 21:17:43 ✓ The Seven Deadly Sins the Movie: Prisoners of the Sky#1: 3 latinos, stream sin bytes en 4021ms
+[verificador] 21:17:46 ✗ EuroGirls Fairy Tail Fantasies#1: sin servidores latinos (pasada 1)
+[verificador] 21:17:55 ✗ Tensei shitara Slime Datta Ken 2nd Season#1: sin servidores latinos (pasada 1)
+[verificador] 21:18:04 ✓ The Seven Deadly Sins: El rencor de Edimburgo - Parte 1#1: 3 latinos, stream sin bytes en 4793ms
+[verificador] 21:18:14 ✗ Tensei shitara Slime Datta Ken: Coleus no Yume#1: sin servidores latinos (pasada 1)
+[verificador] 21:19:01 ✗ My Fairy Tail Love Story#1: sin servidores latinos (pasada 1)
+[verificador] 21:19:11 ✓ The Seven Deadly Sins: El rencor de Edimburgo - Parte 2#1: 1 latinos, stream sin bytes en 4668ms
+[verificador] 21:19:46 ✗ FAIRY TAIL 100 YEARS QUEST#1: sin servidores latinos (pasada 1)
+[verificador] 21:19:52 ✓ Tensei shitara Slime Datta Ken Movie: Guren no Kizuna-hen#1: 22 latinos, stream sin bytes en 37577ms
+[verificador] 21:20:21 ✓ Fairy Tail: Dragon Cry#1: 4 latinos, stream sin bytes en 24305ms
+[verificador] 21:20:47 ✗ Tensei shitara Slime Datta Ken OVA#1: stream latino sin bytes (pasada 1)
+[verificador] 21:21:03 ✗ Tensei shitara Slime Datta Ken 4th Season#1: sin servidores latinos (pasada 1)
+[verificador] 21:21:08 ✗ The Seven Deadly Sins: Grudge of Edinburgh Part 1#1: stream latino sin bytes (pasada 1)
+[verificador] 21:21:13 ✓ The Seven Deadly Sins: El rencor de Edimburgo (Parte 2)#1: 35 latinos, stream sin bytes en 6160ms
+[verificador] 21:21:19 ✗ That Time I Got Reincarnated as a Slime#1: stream latino sin bytes (pasada 1)
+[verificador] 21:21:26 ✗ Blue Exorcist#1: stream latino sin bytes (pasada 1)
+[verificador] 21:21:28 ✗ Bungou Stray Dogs 3rd Season#1: sin servidores latinos (pasada 1)
+[verificador] 21:21:36 ✓ The Seven Deadly Sins: Los cuatro jinetes del apocalipsis#1: 4 latinos, stream sin bytes en 6212ms
+[verificador] 21:21:39 ✗ Bungou Stray Dogs: Dead Apple#1: sin servidores latinos (pasada 1)
+[verificador] 21:21:48 ✓ Fullmetal Alchemist: La venganza de cicatriz#1: 9 latinos, stream sin bytes en 6387ms
+[verificador] 21:21:49 ✗ Bungou Stray Dogs 2nd Season#1: sin servidores latinos (pasada 1)
+[verificador] 21:22:00 ✗ Tokyo Ghoul: Re#1: stream latino sin bytes (pasada 1)
+[verificador] 21:22:00 ✗ Tokyo Ghoul:re 2nd Season#1: sin servidores latinos (pasada 1)
+[verificador] 21:22:09 ✗ Fullmetal Alchemist: La alquimia final#1: stream latino sin bytes (pasada 1)
+[verificador] 21:22:24 ✗ Fullmetal Alchemist: Milos No Sei-Naru Hoshi#1: sin servidores latinos (pasada 1)
+[verificador] 21:22:34 ✗ Bungou Stray Dogs 5th Season#1: sin servidores latinos (pasada 1)
+[verificador] 21:22:39 ✓ The Slime Diaries: That Time I Got Reincarnated as a Slime#1: 30 latinos, stream sin bytes en 35114ms
+[verificador] 21:22:51 ✗ Tokyo Ghoul: &quot;Pinto&quot;#1: sin servidores latinos (pasada 1)
+[verificador] 21:22:52 ✗ That Time I Got Reincarnated as a Slime The Movie: Scarlet Bond#1: stream latino sin bytes (pasada 1)
+[verificador] 21:22:59 ✗ Bungou Stray Dogs Wan!#1: sin servidores latinos (pasada 1)
+[verificador] 21:23:01 ✗ That Time I Got Reincarnated as a Slime. La película: Lágrimas del mar celeste#1: stream latino sin bytes (pasada 1)
+[verificador] 21:23:08 ✗ Tokyo Ghoul &radic;A#1: sin servidores latinos (pasada 1)
+[verificador] 21:23:11 ✗ Bungou Stray Dogs 4th Season#1: sin servidores latinos (pasada 1)
+[verificador] 21:23:15 ✗ Bungou Stray Dogs Wan! 2#1: sin servidores latinos (pasada 1)
+[verificador] 21:23:21 ✓ Dragon Ball Z: La Batalla más Grande de este Mundo está por Comenzar#1: 18 latinos, stream sin bytes en 5833ms
+[verificador] 21:23:25 ✗ Tokyo Ghoul: Jack#1: sin servidores latinos (pasada 1)
+[verificador] 21:23:27 ✗ Dragon Ball Z: El último combate#1: stream latino sin bytes (pasada 1)
+[verificador] 21:23:35 ✓ Fullmetal Alchemist#1: 10 latinos, stream sin bytes en 5623ms
+[verificador] 21:23:41 ✗ Dragon Ball Z: El combate definitivo#1: stream latino sin bytes (pasada 1)
+[verificador] 21:24:04 ✗ Dragon Ball Z: Los Guerreros de Plata#1: stream latino sin bytes (pasada 1)
+[verificador] 21:24:15 ✓ Bungou Stray Dogs#1: 13 latinos, stream sin bytes en 41960ms
+[verificador] 21:24:32 ✓ A Menina Que Matou os Pais: A Confissão#1: 5 latinos, stream sin bytes en 24747ms
+[verificador] 21:24:34 ✗ Dragon Ball Z: !Fusión!#1: stream latino sin bytes (pasada 1)
+[verificador] 21:24:55 ✓ Dragon Ball Z: Broly, el Legendario Super Saiyajin#1: 8 latinos, stream sin bytes en 17286ms
+[verificador] 21:25:23 ✓ Sword Art Online La película: Ordinal scale#1: 6 latinos, stream sin bytes en 46173ms
+[verificador] 21:25:36 ✓ Sword Art Online Progressive: Aria de una noche sin estrellas#1: 9 latinos, stream sin bytes en 7443ms
+[verificador] 21:25:46 ✓ Black Clover: La espada del rey mago#1: 7 latinos, stream sin bytes en 5532ms
+[verificador] 21:25:55 ✓ Sword Art Online Progressive: Scherzo de una profunda oscuridad#1: 7 latinos, stream sin bytes en 4370ms
+[verificador] 21:26:25 ✗ Black Clover: Sword of the Wizard King#1: sin servidores latinos (pasada 1)
+[verificador] 21:26:35 ✗ Sword Art Online: Progressive Movie - Hoshi Naki Yoru no Aria#1: sin servidores latinos (pasada 1)
+[verificador] 21:26:38 ✓ Sword Art Online Alternative: Gun Gale Online#1: 6 latinos, stream sin bytes en 38064ms
+[verificador] 21:27:41 ✗ Kendo Monogatari#1: sin servidores latinos (pasada 1)
+[verificador] 21:27:50 ✗ Tekusuke Monogatari#1: sin servidores latinos (pasada 1)
+[verificador] 21:27:51 ✗ Sword Art Online: Alicization#1: sin servidores latinos (pasada 1)
+[verificador] 21:27:59 ✗ Dragon Ball Z: La Batalla de Freezer contra el Padre de Goku#1: stream latino sin bytes (pasada 1)
+[verificador] 21:28:01 ✗ ReZero kara Hajimeru Isekai Seikatsu - Hyouketsu no Kizuna#1: sin servidores latinos (pasada 1)
+[verificador] 21:28:09 ✗ Re:Zero#1: sin servidores latinos (pasada 1)
+[verificador] 21:28:15 ✓ Dragon Ball Z: Goku es un Super Saiyajin#1: 15 latinos, stream sin bytes en 7309ms
+[verificador] 21:28:20 ✗ Sword Art Online: Alicization - War of Underworld#1: sin servidores latinos (pasada 1)
+[verificador] 21:28:25 ✓ Dragon Ball Z: Los Rivales más Poderosos#1: 17 latinos, stream sin bytes en 6178ms
+[verificador] 21:28:35 ✗ Sword Art Online Alternative: Gun Gale Online II#1: sin servidores latinos (pasada 1)
+[verificador] 21:28:48 ✓ Dragon Ball Z: La galaxia corre peligro#1: 22 latinos, stream sin bytes en 6921ms
+[verificador] 21:29:02 ✓ Sword Art Online Movie: Ordinal Scale#1: 6 latinos, stream sin bytes en 36963ms
+[verificador] 21:29:23 ✓ Sword Art Online: Extra Edition#1: 10 latinos, stream sin bytes en 31576ms
+[verificador] 21:29:41 ✓ Demon Slayer#1: 3 latinos, stream sin bytes en 12385ms
+[verificador] 21:29:44 ✗ Sword Art Online II#1: sin servidores latinos (pasada 1)
+[verificador] 21:30:19 ✗ Soaked in Bleach#1: sin servidores latinos (pasada 1)
+[verificador] 21:30:38 ✗ Bleach: Fade to black#1: sin servidores latinos (pasada 1)
+[verificador] 21:30:50 ✓ Bleach: Thousand-Year Blood War - The Calamity#1: 1 latinos, stream sin bytes en 6255ms
+[verificador] 21:30:57 ✗ Dragon Ball Z Pelicula 02: El hombre m&aacute;s fuerte de este mundo#1: sin servidores latinos (pasada 1)
+[verificador] 21:31:07 ✗ Dragon Ball Z Pelicula 12: La fusi&oacute;n de Goku y Vegeta#1: sin servidores latinos (pasada 1)
+[verificador] 21:31:10 ✗ The Portal - Bleacher Report#1: sin servidores latinos (pasada 1)
+[verificador] 21:31:16 ✗ Dragon Ball Z Pelicula 10: El regreso del Guerrero Legendario#1: sin servidores latinos (pasada 1)
+[verificador] 21:31:16 ✓ Ver One Piece Film: Red Latino Online HD#1: 6 latinos, stream sin bytes en 2980ms
+[verificador] 21:31:24 ✗ Dragon Ball Z Especial: Freezer contra el padre de Goku#1: sin servidores latinos (pasada 1)
+[verificador] 21:31:24 ✗ Dragon Ball Z Pelicula 15: Fukkatsu no F#1: sin servidores latinos (pasada 1)
+[verificador] 21:31:31 ✗ Dragon Ball Z Pelicula 06: El regreso de Cooler#1: sin servidores latinos (pasada 1)
+[verificador] 21:31:32 ✗ Dragon Ball Z Pelicula 15: Fukkatsu no F Future Trunks Special#1: sin servidores latinos (pasada 1)
+[verificador] 21:31:41 ✓ Dragon Ball GT: La Legendaria Esfera de Cuatro Estrellas#1: 10 latinos, stream sin bytes en 4925ms
+[verificador] 21:31:44 ✓ Kanojo, Okarishimasu#1: 6 latinos, stream sin bytes en 6701ms
+[verificador] 21:32:52 ✗ Right 2 Remain Silent#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:02 ✗ Right To Remain Silent#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:12 ✗ Code Geass: Nunnally in Wonderland#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:21 ✗ Code Geass Gaiden: Bokoku no Akito#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:22 ✗ The Right to Remain Silent#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:27 ✗ Code Geass: R2#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:27 ✗ Code Geass: Dakkan no Rozé#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:32 ✗ Rent a Girlfriend · Temporada 5#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:33 ✗ Rent a Girlfriend · Temporada 4#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:37 ✗ Dragon Ball Super: Beerus#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:39 ✗ Dragon Ball Super: Broly#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:41 ✗ One Piece: La película#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:42 ✗ One Piece Fan Letter#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:47 ✗ One Piece: Estampida#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:47 ✗ One Piece Film: Red#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:52 ✗ Dragon Ball: Toriko One Piece Y DBZ Especial colaboracion#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:52 ✗ One Piece: Episodio de las Islas del Cielo Skypiea#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:56 ✗ One Piece: 3D2Y - ¡Superar la muerte de Ace! El voto de Luffy a sus amigos#1: sin servidores latinos (pasada 1)
+[verificador] 21:33:57 ✗ One Piece: Z#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:00 ✗ One Piece Film: Strong World#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:03 ✗ One Piece: Episodio de Alabasta - La Princesa del Desierto y los Piratas#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:05 ✗ One Piece: Episodio de Chopper - Florece el invierno, el milagro de los cerezos#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:08 ✗ One Piece 3D2Y#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:09 ✗ One Piece: Heart of Gold#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:14 ✗ One Piece Film: Gold#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:14 ✗ One Piece: Adventure of Nebulandia#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:19 ✗ One Piece: Heroines#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:20 ✗ One Piece Especiales#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:23 ✗ One Piece Película 9: Episodio de Chopper#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:25 ✗ One Piece Strong World#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:28 ✗ One Piece Película 8: Aventura en Alabasta#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:29 ✗ One Piece Película 7: El castillo mecánico de Karakuri#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:33 ✗ Naruto Shippuden: Ultimate Ninja Storm Revolution Ninja Escapades#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:33 ✗ Naruto Shippuden: ¡Ardiente Examen Chūnin! ¡Naruto VS Konohamaru! OVA#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:37 ✗ Naruto Shippuden: Dreamers Fight#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:39 ✗ Naruto Shippuden 6 El camino del Ninja#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:42 ✗ Naruto Shippuden, La Película: The Last#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:44 ✗ Naruto Shippuden 2: Kizuna (2008)#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:46 ✗ Naruto 2: Las ruinas ilusorias en lo profundo de la tierra#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:49 ✗ Naruto 3: Revelión animal en la isla de la Luna#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:50 ✗ Naruto Shippūden 3: Los herederos de la voluntad de fuego#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:54 ✗ Naruto Shippūden 4: La torre perdida#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:55 ✗ Naruto Shippûden 5: Prisión de sangre#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:58 ✗ Naruto Shippuuden: El Camino Ninja#1: sin servidores latinos (pasada 1)
+[verificador] 21:34:59 ✗ Naruto Shippuden 1: La Muerte de Naruto#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:02 ✗ Naruto La Película 2: La Leyenda de la piedra de Gelel#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:03 ✗ Naruto 3: Los Guardianes del Reino de la Luna Creciente#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:07 ✗ Naruto Shippuden 6: Road to Ninja#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:07 ✗ Naruto la Película: ¡El Rescate de la Princesa de la Nieve!#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:11 ✗ Naruto la Película: Las Ruinas Ilusorias en lo Profundo de la Tierra#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:12 ✗ Naruto Shippuden 2: Lazos#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:16 ✗ Naruto la Película: ¡La Gran Excitación! Pánico Animal en la Isla de la Luna#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:17 ✗ The Last: Naruto la película#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:20 ✗ Naruto: Shippuuden Movie 7 - The Last#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:21 ✗ Boruto: Naruto the Movie#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:26 ✗ Boruto: Naruto the Movie Naruto ga Hokage ni Natta Hi#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:27 ✗ Naruto Shippuden: The Lost Tower#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:30 ✗ One Piece Película 6: Baron Omatsuri#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:30 ✗ Naruto Shippuden: Bonds#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:33 ✗ Naruto Shippuden the Movie#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:34 ✗ One Piece Película 5: La maldición de la espada sagrada#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:38 ✗ One Piece Película 4: Dead End#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:39 ✗ Road to Ninja: Naruto the Movie#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:42 ✗ One Piece Película 3: Chopper y el reino de los animales#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:44 ✗ Naruto the Movie: Blood Prison#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:46 ✗ One Piece Película 2: Clockwork Island Adventure#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:50 ✗ Naruto Shippuden Películas (Latino)#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:50 ✗ One Piece Película 1: The Movie#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:53 ✗ One Piece Film Z#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:54 ✗ One Piece: Strong World Episodio 0#1: sin servidores latinos (pasada 1)
+[verificador] 21:35:57 ✗ The Last: Naruto The Movie (Naruto Shippūden 7: La última)#1: sin servidores latinos (pasada 1)
+[verificador] 21:36:00 ✗ Naruto Shippuden: Road to Ninja#1: sin servidores latinos (pasada 1)
+[verificador] 21:36:02 ✗ Naruto Películas (Latino)#1: sin servidores latinos (pasada 1)
+[verificador] 21:36:05 ✗ Kimetsu no Yaiba: Mugen Ressha-hen#1: sin servidores latinos (pasada 1)
+[verificador] 21:36:17 ✓ Kimi no Na wa.#1: 16 latinos, stream sin bytes en 8277ms
+[verificador] 21:36:25 ✓ Koe no Katachi#1: 4 latinos, stream sin bytes en 4044ms
+[verificador] 21:36:35 ✓ Boy Erased#1: 2 latinos, stream sin bytes en 28207ms
+[verificador] 21:36:35 ✗ One Piece: Stampede#1: stream latino sin bytes (pasada 1)
+[verificador] 21:36:41 ciclo 1 completo: 1185 verificados · acumulado 1185 (367 OK)
+[verificador] 21:36:42 catálogo actualizado: 1186 → 1405
+[verificador] 21:37:12 ── ciclo 2: 1405 animes en total ──
+[verificador] 21:37:12 a verificar: 1404 con doblaje prometido (818 en reintento)
+[verificador] 21:37:46 ✗ Hajime no Ippo: New Challenger#2: sin servidores latinos (pasada 2)
+[verificador] 21:38:02 ✗ Chi. Chikyuu no Undou ni Tsuite#2: sin servidores latinos (pasada 2)
+[verificador] 21:38:28 ✗ Great Teacher Onizuka#2: sin servidores latinos (pasada 2)
+[verificador] 21:38:43 ✗ Takopii no Genzai#2: sin servidores latinos (pasada 2)
+[verificador] 21:39:08 ✗ Code Geass: Hangyaku no Lelouch#2: sin servidores latinos (pasada 2)
+[verificador] 21:39:19 ✗ Ginga Eiyuu Densetsu#2: sin servidores latinos (pasada 2)
+[verificador] 21:39:45 ✗ Romeria Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita#2: sin servidores latinos (pasada 2)
+[verificador] 21:39:48 ✗ Kono Subarashii Sekai ni Shukufuku wo!#2: stream latino sin bytes (pasada 2)
+[verificador] 21:39:57 ✗ Nanatsu no Taizai#2: sin servidores latinos (pasada 2)
+[verificador] 21:40:21 ✗ Boku no Hero Academia 4#2: sin servidores latinos (pasada 2)
+[verificador] 21:40:31 ✗ Gensou Suikoden#2: sin servidores latinos (pasada 2)
+[verificador] 21:40:39 ✗ Dr. STONE#2: sin servidores latinos (pasada 2)
+[verificador] 21:40:48 ✗ Boku no Hero Academia 3#2: sin servidores latinos (pasada 2)
+[verificador] 21:41:00 ✗ Keroro Gunsou☆#2: sin servidores latinos (pasada 2)
+[verificador] 21:41:27 ✗ Boku dake ga Inai Machi#2: sin servidores latinos (pasada 2)
+[verificador] 21:41:35 ✗ Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta#2: sin servidores latinos (pasada 2)
+[verificador] 21:41:37 ✗ Shingeki no Kyojin Season 3 Part 2#2: sin servidores latinos (pasada 2)
+[verificador] 21:41:44 ✗ Re:Zero kara Hajimeru Isekai Seikatsu#2: sin servidores latinos (pasada 2)
+[verificador] 21:41:51 ✗ Shingeki no Kyojin: The Final Season#2: sin servidores latinos (pasada 2)
+[verificador] 21:42:00 ✗ Boku no Hero Academia 2#2: sin servidores latinos (pasada 2)
+[verificador] 21:42:19 ✗ Seitokai ni mo Ana wa Aru!#2: sin servidores latinos (pasada 2)
+[verificador] 21:42:35 ✗ Oji-san wa Kawaii Mono ga Osuki.#2: sin servidores latinos (pasada 2)
+[verificador] 21:43:11 ✗ Hotel Inhumans 2nda Temporada#2: sin servidores latinos (pasada 2)
+[verificador] 21:43:18 ✗ Chitose-kun wa Ramune Bin no Naka Part 2#2: sin servidores latinos (pasada 2)
+[verificador] 21:43:23 ✗ Dark Machine: The Animation#2: sin servidores latinos (pasada 2)
+[verificador] 21:43:27 ✗ Shingeki no Kyojin Season 2#2: sin servidores latinos (pasada 2)
+[verificador] 21:43:59 ✗ Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.#2: sin servidores latinos (pasada 2)
+[verificador] 21:44:08 ✗ Sasaki to Pii-chan Season 2#2: sin servidores latinos (pasada 2)
+[verificador] 21:44:40 ✗ Kizu darake Seijo yori Houfuku wo Komete Season2#2: sin servidores latinos (pasada 2)
+[verificador] 21:45:14 ✗ Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onnanoko wo Ippai Click Shimasu#2: sin servidores latinos (pasada 2)
+[verificador] 21:45:24 ✗ Kanata Kara#2: sin servidores latinos (pasada 2)
+[verificador] 21:45:39 ✗ Mahou Shoujo Ikusei Keikaku: restart#2: sin servidores latinos (pasada 2)
+[verificador] 21:45:53 ✗ Kyouran Reijou Nia Liston#2: sin servidores latinos (pasada 2)
+[verificador] 21:46:00 ✗ Sora wa Akai Kawa no Hotori#2: sin servidores latinos (pasada 2)
+[verificador] 21:46:45 ✗ Junket Bank#2: sin servidores latinos (pasada 2)
+[verificador] 21:47:21 ✗ Battle Spirits [Re]: Zekkai no Kuu#2: sin servidores latinos (pasada 2)
+[verificador] 21:47:29 ✗ Choujun! Choujou Senpai#2: sin servidores latinos (pasada 2)
+[verificador] 21:48:08 ✗ Kikansha no Mahou wa Tokubetsu desu 2nda Temporada#2: sin servidores latinos (pasada 2)
+[verificador] 21:48:16 ✗ Sekai Saikyou no Majo, Hajimemashita#2: sin servidores latinos (pasada 2)
+[verificador] 21:48:27 ✗ oshi no ko s3#2: stream latino sin bytes (pasada 2)
+[verificador] 21:48:45 ✗ Juuou Mujin Dandivine#2: sin servidores latinos (pasada 2)
+[verificador] 21:48:55 ✗ Tetsuryou! meet with Tetsudou Musume#2: sin servidores latinos (pasada 2)
+[verificador] 21:48:56 ✗ Girls und Panzer: Saishuushou 5#2: sin servidores latinos (pasada 2)
+[verificador] 21:48:59 ✗ Toaru Anbu no ITEM#2: sin servidores latinos (pasada 2)
+[verificador] 21:49:00 ✗ rompiendo el hielo#2: sin servidores latinos (pasada 2)
+[verificador] 21:49:04 ✗ Shuiro no Kamen#2: sin servidores latinos (pasada 2)
+[verificador] 21:49:05 ✗ rilakkuma#2: sin servidores latinos (pasada 2)
+[verificador] 21:49:09 ✗ Seishun Buta Yarou wa Dear Friend no Yume wo Minai#2: sin servidores latinos (pasada 2)
+[verificador] 21:50:29 ✗ BanG Dream! Ave Mujica: prima aurora#2: sin servidores latinos (pasada 2)
+[verificador] 21:50:39 ✗ Maebashi Witches: Majo Minarai no Emoemories#2: sin servidores latinos (pasada 2)
+[verificador] 21:51:47 ✗ GROTESQQQUE#2: sin servidores latinos (pasada 2)
+[verificador] 21:51:54 ✗ Cardfight!! Vanguard Divinez Unmei Seisen-hen#2: sin servidores latinos (pasada 2)
+[verificador] 21:53:02 ✗ Rakuen Tsuihou: Kokoro no Resonance#2: sin servidores latinos (pasada 2)
+[verificador] 21:53:09 ✗ Mahou no Princess Minky Momo - Akogare no Yume he, Magokoro no Duo#2: sin servidores latinos (pasada 2)
+[verificador] 21:54:17 ✗ Mahoutsukai no Yoru#2: sin servidores latinos (pasada 2)
+[verificador] 21:54:27 ✗ Soukou Kihei Votoms: Haiiro no Hexe#2: sin servidores latinos (pasada 2)
+[verificador] 21:54:38 ✗ Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen#2: sin servidores latinos (pasada 2)
+[verificador] 21:55:06 ✗ Tensei shitara Ken deshita II#2: sin servidores latinos (pasada 2)
+[verificador] 21:55:55 ✗ Takopii no Genzai: Arigatou, Mata Ashita#2: sin servidores latinos (pasada 2)
+[verificador] 21:56:15 ✗ FX Senshi Kurumi-chan#2: sin servidores latinos (pasada 2)
+[verificador] 21:56:36 ✗ Disney Twisted-Wonderland: THE ANIMATION - 2nda Temporada: EPISODE of SAVANACLAW#2: sin servidores latinos (pasada 2)
+[verificador] 21:57:17 ✗ Norman the Snowman: Kodomo-tachi no Hitotsuboshi#2: sin servidores latinos (pasada 2)
+[verificador] 21:57:30 ✗ Steel Ball Run: JoJo no Kimyou na Bouken#2: sin servidores latinos (pasada 2)
+[verificador] 21:57:42 ✗ Spirit Circle#2: sin servidores latinos (pasada 2)
+[verificador] 21:57:46 ✗ Uchi no Otouto-domo ga Sumimasen#2: sin servidores latinos (pasada 2)
+[verificador] 21:58:42 ✗ Koori no Jouheki 2nd Season#2: stream latino sin bytes (pasada 2)
+[verificador] 21:58:45 ✗ Kusuriya no Hitorigoto 3rd Season#2: stream latino sin bytes (pasada 2)
+[verificador] 21:59:59 ✗ The Right to Remain Silent#2: sin servidores latinos (pasada 2)
+[verificador] 22:00:08 ✗ Right To Remain Silent#2: sin servidores latinos (pasada 2)
+[verificador] 22:01:13 ✗ Right 2 Remain Silent#2: sin servidores latinos (pasada 2)
+[verificador] 22:01:42 ✗ Bleach: Fade to black#2: sin servidores latinos (pasada 2)
+[verificador] 22:02:18 ✗ Soaked in Bleach#2: sin servidores latinos (pasada 2)
+[verificador] 22:02:48 ✗ Bleach: Fade to Black - Kimi no Na o Yobu#2: sin servidores latinos (pasada 2)
+[verificador] 22:03:39 ✗ The Portal - Bleacher Report#2: sin servidores latinos (pasada 2)
+[verificador] 22:04:01 ✗ Tekusuke Monogatari#2: sin servidores latinos (pasada 2)
+[verificador] 22:04:13 ✗ Black Clover 2nd Season#2: sin servidores latinos (pasada 2)
+[verificador] 22:04:37 ✗ Dragon Ball Z Pelicula 13: El ataque del drag&oacute;n#2: stream latino sin bytes (pasada 2)
+[verificador] 22:04:49 ✗ Kendo Monogatari#2: sin servidores latinos (pasada 2)
+[verificador] 22:05:02 ✗ Dragon Ball Z Pelicula 01: Devuelveme a mi Gohan#2: stream latino sin bytes (pasada 2)
+[verificador] 22:05:21 ✗ Dragon Ball Kai: Majin Buu-hen#2: sin servidores latinos (pasada 2)
+[verificador] 22:05:28 ✗ Dragon Ball Kai#2: sin servidores latinos (pasada 2)
+[verificador] 22:05:31 ✗ Dragon Ball Heroes#2: sin servidores latinos (pasada 2)
+[verificador] 22:06:17 ✗ Bungou Stray Dogs 3rd Season#2: sin servidores latinos (pasada 2)
+[verificador] 22:06:31 ✗ Bungou Stray Dogs 2nd Season#2: sin servidores latinos (pasada 2)
+[verificador] 22:06:39 ✗ Bungou Stray Dogs 5th Season#2: sin servidores latinos (pasada 2)
+[verificador] 22:07:18 ✗ Bungou Stray Dogs 4th Season#2: sin servidores latinos (pasada 2)
+[verificador] 22:07:25 ✗ Bungou Stray Dogs Wan! 2#2: sin servidores latinos (pasada 2)
+[verificador] 22:07:38 ✗ Tensei shitara Slime Datta Ken 3rd Season#2: sin servidores latinos (pasada 2)
+[verificador] 22:07:40 ✗ Bungou Stray Dogs: Dead Apple#2: sin servidores latinos (pasada 2)
+[verificador] 22:07:49 ✗ Tensura Nikki: Tensei shitara Slime Datta Ken#2: stream latino sin bytes (pasada 2)
+[verificador] 22:08:00 ✗ Tensei shitara Slime Datta Ken 2nd Season#2: sin servidores latinos (pasada 2)
+[verificador] 22:08:06 ✗ Tensei shitara Slime Datta Ken Movie 2: Soukai no Namida-hen#2: stream latino sin bytes (pasada 2)
+[verificador] 22:08:08 ✗ Tensei shitara Slime Datta Ken: Coleus no Yume#2: sin servidores latinos (pasada 2)
+[verificador] 22:08:18 ✗ Tensei shitara Slime Datta Ken 4th Season#2: sin servidores latinos (pasada 2)
+[verificador] 22:08:21 ✗ Tensei shitara Slime Datta Ken OVA#2: stream latino sin bytes (pasada 2)
+[verificador] 22:08:27 ✗ The Seven Deadly Sins: Grudge of Edinburgh Part 1#2: stream latino sin bytes (pasada 2)
+[verificador] 22:08:37 ✗ Nanatsu no Taizai: Imashime no Fukkatsu#2: sin servidores latinos (pasada 2)
+[verificador] 22:08:45 ✗ Nanatsu no Taizai Movie: Tenkuu no Torawarebito#2: stream latino sin bytes (pasada 2)
+[verificador] 22:08:55 ✗ Nanatsu no Taizai: Fundo no Shinpan#2: sin servidores latinos (pasada 2)
+[verificador] 22:09:01 ✗ Nanatsu no Taizai Movie 2: Hikari ni Norowareshi Mono-tachi#2: stream latino sin bytes (pasada 2)
+[verificador] 22:09:06 ✗ Nanatsu no Taizai: Kamigami no Gekirin#2: sin servidores latinos (pasada 2)
+[verificador] 22:09:11 ✗ Nanatsu no Taizai: Seisen no Shirushi#2: sin servidores latinos (pasada 2)
+[verificador] 22:10:34 ✗ FAIRY TAIL 100 YEARS QUEST#2: sin servidores latinos (pasada 2)
+[verificador] 22:11:01 ✗ My Fairy Tail Love Story#2: sin servidores latinos (pasada 2)
+[verificador] 22:11:50 ✗ EuroGirls Fairy Tail Fantasies#2: sin servidores latinos (pasada 2)
+[verificador] 22:12:14 ✗ My Fantastic Pag-ibig: Fairy Tail Romance#2: sin servidores latinos (pasada 2)
+[verificador] 22:12:21 ✗ Fairy Tail la Pelicula: La doncella del fenix#2: stream latino sin bytes (pasada 2)
+[verificador] 22:12:40 ✗ Fairy Tail: 100-nen Quest#2: sin servidores latinos (pasada 2)
+[verificador] 22:12:50 ✗ Fairy Tail: Houou no Miko#2: sin servidores latinos (pasada 2)
+[verificador] 22:13:03 ✗ Fairy Tail Ova#2: stream latino sin bytes (pasada 2)
+[verificador] 22:13:09 ✗ Fairy Tail La Sacerdotisa del Fénix. Prólogo#2: sin servidores latinos (pasada 2)
+[verificador] 22:13:11 ✗ Fairy Tail: Final Series#2: sin servidores latinos (pasada 2)
+[verificador] 22:13:19 ✗ Enen no Shouboutai: San no Shou#2: sin servidores latinos (pasada 2)
+[verificador] 22:13:21 ✗ Enen no Shouboutai: Ni no Shou#2: sin servidores latinos (pasada 2)
+[verificador] 22:13:57 ✗ Nazi Overlord#2: sin servidores latinos (pasada 2)
+[verificador] 22:14:43 ✗ Clannad - Live At Christ Church Cathedral#2: sin servidores latinos (pasada 2)
+[verificador] 22:15:16 ✗ Clannad: A Celtic Dream#2: sin servidores latinos (pasada 2)
+[verificador] 22:15:33 ✗ Clannad The Motion Picture#2: sin servidores latinos (pasada 2)
+[verificador] 22:15:33 ✗ Clannad: Pastpresent#2: sin servidores latinos (pasada 2)
+[verificador] 22:15:37 ✗ Clannad After Story#2: sin servidores latinos (pasada 2)
+[verificador] 22:15:37 ✗ Clannad#2: sin servidores latinos (pasada 2)
+[verificador] 22:16:02 ✗ Toradora!: Bentou no Gokui#2: sin servidores latinos (pasada 2)
+[verificador] 22:17:01 ✗ Girls und Panzer#2: sin servidores latinos (pasada 2)
+[verificador] 22:18:22 ✗ Girls und Panzer der Film: Arisu War!#2: sin servidores latinos (pasada 2)
+[verificador] 22:18:33 ✗ Girls Und Panzer Especiales#2: sin servidores latinos (pasada 2)
+[verificador] 22:18:36 ✗ Girls und Panzer der Film#2: sin servidores latinos (pasada 2)
+[verificador] 22:18:45 ✗ Tate no Yuusha no Nariagari Season 3#2: sin servidores latinos (pasada 2)
+[verificador] 22:18:45 ✗ Tate no Yuusha no Nariagari Season 2#2: sin servidores latinos (pasada 2)
+[verificador] 22:19:03 ✗ Tate no Yuusha no Nariagari Season 4#2: sin servidores latinos (pasada 2)
+[verificador] 22:19:13 ✗ The Rising of the Shield Hero#2: stream latino sin bytes (pasada 2)
+[verificador] 22:20:31 ✗ Naruto Shippuden 2: Kizuna (2008)#2: stream latino sin bytes (pasada 2)
+[verificador] 22:21:45 ✗ Naruto Shippuuden: El Camino Ninja#2: stream latino sin bytes (pasada 2)
+[verificador] 22:21:54 ✗ Naruto 3: Los Guardianes del Reino de la Luna Creciente#2: stream latino sin bytes (pasada 2)
+[verificador] 22:24:30 ✗ Re-Main#2: sin servidores latinos (pasada 2)
+[verificador] 22:24:51 ✗ Remainder#2: sin servidores latinos (pasada 2)
+[verificador] 22:25:45 ✗ What Remains After Love Burns Out#2: sin servidores latinos (pasada 2)
+[verificador] 22:26:11 ✗ What Remains#2: sin servidores latinos (pasada 2)
+[verificador] 22:26:40 ✗ Remains#2: sin servidores latinos (pasada 2)
+[verificador] 22:26:59 ✗ Human Remains#2: sin servidores latinos (pasada 2)
+[verificador] 22:26:59 ✗ The Remains#2: sin servidores latinos (pasada 2)
+[verificador] 22:27:16 ✗ Natalie Wood: What Remains Behind#2: sin servidores latinos (pasada 2)
+[verificador] 22:28:25 ✗ Just Remain#2: sin servidores latinos (pasada 2)
+[verificador] 22:28:36 ✗ Remain Silent#2: sin servidores latinos (pasada 2)
+[verificador] 22:29:39 ✗ Remain Calm#2: sin servidores latinos (pasada 2)
+[verificador] 22:29:45 ✗ The Remaining#2: stream latino sin bytes (pasada 2)
+[verificador] 22:29:54 ✗ We Shall Remain#2: sin servidores latinos (pasada 2)
+[verificador] 22:30:17 ✗ Leave to Remain#2: sin servidores latinos (pasada 2)
+[verificador] 22:30:47 ✗ They Remain#2: sin servidores latinos (pasada 2)
+[verificador] 22:32:04 ✗ Red River Jamboree#2: sin servidores latinos (pasada 2)
+[verificador] 22:32:15 ✗ Red River#2: sin servidores latinos (pasada 2)
+[verificador] 22:33:24 ✗ Red River Valley#2: sin servidores latinos (pasada 2)
+[verificador] 22:33:33 ✗ Red River Shore#2: sin servidores latinos (pasada 2)
+[verificador] 22:34:44 ✗ Red River Robin Hood#2: sin servidores latinos (pasada 2)
+[verificador] 22:34:52 ✗ Outlaws of Red River#2: sin servidores latinos (pasada 2)
+[verificador] escuchando en :3035 · GET /estado
+[verificador] 22:35:48 arrancando: cargando catálogo completo…
+[verificador] escuchando en :3035 · GET /estado
+[verificador] 22:35:48 arrancando: cargando catálogo completo…
+[verificador] 22:35:49 catálogo cargado: 1434 animes
+[verificador] 22:35:49 ── ciclo 1: 1434 animes en total ──
+[verificador] 22:35:49 a verificar: 1433 con doblaje prometido (0 en reintento)
+[verificador] 22:35:49 catálogo cargado: 1434 animes
+[verificador] 22:35:49 ── ciclo 1: 1434 animes en total ──
+[verificador] 22:35:49 a verificar: 1433 con doblaje prometido (0 en reintento)
+[verificador] 22:35:49 ✗ Selkirk of Red River#2: sin servidores latinos (pasada 2)
+[verificador] 22:35:58 ✗ Una revuelta sin imágenes#2: sin servidores latinos (pasada 2)
+[verificador] 22:36:45 ✗ Red River Jamboree#1: sin servidores latinos (pasada 1)
+[verificador] 22:36:45 ✗ Red River Jamboree#1: sin servidores latinos (pasada 1)
+[verificador] 22:37:11 ✗ Jodoh Wasiat Bapak Reborn#2: sin servidores latinos (pasada 2)
+[verificador] 22:37:24 ✗ Blazing Transfer Student: Reborn#2: sin servidores latinos (pasada 2)
+[verificador] 22:38:05 ✗ Red River Gold#1: sin servidores latinos (pasada 1)
+[verificador] 22:38:05 ✗ Red River Gold#1: sin servidores latinos (pasada 1)
+[verificador] 22:38:09 ✓ Latino Castellano Demons' Crest#1: 22 latinos, stream sin bytes en 92ms
+[verificador] 22:38:15 ✗ Chitose-kun wa Ramune Bin no Naka Part 2#1: sin servidores latinos (pasada 1)
+[verificador] 22:38:18 ✓ Latino Castellano Demons' Crest#1: 22 latinos, stream sin bytes en 576ms
+[verificador] 22:38:21 ✗ Dark Machine: The Animation#1: sin servidores latinos (pasada 1)
+[verificador] 22:38:26 ✗ Sasaki to Pii-chan Season 2#1: sin servidores latinos (pasada 1)
+[verificador] 22:38:27 ✗ The Manor Reborn#2: sin servidores latinos (pasada 2)
+[verificador] 22:38:30 ✓ Tantei wa Mou, Shindeiru. Season 2#1: 4 latinos, stream sin bytes en 69ms
+[verificador] 22:38:35 ✗ Kizu darake Seijo yori Houfuku wo Komete Season2#1: sin servidores latinos (pasada 1)
+[verificador] 22:38:35 ✗ Chitose-kun wa Ramune Bin no Naka Part 2#1: sin servidores latinos (pasada 1)
+error: script "dev" was terminated by signal SIGTERM (Polite quit request)

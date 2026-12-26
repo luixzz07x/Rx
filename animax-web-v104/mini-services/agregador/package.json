@@ -1,0 +1,10 @@
+{
+  "name": "animax-agregador",
+  "version": "1.0.0",
+  "description": "ANIMAX · Agregador de servidores de video (2ª puerta): extrae y valida el primer frame con huella curl donde undici recibe 403",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --hot index.ts",
+    "start": "bun index.ts"
+  }
+}

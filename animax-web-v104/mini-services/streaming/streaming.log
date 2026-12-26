@@ -1,0 +1,4 @@
+$ bun --hot index.ts
+[animax-streaming] escuchando en :3031 · proxy de bytes puro (fix del video entrecortado)
+[dbg-embed] a6.mp4upload.com sonda=NULL
+error: script "dev" was terminated by signal SIGTERM (Polite quit request)
